@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Local GeoData viewer with allowlisted links to original Hinge source files."""
+from pathlib import Path
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from urllib.parse import unquote,urlsplit
+import argparse,json,webbrowser
+ROOT=Path(__file__).resolve().parent
+SITE=ROOT.parents[2]/'2021 DK test sites'/'Test site Hinge - high plasticity clay'
+DATA=json.loads((ROOT/'data.json').read_text())
+ALLOWED={f['path'] for p in DATA['points'] for f in p['files']}
+class Handler(SimpleHTTPRequestHandler):
+ def translate_path(self,path):
+  path=unquote(urlsplit(path).path)
+  if path.startswith('/source/'):
+   rel=path[len('/source/'):]
+   target=(SITE/rel).resolve()
+   if rel in ALLOWED and target.is_relative_to(SITE.resolve()):return str(target)
+   return str(ROOT/'__not_available__')
+  if path in ['/','/index.html']:return str(ROOT/'index.html')
+  return str(ROOT/'__not_available__')
+ def end_headers(self):
+  self.send_header('X-Content-Type-Options','nosniff')
+  self.send_header('Cache-Control','no-store')
+  super().end_headers()
+ def send_error(self,code,message=None,explain=None):
+  super().send_error(code,message,'The source file may need downloading from OneDrive on this computer.' if code==404 else explain)
+p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--no-browser',action='store_true');args=p.parse_args()
+server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler)
+url=f'http://127.0.0.1:{server.server_port}/'
+print('GeoData local viewer: '+url,flush=True)
+if not args.no_browser:webbrowser.open(url)
+try:server.serve_forever()
+except KeyboardInterrupt:server.server_close()
