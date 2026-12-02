@@ -15,23 +15,27 @@ python3 serve.py
 
 Keep the terminal running. These links open a server on your own computer, not a hosted website. Alternatively, open `index.html` directly: the map, depth profiles, comparisons, tables and CSV downloads work offline. Keep the `assets` directory next to it. Original research-file links require the local server.
 
-## Hinge map and depth profiles
+## Hinge overview and one plotting workspace
 
-- 61 mapped investigation locations, 41 with imported data, plus two explicitly unlocated study records.
-- GeoDanmark / Datafordeleren orthophoto, QGIS symbols, and selectable symbol layers.
-- Select a location for its depth profiles, recorded strata, classification, field and laboratory results.
-- Choose **All available profiles** or one variable. Source, interpretation, laboratory test-type and specimen-state filters appear when relevant.
-- Expand the measurement table to inspect values, qualifiers, source workbook/AGS group and original row numbers.
-- Original 2017 borehole PDF logs have page links where the borehole was identified in the combined report.
+The overview shows the QGIS site outline and the internal divider. Zone A is west of the divider (51 mapped locations), and Zone B is east (10). The zone polygons are constructed from that outline and divider, extended by the small digitization gaps to intersect the outline. No east/west easting threshold is substituted for the QGIS divider.
 
-### Compare locations
+All location and profile selection controls sit **beside the single plot**, below the overview. There are no separate individual-test or comparison plotting sections.
 
-1. Tick **Compare** beside several location names, or use **Add to comparison** in a location's details.
-2. Choose a comparison dataset and variable. All series share the same value and depth axes.
-3. Set source, laboratory test type, specimen state or stratigraphic interpretation when needed. Optional depth-from/to controls set a common range.
-4. Download the filtered comparison as CSV. Locations without matching numeric data are named explicitly.
+1. Choose **Full site**, **Zone A · west**, or **Zone B · east** in the plotting sidebar. Full site includes the two explicitly unlocated Hinge study records; zone presets include only confirmed mapped locations.
+2. Open **Locations** to select/deselect individual names or filter the list. A customised selection retains its area preset as a starting point. Map points also toggle the same selection.
+3. Choose a **Profile**: mixed-method undrained shear strength, unit weight, bulk density, water content/Atterberg limits, seismic properties, CPT variables, OCR/K0, carbonate, strata, samples or DMT/lab variables.
+4. Toggle **Test methods** to combine field and laboratory evidence in the same axes. Optional source, laboratory type/state and depth/value ranges refine the selection. Source/type/state filters affect applicable records; lab-only filters do not remove field measurements.
+5. Download selected values as CSV or the plot as SVG with its legend. Values outside an imposed horizontal display range remain in the CSV and are counted in the status. The source table and file links use this same selection.
 
-Map selection does not clear the comparison. The map highlights selected comparison locations. **DMT1a** and **Test pile area** are available in the data catalogue and comparisons but have no inferred map coordinates.
+### MATLAB-style mixed profiles
+
+The mixed strength view follows `plot_hinge_profiles.m`: CPT curves use calibrated Nkt = 5.8780146367 (39 local vane pairs); field vane results use open circles; interpreted DMT uses diamonds; intact triaxial compression/extension and DSS use separate symbols. CPT net resistance is shown on a linked upper axis. Strength curves start at 3.2 m with positive net resistance; the default strength window is 0–450 kPa and can be changed. Anders/Mark imposed-pressure strengths are excluded by default, as in MATLAB; an explicit checkbox includes them. Non-intact lab strengths are excluded from this profile.
+
+Unit-weight/bulk-density profiles combine measured classification and intact specimen values with separate CPT and Vs correlations. Natural water content is taken from classification records; specimen initial water contents are not substituted for in-situ values. Paired wP–wL values are linked. Identical discrete values at the same location/depth/method are collapsed for drawing only, and the CSV retains their combined source references.
+
+`site_analysis.py` ports the equations and exclusions in the earlier MATLAB script. The calculated fields were checked against all 6,298 rows in its processed CPT output. The same saved Nkt is also applied to TFCPT1–10: this extends the original six-sounding analysis and is identified in the assumptions. Adopted stresses use γ = 19 / 16.6 kN/m³, interface 3.2 m and GWT 0.8 m. CPT OCR/K0 use the MATLAB clay screen and provisional φ′ = 25°. Correlations are distinguished from measured results and do not replace the assumed unit-weight profile.
+
+**DMT1a** and **Test pile area** have no inferred map coordinates. They can be selected individually and are included in Full site, but are excluded from Zone A/B presets.
 
 ## Included source data
 
@@ -87,7 +91,7 @@ python3 build.py --site "/path/to/Test site Hinge - high plasticity clay"
 python3 -m unittest discover -s tests -v
 ```
 
-`import_hinge.py` reads source files without modifying them. `inputs/extracted/` and `inputs/processed_dmt.csv` preserve earlier extraction inputs; their notes document assumptions. The AGS/GeoGIS/CPT workbooks and laboratory summary are read directly. `data.json` is the generated data/provenance snapshot; `template.html` generates `index.html`. `map-config.json` contains sanitized symbol and imagery metadata. Tests check source counts and values, CPT unit conversion, strata systems, AGS duplicate avoidance, laboratory states, reported PI, DMT exclusions and embedded-data consistency.
+`import_hinge.py` reads source files without modifying them. `inputs/extracted/` and `inputs/processed_dmt.csv` preserve earlier extraction inputs; their notes document assumptions. The AGS/GeoGIS/CPT workbooks and laboratory summary are read directly. `data.json` is the generated data/provenance snapshot; `template.html` generates `index.html`. `map-config.json` contains sanitized symbol and imagery metadata. `site_analysis.py` adds the QGIS zone polygons and MATLAB-style derived CPT/Vs profiles; `inputs/calibration_pairs.csv` preserves the earlier calibration pairs. Tests check source counts and values, CPT unit conversion, strata systems, AGS duplicate avoidance, laboratory states, reported PI, DMT exclusions and embedded-data consistency.
 
 ## Orthophoto and other studies
 

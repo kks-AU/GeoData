@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse,csv,io,json,math,re,collections,datetime
 import openpyxl
 from workspace_paths import resolve_site
+from site_analysis import apply_analysis
 OUT=Path(__file__).resolve().parent
 
 def number(v):
@@ -189,6 +190,7 @@ def main():
  if pi_differences:issues.append({'issue':f'{len(pi_differences)} classification records have a reported PI different from wL minus wP. Both reported and calculated values are retained.'})
  # Coordinates remain the QGIS authority. Do not locate DMT1a or test pile-area records by proximity.
  base.update(points=list(points.values()),unlocated=list(unlocated.values()),datasets=datasets,imports=imports,issues=issues,unmapped=[{'identifier':p['name'],'dataset':', '.join(p['rows'])} for p in unlocated.values()],generated='2026-12-02')
+ apply_analysis(base,OUT)
  out=json.dumps(base,ensure_ascii=False,separators=(',',':'),allow_nan=False);(OUT/'data.json').write_text(out);render(base)
  counts=collections.Counter()
  for p in base['points']+base['unlocated']:
