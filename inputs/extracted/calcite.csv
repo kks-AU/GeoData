@@ -1,0 +1,60 @@
+borehole,depth_m,calcite_percent,source,source_row
+TSH.B3(B),8.35,8.8,Test site hinge_overview_v4.xlsx,14
+TFSP6,9.9,9.4,Test site hinge_overview_v4.xlsx,25
+TFSP6,9.7,7.8,Test site hinge_overview_v4.xlsx,27
+TSH B2-C,6.8,10.8,Test site hinge_overview_v4.xlsx,37
+TSH B2-C,5.3,11.4,Test site hinge_overview_v4.xlsx,38
+TSH B2-C,8.4,11.8,Test site hinge_overview_v4.xlsx,42
+TSH.B1-C,7.0,18.18,Test site hinge_overview_v4.xlsx,47
+TSH.B2-C,8.6,19.74,Test site hinge_overview_v4.xlsx,49
+TSH.B1-C,3.5,4.27,Test site hinge_overview_v4.xlsx,50
+TSH.B3-C,5.1,12.3,Test site hinge_overview_v4.xlsx,52
+TSH.B3-C,8.4,27.85,Test site hinge_overview_v4.xlsx,53
+TSH.B1-C,4.9,19.74,Test site hinge_overview_v4.xlsx,54
+TSH.B1-C,8.5,22.21,Test site hinge_overview_v4.xlsx,55
+TSH.B2-C,8.5,21.72,Test site hinge_overview_v4.xlsx,56
+TSH.B3-C,6.3,19.45,Test site hinge_overview_v4.xlsx,57
+TFSP6,3.5,19.9,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+TFSP9,4.0,17.5,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+TFSP6,4.5,13.2,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP7,4.5,6.7,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP8,4.5,3.2,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP9,4.5,3.62,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP7,5.0,23.7,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP9,5.0,4.91,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP6,5.5,25.9,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP7,5.5,35.2,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP9,5.5,4.5,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP9,6.0,2.86,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+TFSP7,6.5,27.9,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP9,6.5,22.09,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP6,7.0,36.6,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP7,7.0,34.5,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP9,7.0,2.63,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+Test pile area,7.0,26.79,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP9,7.5,9.29,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+TFSP6,8.0,33.8,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP7,8.0,33.2,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP9,8.0,23.52,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+Test pile area,8.0,30.79,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP6,8.5,14.3,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP9,8.5,11.77,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP7,9.0,30.4,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP9,9.0,21.43,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+Test pile area,9.0,30.79,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP7,9.5,25.6,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP9,9.5,11.78,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP6,10.0,9.4,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP9,10.0,11.66,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+Test pile area,10.0,35.99,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP6,10.5,31.0,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP9,10.5,29.64,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP6,11.0,21.9,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP9,11.0,34.78,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP6,11.5,14.4,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP9,11.5,33.86,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP6,12.0,13.0,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+Test pile area,12.0,24.8,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+TFSP8,12.5,2.6,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+Test pile area,13.5,20.66,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+Test pile area,14.0,19.6,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33

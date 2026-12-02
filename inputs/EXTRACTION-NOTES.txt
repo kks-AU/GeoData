@@ -1,0 +1,126 @@
+HINGE TEST SITE — MATLAB PROFILES
+
+Run plot_hinge_profiles.m in MATLAB R2025b (tested version). The data/ CSV
+files are portable inputs; no Excel, toolboxes or access to the original
+OneDrive site folder is needed to rerun the plots. CSV source and source_row
+columns identify the original workbook and worksheet row. extract_data.py
+rebuilds these inputs using read-only openpyxl access to the original files.
+
+OUTPUTS (PDF, PNG and editable MATLAB FIG)
+01 Undrained strength: intact undrained triaxial compression/extension, DSS,
+   field vane cfv, DMT1/1a/2 and six CPT/SCPT profiles. Top axis is net resistance
+   in MPa, linked to su=(qt-sigma_v0)/Nkt. Isolated CPT peaks extend beyond
+   the 450 kPa presentation range; the full resistance is in figure 04 and
+   processed_cpt.csv. Triaxial points include different consolidation
+   pressures/histories and are not equivalent measurements of in-situ su.
+02 Seismic Vs and G0 (the requested 'Gs' is interpreted as shear modulus).
+03 Natural water content with paired wp–wl segments at each depth.
+04 Seven CPT panels: qt, u2, fs, Qt, Bq, Ic, and Ic-based SBTn classes 2–7.
+05 Bulk density: measured classification and intact specimen unit weights,
+   CPT correlation, seismic Vs correlation. rho=1000*gamma/9.81 (kg/m3).
+06 Adopted total/effective vertical stress and hydrostatic pore pressure.
+07 OCR and K0: clay-screened CPT, DMT1/1a/2, and available oedometer yield stress.
+08 Reported calcite/CaCO3 content, kept as reported in the compilations.
+09 Casagrande chart: PI calculated as wl-wp, A-line, U-line, depth colours.
+
+CALIBRATION AND ASSUMPTIONS
+One Nkt is fitted by unweighted least squares in strength space through
+the origin. Local pairings are TSH.CPT1 / TSH.B1-A, CPT2 / B2-A, and
+CPT3 / B3-A. Only vane entries logged LL at depth >=3.4 m are fitted.
+For each vane, take median CPT net resistance within +/-0.10 m.
+Nkt = sum(qnet^2)/sum(qnet*cfv). No empirical reduction is applied to cfv.
+See calibration_pairs.csv and calibration_summary.txt for all 39 pairs,
+Nkt, RMSE and bias. The fitted Nkt (~5.88) is specific to these recorded
+vane strengths and is not a generally recommended clay cone factor.
+
+Adopt gamma=19 kN/m3 from 0–3.2 m and 16.6 kN/m3 below, groundwater at
+0.8 m, following the site overview Lab test data!O1. Use those same
+assumptions for CPT, DMT and the stress figure. Density correlations are
+shown independently; they do not silently replace the adopted stresses.
+These stresses and u0 are modelled profiles, not pressure measurements.
+
+CPT qt is the corrected resistance already supplied in the original
+workbooks; it is not corrected twice. fs is converted from MPa to kPa.
+For SCPT1/2 the depth-corrected sleeve column is used. Negative recorded
+u2 and resulting Bq are retained. Invalid logarithms and nonpositive
+effective/net stresses are excluded from the corresponding correlations.
+Qt=qnet/sigma'_v0, Fr=100fs/qnet, Bq=(u2-u0)/qnet.
+Ic uses iterated Qtn with n=min(1,0.381Ic+0.05sigma'_v0/pa-0.15).
+SBTn is the simplified Ic-based grouping: 2 organic, 3 clay, 4 silt mixtures,
+5 sand mixtures, 6 sand, 7 dense sand/gravel. It cannot identify all nine
+Robertson chart zones or prove geological soil classification.
+
+CPT density: Robertson & Cabal, gamma/gamma_w =
+0.27log10(Rf)+0.36log10(qt/pa)+1.236, assuming particle specific gravity
+2.65. The separate seismic density relation is
+gamma=8.32log10(Vs)-1.61log10(z), with Vs m/s, z m, gamma kN/m3.
+G0 uses measured interval Vs and the mean of source unit weights at the
+upper/lower seismic module depths; plotted depth is the interval midpoint.
+This gamma is itself correlated, so G0 is not independent of density
+assumptions. No mislabeled Foulum/Handest Hede sheets are included.
+
+CPT OCR=0.25Qt^1.25, applied only below 3.2 m with Ic>=2.6.
+CPT K0=(1-sin(phi'))OCR^sin(phi'), with provisional phi'=25 degrees.
+phiEff_deg is editable in the MATLAB script. K0 is an indicative correlation
+for comparison, not a measured stress ratio; structure/aging in this marl
+can affect both OCR (yield stress ratio) and K0 correlations.
+Laboratory yield stress is divided by the adopted effective stress, not by
+triaxial consolidation pressure. Only one numeric intact oedometer yield
+entry was available in the main compilation; triaxial imposed pc is not
+misrepresented as natural preconsolidation stress.
+
+DMT1, DMT1a and DMT2 use original numeric A/B readings and standard Marchetti
+reduction. DMT1: initial deltaA=-0.17, deltaB=0.45 bar. DMT1a: initial
+deltaA=-0.17, deltaB=0.46 bar; its final corrections (-0.50, -0.30 bar)
+are marked overinflated, so initial corrections are used without averaging.
+DMT2: deltaA=0.10 bar, deltaB=mean(0.80,0.81)=0.805 bar. Gauge zero assumed 0.
+p0=1.05(A+deltaA)-0.05(B-deltaB); p1=B-deltaB (then bar to kPa).
+KD=(p0-u0)/sigma'_v0; ID=(p1-p0)/(p0-u0).
+su=0.22sigma'_v0(0.5KD)^1.25; OCR=(0.5KD)^1.56;
+K0=(KD/1.5)^0.47-0.6, restricted to 0<=ID<1.2 and positive KD/effective stress.
+The DMT material-index screen is applied at all depths, so DMT1 numeric
+results above the high-plasticity clay interface are included where ID allows.
+All B readings recorded >20 bar are EXCLUDED from plotted/derived results,
+as requested; they are not replaced with 20, interpolated, or plotted as
+bounds. Raw qualifiers are retained only for traceability. The rupture '*'
+reading is also excluded. DMT1/1a legends flag field-sheet equipment issues:
+DMT1 membrane rupture at 4.2 m and DMT1a possible loose connection / final
+overinflated membrane. NaNs keep gaps at excluded readings.
+Formula caches in the old interpreted XLS were empty on import;
+the raw XLSX readings were therefore reduced explicitly. processed_dmt.csv
+contains the complete reduction for review.
+
+Natural water content comes from classification workbooks, not post-test
+water contents of reconstituted samples. Atterberg limits use paired
+classification values and intact specimen data; identical depth/wp/wl
+triples are collapsed for drawing only. PI is recalculated rather than
+trusting inconsistent source PI cells. Source values, including unusual
+limits, are not silently corrected. Old compilations can contain rounded
+depths and repeat samples; plotted point counts are not independent-test
+counts. The raw CSVs retain provenance to resolve discrepancies.
+
+SOURCE ROOT
+/Users/au232213/Library/CloudStorage/OneDrive-AarhusUniversitet 2/AU.ENG. Geotechnical Research Group/Forskningsprojekter/2021 DK test sites/Test site Hinge - high plasticity clay
+
+Main workbooks:
+- Test site hinge_overview_v4.xlsx: Lab test data worksheet.
+- Field test/CPTu/2019 Aarsleff_COWI-Jannie Knudsen Phd/TSH.CPT1–4_CPT Data.xlsx.
+- Field test/CPTu/2022 Geo test site characterisation/205931_CPT_Rådata_mod.xlsx:
+  SCPT1, SCPT2 (measurements in November 2021).
+- Field test/Seismic CPT/2021 Geo/SCPT1/2_tabulated_results_v1.xlsx.
+- Field test/DMT/Geo 2021/205931_DMT_forsøgsdata.xlsx: DMT1, DMT1a, DMT2.
+- Site investigation/.../GeoGIS dataudtræk/A070212_Vingeforsøg.xlsx.
+- Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx.
+  This duplicates the site investigation classification export; included once.
+- Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx.
+
+CORRELATION REFERENCES
+Robertson & Cabal (2022), Guide to CPT, 7th ed., density, OCR/K0 and SBT:
+https://www.cpt-robertson.com/PublicationsPDF/CPT-Guide-7th-Final-SMALL.pdf
+Robertson & Cabal (2010), Estimating soil unit weight from CPT:
+https://www.cpt-robertson.com/PublicationsPDF/Unit%20Weight%20Rob%20%26%20Cabal%20CPT10.pdf
+Mayne Vs-density relation, also implemented in the site's
+Analysis and plots - Matlab/CPT processing/Variables_functions/fun_gamma_SCPTu.m:
+https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/ca17-2111-finalreport-a11y.pdf
+Marchetti DMT interpretation formulae:
+https://www.marchetti-dmt.it/sources/interpretation-results/interpretation-formulae/

@@ -2,51 +2,100 @@
 
 Geotechnical research data portal by Kenny K. Sørensen, Aarhus University.
 
-Private development repository. Publication is not enabled. The portal includes:
+Private development repository. GitHub Pages publication is not enabled.
 
-- A catalogue of test sites and laboratory studies.
-- Hinge: 61 mapped investigation locations from the existing QGIS project, a selectable map, measurement profiles, paged tables, and CSV downloads.
-- Links to the existing triaxial rate-test viewer, rate-analysis page and Zenodo dataset (DOI 10.5281/zenodo.22793529).
+**[Open the GeoData viewer locally](http://127.0.0.1:8765/)** · **[Open the Hinge map and profiles](http://127.0.0.1:8765/#hinge)**
 
-## Preview
-
-**[Open the GeoData viewer locally](http://127.0.0.1:8765/)** · **[Open the Hinge map](http://127.0.0.1:8765/#hinge)**
-
-These links open the viewer on your own computer, including when clicked from this GitHub README. First start the server from your cloned repository:
+Start the viewer from the cloned repository before clicking these links:
 
 ```sh
 cd /Users/au232213/Documents/GitHub/GeoData
 python3 serve.py
 ```
 
-Keep the terminal running while using the viewer. GitHub Pages is not enabled; these are local links, not a hosted website.
+Keep the terminal running. These links open a server on your own computer, not a hosted website. Alternatively, open `index.html` directly: the map, depth profiles, comparisons, tables and CSV downloads work offline. Keep the `assets` directory next to it. Original research-file links require the local server.
 
-Open `index.html` directly in a browser to use the catalogue, map, embedded tables, plots and CSV downloads. No external JavaScript libraries or network connection are required for the Hinge viewer. External study links need internet access.
+## Hinge map and depth profiles
 
-To use original PDF, Excel and data file links on the computer with the Hinge research folders:
+- 61 mapped investigation locations, 41 with imported data, plus two explicitly unlocated study records.
+- GeoDanmark / Datafordeleren orthophoto, QGIS symbols, and selectable symbol layers.
+- Select a location for its depth profiles, recorded strata, classification, field and laboratory results.
+- Choose **All available profiles** or one variable. Source, interpretation, laboratory test-type and specimen-state filters appear when relevant.
+- Expand the measurement table to inspect values, qualifiers, source workbook/AGS group and original row numbers.
+- Original 2017 borehole PDF logs have page links where the borehole was identified in the combined report.
+
+### Compare locations
+
+1. Tick **Compare** beside several location names, or use **Add to comparison** in a location's details.
+2. Choose a comparison dataset and variable. All series share the same value and depth axes.
+3. Set source, laboratory test type, specimen state or stratigraphic interpretation when needed. Optional depth-from/to controls set a common range.
+4. Download the filtered comparison as CSV. Locations without matching numeric data are named explicitly.
+
+Map selection does not clear the comparison. The map highlights selected comparison locations. **DMT1a** and **Test pile area** are available in the data catalogue and comparisons but have no inferred map coordinates.
+
+## Included source data
+
+| Dataset | Imported records | Source / coverage |
+| --- | ---: | --- |
+| CPT / CPTu | 19,532 | TFCPT1–10, TSH.CPT1–4, SCPT1–2; full workbook resolution |
+| SCPT seismic | 19 | Existing SCPT1–2 extraction, Vs and derived G0 |
+| DMT raw | 74 | DMT1, DMT1a, DMT2; original qualifiers retained |
+| DMT interpreted | 74 | Existing analysis, assumptions and exclusions identified |
+| Vane | 63 | 61 GeoGIS results and two AGS results |
+| Classification | 433 | 193 AGS, 80 GeoGIS, 160 supplementary compilation records |
+| 2019 strata intervals | 23 | 11 GEUS (T) and 12 Rambøll (X) intervals; selectable separately |
+| Strata boundaries | 9 | GeoGIS M observations; not treated as intervals |
+| 2017 sample descriptions | 201 | AGS sample depths and descriptions |
+| Laboratory summaries | 50 | Triaxial, DSS, ring shear, oedometer and index properties from the site compilation |
+| Laboratory inventory | 43 | Study/sample test-availability flags; not numeric results |
+| Calcite / carbonate | 85 | Existing extracts plus 26 AGS carbonate records |
+
+Additional laboratory-property and oedometer extracts are retained. **Record counts are source rows, not independent test counts.** The supplementary classification grid includes missing results, and laboratory compilations can repeat values from other sources. Keep source filters and specimen identities in mind when comparing. Raw laboratory acquisition curves remain linked source files; this edition imports laboratory summary results and inventory, not every stress–strain or oedometer acquisition series.
+
+### 2017 stratigraphy limitation
+
+Neither supplied 2017 AGS export contains a `GEOL` table. The viewer therefore shows sample descriptions at their recorded depths and links the original PDF logs; it does not invent continuous 2017 strata intervals from sample descriptions. To add numeric interval logs for those boreholes, export `GEOL` or supply a checked interval transcription from the PDFs. The files' dictionary definitions mention fissures and indurations, but no populated `FISS` or `INDU` groups are present.
+
+The later `91011_gg2020_export_v12.ags` is used. The earlier export is not appended, because it repeats the same physical records with different internal sample IDs. The 2019 GeoGIS classification export is included once, avoiding its duplicate in the later classification folder.
+
+### Units, qualifiers and laboratory comparisons
+
+- Coordinates: ETRS89 / UTM zone 32N, EPSG:25832. The original columns named Longitude/Latitude contain easting/northing in metres.
+- Depth increases downward from ground level. Ground-level metadata, when available, retain their source.
+- CPT qt/qc/u2 use MPa; fs is converted from MPa to kPa. Negative measurements are retained. Cached formula errors stay missing.
+- AGS water content and Atterberg limits use percent. PI is calculated only from paired numeric wL/wP values in the same record; the reported PI remains separate. Two source records have inconsistent reported PI values.
+- DMT `>20` and rupture qualifiers remain in the tables. Flagged readings are excluded from numeric profiles and derived results; raw numeric A readings remain available. Existing interpretation assumptions and field-equipment notes are in `inputs/EXTRACTION-NOTES.txt`.
+- Laboratory sample state, test type, laboratory, imposed consolidation pressure and yield stress remain separate. Imposed triaxial pc is not natural preconsolidation stress. Lab strengths at different consolidation histories are not interchangeable in-situ strength measurements.
+- Source filenames establish candidate links only; recorded source links and shared PDF reports are labelled separately.
+
+## Original file links
+
+The loopback-only server allows only source files referenced by the viewer. It finds the current Hinge folder on this computer without requiring the Git clone to live next to it. For another source location:
 
 ```sh
-python3 serve.py
+python3 serve.py --site "/path/to/Test site Hinge - high plasticity clay"
 ```
 
-Open the printed local URL. The server binds to loopback only and allows only the source files referenced by the viewer. Keep this directory in `2026 Phd Fissured clays/outputs/GeoData`, next to the original workspace layout, or update `SITE` in `serve.py` for another computer. Ctrl+C stops it. Original PDFs and spreadsheets are not bundled; OneDrive placeholders must be downloaded locally.
+Or set `GEODATA_HINGE_ROOT`. OneDrive placeholders must be available locally. Original PDFs, workbooks, raw acquisitions and the QGIS project are not bundled. The QGIS project contains service credentials and is excluded.
 
-## Data and provenance
+## Rebuild and validation
 
-Coordinates and investigation categories are from `Site investigation/QGIS` in the Hinge test-site folder. CRS: ETRS89 / UTM zone 32N, EPSG:25832. The source CSV field names Longitude/Latitude actually contain easting/northing in metres. The site boundary is exported from the original shapefile. The map combines the QGIS vectors with a 2400 × 1320 pixel GeoDanmark / Datafordeleren Ortofoto forår snapshot, downloaded from the updated QGIS connection on 2 December 2026. Its extent is E 564785–564945 m, N 6249480–6249568 m in EPSG:25832. The retrieval date is not the aerial survey date. The saved image works offline; it does not refresh or add detail when zoomed. Keep `assets/hinge_orthophoto.png` alongside the viewer. No API key is stored in this repository.
+The static viewer needs no installation. To re-import the original sources, use Python 3.10+ and install `requirements.txt` in your own environment, then:
 
-Symbols use the QGIS colours, shapes and layer precedence: yellow downward CPT triangles, green SCPT/DMT hexagons, grey pile circles/squares, and borehole subtypes. Toggle Orthophoto, Grid, Labels and individual QGIS symbol layers in the viewer. When a point belongs to multiple layers, the first enabled layer in QGIS order supplies its marker. Marker sizes are adapted for browser interaction. `map-config.json` records the sanitized imagery metadata, symbols and layer membership.
+```sh
+python3 build.py --site "/path/to/Test site Hinge - high plasticity clay"
+python3 -m unittest discover -s tests -v
+```
 
-Measurements are copied from the existing `outputs/hinge_profiles/data` extraction. The HTML embeds these rows, so tables, plots and CSV downloads work directly from a local file or a static web host. They remain working research data and have not received a new scientific validation in this portal task.
+`import_hinge.py` reads source files without modifying them. `inputs/extracted/` and `inputs/processed_dmt.csv` preserve earlier extraction inputs; their notes document assumptions. The AGS/GeoGIS/CPT workbooks and laboratory summary are read directly. `data.json` is the generated data/provenance snapshot; `template.html` generates `index.html`. `map-config.json` contains sanitized symbol and imagery metadata. Tests check source counts and values, CPT unit conversion, strata systems, AGS duplicate avoidance, laboratory states, reported PI, DMT exclusions and embedded-data consistency.
 
-Identifier matching removes punctuation and spaces. SCPT1/DMT1 and SCPT2/DMT2 use combined locations explicitly present in QGIS. DMT1a and records labelled Test pile area are unassigned. Blank trailing CSV rows are ignored. No location or specimen relation is inferred from proximity.
+## Orthophoto and other studies
 
-File associations come from recorded source paths or identifier matches in filenames; the UI distinguishes these. Filename matches are candidates and must be checked for specimen and depth. Several reports contain multiple boreholes and may not have a borehole-specific filename. No link means no matching file was established, not that data do not exist.
+The 2400 × 1320 pixel GeoDanmark / Datafordeleren Ortofoto forår snapshot was retrieved on 2 December 2026. Bounds: E 564785–564945 m, N 6249480–6249568 m in EPSG:25832. This is a fixed image; retrieval date is not flight date. Zooming does not request new imagery. No API key is stored here.
 
-The original QGIS project contains Dataforsyningen service credentials and is excluded. No credentials, original reports or spreadsheets are included. No general reuse licence has been assigned to the Hinge data. Refer to the rate-test dataset for its own licence and citation.
+- [Triaxial rate-test viewer](https://kks-au.github.io/triaxial-rate-test-data/)
+- [Rate analysis](https://kks-au.github.io/triaxial-rate-test-data/rate-analysis.html)
+- [Rate-test dataset and citation: DOI 10.5281/zenodo.22793529](https://doi.org/10.5281/zenodo.22793529)
+- [GeoTeaching](https://kks-au.github.io/GeoTeaching/)
 
-## Extending the catalogue
-
-Add a card for each test site or lab study. Keep study-specific identifiers, provenance, units, missing data and citation information visible. Existing published studies should link to their canonical viewer and dataset instead of duplicating them.
-
-`template.html` is the viewer source; `data.json` is the extracted map/data bundle. To refresh after rerunning `build.py`, replace `__DATA__` in the template with the JSON bundle (escaping `</` as `<\/`). The build requires the original workspace and uses the bundled QGIS boundary export. Running `python3 build.py` refreshes the HTML as well. Publication and a link from the existing portal can be added after the content is reviewed. A private GitHub repository does not by itself guarantee a private GitHub Pages website.
+The Hinge tables are working research data with no general reuse licence assigned in this repository. Other studies retain their own licences and citations. A private GitHub repository does not by itself guarantee a private GitHub Pages website.

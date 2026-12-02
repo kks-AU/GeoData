@@ -4,15 +4,17 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from urllib.parse import unquote,urlsplit
 import argparse,json,webbrowser
+from workspace_paths import resolve_site
 ROOT=Path(__file__).resolve().parent
-SITE=ROOT.parents[2]/'2021 DK test sites'/'Test site Hinge - high plasticity clay'
+SITE=None
 DATA=json.loads((ROOT/'data.json').read_text())
-ALLOWED={f['path'] for p in DATA['points'] for f in p['files']}
+ALLOWED={f['path'] for p in DATA['points']+DATA.get('unlocated',[]) for f in p['files']}
 class Handler(SimpleHTTPRequestHandler):
  def translate_path(self,path):
   path=unquote(urlsplit(path).path)
   if path.startswith('/source/'):
    rel=path[len('/source/'):]
+   if SITE is None:return str(ROOT/'__source_folder_not_found__')
    target=(SITE/rel).resolve()
    if rel in ALLOWED and target.is_relative_to(SITE.resolve()):return str(target)
    return str(ROOT/'__not_available__')
@@ -25,7 +27,8 @@ class Handler(SimpleHTTPRequestHandler):
   super().end_headers()
  def send_error(self,code,message=None,explain=None):
   super().send_error(code,message,'The source file may need downloading from OneDrive on this computer.' if code==404 else explain)
-p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--no-browser',action='store_true');args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--no-browser',action='store_true');p.add_argument('--site',type=Path);args=p.parse_args()
+SITE=resolve_site(args.site,required=False)
 server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler)
 url=f'http://127.0.0.1:{server.server_port}/'
 print('GeoData local viewer: '+url,flush=True)
