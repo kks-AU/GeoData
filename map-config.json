@@ -1,0 +1,278 @@
+{
+  "imagery": {
+    "path": "assets/hinge_orthophoto.png",
+    "bounds": [
+      564785,
+      6249480,
+      564945,
+      6249568
+    ],
+    "width": 2400,
+    "height": 1320,
+    "retrieved": "2026-12-02",
+    "source": "GeoDanmark / Datafordeleren — Ortofoto forår",
+    "layer": "orto_foraar",
+    "crs": "EPSG:25832",
+    "note": "Saved WMS image from the QGIS project connection; retrieval date is not the aerial survey date."
+  },
+  "boundaryColor": "#54b04a",
+  "layers": [
+    {
+      "id": "BH_SP_Hinge",
+      "label": "Sampling",
+      "shape": "circle",
+      "color": "#a47158",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TSH.B1-A",
+        "TSH.B2-A",
+        "TSH.B3-A",
+        "TFSP1/TFSP1A",
+        "TFSP2",
+        "TFSP3",
+        "TFSP4",
+        "TFSP5",
+        "TFSP7",
+        "TFSP8",
+        "TFSP9",
+        "TFSP6",
+        "TSH.B1-B",
+        "TSH.B1-C",
+        "TSH.B2-B",
+        "TSH.B2-C",
+        "TSH.B3-B",
+        "TSH.B3-C",
+        "TFSP10"
+      ]
+    },
+    {
+      "id": "BH_pwp_Hinge",
+      "label": "Pore pressure",
+      "shape": "circle",
+      "color": "#729b6f",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TFVWP05FG",
+        "TFVWP3FG",
+        "TFVWP05DP",
+        "TFVWP2DP",
+        "TFVWP3DP",
+        "TFVWP1DP",
+        "TFEXT1",
+        "TFEXT2"
+      ]
+    },
+    {
+      "id": "BH_Intact samples_Hinge",
+      "label": "Intact samples",
+      "shape": "circle",
+      "color": "#ff9e17",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TFRP1",
+        "TFRP2",
+        "TFRP3",
+        "TFSP9",
+        "TFVWP2FG",
+        "TFVWP1DP",
+        "TFSP6",
+        "TSH.B1-B",
+        "TSH.B1-C",
+        "TSH.B2-B",
+        "TSH.B2-C",
+        "TSH.B3-B",
+        "TSH.B3-C"
+      ]
+    },
+    {
+      "id": "BH_Ext_Hinge",
+      "label": "Extensometer",
+      "shape": "circle",
+      "color": "#e77148",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TFEXT1",
+        "TFEXT2"
+      ]
+    },
+    {
+      "id": "BH_FVT_Hinge",
+      "label": "Field vane",
+      "shape": "cross2",
+      "color": "#becf50",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TSH.B1-A",
+        "TSH.B2-A",
+        "TSH.B3-A",
+        "TFSP9"
+      ]
+    },
+    {
+      "id": "BH_inclinometer_Hinge",
+      "label": "Inclinometer",
+      "shape": "circle",
+      "color": "#e5b636",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TFVWP1FG",
+        "TFVWP05FG",
+        "TFVWP3FG",
+        "TFVWP2FG"
+      ]
+    },
+    {
+      "id": "BH with geology",
+      "label": "Geology",
+      "shape": "cross",
+      "color": "#e15989",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 2.0,
+      "members": [
+        "TFSP9",
+        "TSH.B1-A",
+        "TSH.B2-A",
+        "TSH.B3-A",
+        "TFVWP1DP",
+        "TFVWP2FG",
+        "TFSP6",
+        "TFSP1/TFSP1A",
+        "TFSP2",
+        "TFSP3",
+        "TFSP4",
+        "TFSP5",
+        "TFSP7",
+        "TFSP8"
+      ]
+    },
+    {
+      "id": "CPT_Hinge",
+      "label": "CPT",
+      "shape": "triangle",
+      "color": "#e5b636",
+      "outline": "#232323",
+      "angle": 180.0,
+      "size": 3.0,
+      "members": [
+        "1B",
+        "BP_1,8m",
+        "TFCPT1",
+        "TFCPT10",
+        "TFCPT2",
+        "TFCPT3",
+        "TFCPT4",
+        "TFCPT5",
+        "TFCPT6",
+        "TFCPT7",
+        "TFCPT8",
+        "TFCPT9",
+        "TP2_1,3m",
+        "TSH.CPT1",
+        "TSH.CPT2",
+        "TSH.CPT3",
+        "TSH.CPT4"
+      ]
+    },
+    {
+      "id": "SCPT_DMT_Hinge",
+      "label": "SCPT / DMT",
+      "shape": "hexagon",
+      "color": "#becf50",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 3.0,
+      "members": [
+        "SCPT1/DMT1",
+        "SCPT2/DMT2"
+      ]
+    },
+    {
+      "id": "Bored piles_Hinge",
+      "label": "Bored piles",
+      "shape": "circle",
+      "color": "#a19b9b",
+      "outline": "#000000",
+      "angle": 0.0,
+      "size": 3.0,
+      "members": [
+        "Test pile 1",
+        "Test pile 2",
+        "Test pile 3",
+        "Test pile 4",
+        "Test pile 5",
+        "Test pile 6",
+        "Test pile 7",
+        "Test pile 8"
+      ]
+    },
+    {
+      "id": "Driven piles_Hinge",
+      "label": "Driven piles",
+      "shape": "square",
+      "color": "#797575",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 3.0,
+      "members": [
+        "TP1",
+        "TP2"
+      ]
+    },
+    {
+      "id": "BH_Hinge",
+      "label": "Boreholes",
+      "shape": "circle",
+      "color": "#c43c39",
+      "outline": "#232323",
+      "angle": 0.0,
+      "size": 3.0,
+      "members": [
+        "TFEXT1",
+        "TFEXT2",
+        "TFVWP05DP",
+        "TFVWP05FG",
+        "TFVWP1FG",
+        "TFVWP2DP",
+        "TFVWP3DP",
+        "TFVWP3FG",
+        "TFRP1",
+        "TFRP2",
+        "TFRP3",
+        "TFSP9",
+        "TSH.B1-A",
+        "TSH.B2-A",
+        "TSH.B3-A",
+        "TFVWP1DP",
+        "TFVWP2FG",
+        "TFSP6",
+        "TSH.B1-B",
+        "TSH.B1-C",
+        "TSH.B2-B",
+        "TSH.B2-C",
+        "TSH.B3-B",
+        "TSH.B3-C",
+        "TFSP1/TFSP1A",
+        "TFSP10",
+        "TFSP2",
+        "TFSP3",
+        "TFSP4",
+        "TFSP5",
+        "TFSP7",
+        "TFSP8"
+      ]
+    }
+  ]
+}

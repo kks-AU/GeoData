@@ -33,7 +33,9 @@ Open the printed local URL. The server binds to loopback only and allows only th
 
 ## Data and provenance
 
-Coordinates and investigation categories are from `Site investigation/QGIS` in the Hinge test-site folder. CRS: ETRS89 / UTM zone 32N, EPSG:25832. The source CSV field names Longitude/Latitude actually contain easting/northing in metres. The site boundary is exported from the original shapefile. The map is a vector site plan, not a rendered QGIS screenshot. The saved orthophoto could not be read from OneDrive, so no imagery is included.
+Coordinates and investigation categories are from `Site investigation/QGIS` in the Hinge test-site folder. CRS: ETRS89 / UTM zone 32N, EPSG:25832. The source CSV field names Longitude/Latitude actually contain easting/northing in metres. The site boundary is exported from the original shapefile. The map combines the QGIS vectors with a 2400 × 1320 pixel GeoDanmark / Datafordeleren Ortofoto forår snapshot, downloaded from the updated QGIS connection on 2 December 2026. Its extent is E 564785–564945 m, N 6249480–6249568 m in EPSG:25832. The retrieval date is not the aerial survey date. The saved image works offline; it does not refresh or add detail when zoomed. Keep `assets/hinge_orthophoto.png` alongside the viewer. No API key is stored in this repository.
+
+Symbols use the QGIS colours, shapes and layer precedence: yellow downward CPT triangles, green SCPT/DMT hexagons, grey pile circles/squares, and borehole subtypes. Toggle Orthophoto, Grid, Labels and individual QGIS symbol layers in the viewer. When a point belongs to multiple layers, the first enabled layer in QGIS order supplies its marker. Marker sizes are adapted for browser interaction. `map-config.json` records the sanitized imagery metadata, symbols and layer membership.
 
 Measurements are copied from the existing `outputs/hinge_profiles/data` extraction. The HTML embeds these rows, so tables, plots and CSV downloads work directly from a local file or a static web host. They remain working research data and have not received a new scientific validation in this portal task.
 

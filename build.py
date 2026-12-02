@@ -51,6 +51,7 @@ for p in points.values():
    if f.exists() and not any(x['path']==source for x in p['files']):p['files'].append({'path':source,'label':Path(source).name,'association':'Source recorded in '+dataset})
 boundary=json.loads((OUT/'boundary_utm32.json').read_text())
 data={'skipped':skipped,'crs':'EPSG:25832','points':list(points.values()),'boundary':[f['geometry']['coordinates'] for f in boundary['features'] if f.get('geometry')], 'unmapped':[{'dataset':a,'identifier':b} for a,b in unmapped]}
+data['map']=json.loads((OUT/'map-config.json').read_text())
 (OUT/'data.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
 (OUT/'index.html').write_text((OUT/'template.html').read_text().replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')))
 print('Locations:',len(points),'with records:',sum(bool(p['rows']) for p in points.values()),'matched records:',sum(len(r) for p in points.values() for r in p['rows'].values()),'unmapped groups:',len(unmapped))

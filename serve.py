@@ -16,6 +16,7 @@ class Handler(SimpleHTTPRequestHandler):
    target=(SITE/rel).resolve()
    if rel in ALLOWED and target.is_relative_to(SITE.resolve()):return str(target)
    return str(ROOT/'__not_available__')
+  if path=='/assets/hinge_orthophoto.png':return str(ROOT/'assets/hinge_orthophoto.png')
   if path in ['/','/index.html']:return str(ROOT/'index.html')
   return str(ROOT/'__not_available__')
  def end_headers(self):
