@@ -1,0 +1,928 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Hinge test site — boundaries, test piles and CPTs</name>
+    <description>QGIS geometry: ETRS89 / UTM 32N (EPSG:25832), transformed to WGS84 longitude/latitude for Google Earth. All features clamp to Google Earth terrain. Zone polygons follow the QGIS divider; this is a research site outline, not a cadastral boundary. Exported 2 December 2026.</description>
+    <LookAt>
+      <longitude>10.0504</longitude>
+      <latitude>56.38595</latitude>
+      <range>240</range>
+      <tilt>0</tilt>
+      <altitudeMode>clampToGround</altitudeMode>
+    </LookAt>
+    <Style id="bored">
+      <IconStyle>
+        <color>ffdb7024</color>
+        <scale>1.0</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.75</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="driven">
+      <IconStyle>
+        <color>ff2474e3</color>
+        <scale>1.0</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.75</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="cpt">
+      <IconStyle>
+        <color>ff16b7ee</color>
+        <scale>1.0</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.75</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="scpt">
+      <IconStyle>
+        <color>ff65b245</color>
+        <scale>1.0</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.75</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="site">
+      <LineStyle>
+        <color>ff4ab054</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>004ab054</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zoneA">
+      <LineStyle>
+        <color>ffbb7519</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>22bb7519</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zoneB">
+      <LineStyle>
+        <color>ff226ccf</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>22226ccf</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="divider">
+      <LineStyle>
+        <color>ff4ab054</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>00000000</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Folder>
+      <name>Site boundaries</name>
+      <open>1</open>
+      <Placemark>
+        <name>Hinge site boundary</name>
+        <styleUrl>#site</styleUrl>
+        <ExtendedData>
+          <Data name="source">
+            <value>QGIS Site boundary.shp</value>
+          </Data>
+          <Data name="note">
+            <value>Original outline closed across the approximately 0.1 m digitising gap.</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>10.0515825644,56.3859687886,0 10.0510105543,56.3861854774,0 10.0508097706,56.3861504433,0 10.0506652887,56.3861967439,0 10.0503314296,56.3861292510,0 10.0504079384,56.3859900557,0 10.0495279669,56.3858197530,0 10.0495891052,56.3856067211,0 10.0503217709,56.3857625243,0 10.0510112388,56.3858876232,0 10.0515837269,56.3859694140,0 10.0515825644,56.3859687886,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Zone A · west</name>
+        <styleUrl>#zoneA</styleUrl>
+        <ExtendedData>
+          <Data name="source">
+            <value>Site investigation/QGIS/Site boundary.shp</value>
+          </Data>
+          <Data name="note">
+            <value>QGIS internal divider extended to intersect the site outline; null geometries ignored.</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>10.0504076538,56.3859900006,0 10.0495279669,56.3858197530,0 10.0495891052,56.3856067211,0 10.0503217709,56.3857625243,0 10.0505177852,56.3857980901,0 10.0504076538,56.3859900006,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Zone B · east</name>
+        <styleUrl>#zoneB</styleUrl>
+        <ExtendedData>
+          <Data name="source">
+            <value>Site investigation/QGIS/Site boundary.shp</value>
+          </Data>
+          <Data name="note">
+            <value>QGIS internal divider extended to intersect the site outline; null geometries ignored.</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>10.0515825644,56.3859687886,0 10.0510105543,56.3861854774,0 10.0508097706,56.3861504433,0 10.0506652887,56.3861967439,0 10.0503314296,56.3861292510,0 10.0504079384,56.3859900557,0 10.0504076538,56.3859900006,0 10.0505177852,56.3857980901,0 10.0510112388,56.3858876232,0 10.0515837269,56.3859694140,0 10.0515825644,56.3859687886,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>QGIS zone divider</name>
+        <styleUrl>#divider</styleUrl>
+        <ExtendedData>
+          <Data name="source">
+            <value>Site investigation/QGIS/Site boundary.shp</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0504080147,56.3859893717,0 10.0505171701,56.3857991619,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>CPT locations</name>
+      <open>1</open>
+      <Placemark>
+        <name>1B</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564837.0</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249515.9</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0500984769,56.3858147529,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BP_1,8m</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564824.3</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249521.4</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0498941863,56.3858658999,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT1</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564908.392</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249538.594</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0512601360,56.3860088153,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT10</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564868.253</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249518.253</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0506051356,56.3858316031,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT2</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564882.198</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249535.471</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0508352046,56.3859843568,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT3</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564885.357</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249550.394</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0508900497,56.3861179747,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT4</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564857.651</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249548.358</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0504409021,56.3861034867,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT5</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>B</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564893.787</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249526.002</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0510205223,56.3858977077,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT6</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564853.751</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249524.548</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0503718624,56.3858901395,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT7</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564839.01</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249512.898</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0501302826,56.3857875107,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT8</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564822.881</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249517.301</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0498701955,56.3858292737,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TFCPT9</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564806.454</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249510.187</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0496024370,56.3857676212,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TP2_1,3m</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564855.9</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249525.0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0504067728,56.3858939050,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TSH.CPT1</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564821.454</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249508.493</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0498449116,56.3857503482,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TSH.CPT2</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564830.117</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249515.498</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0499869218,56.3858120855,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TSH.CPT3</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564839.679</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249522.461</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0501434795,56.3858733221,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TSH.CPT4</name>
+        <styleUrl>#cpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>CPT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>CPT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564818.258</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249517.502</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0497953854,56.3858317130,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>SCPT / DMT locations</name>
+      <open>1</open>
+      <Placemark>
+        <name>SCPT1/DMT1</name>
+        <styleUrl>#scpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>SCPT / DMT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>SCPT_DMT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564831.1</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249514.9</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0500026916,56.3858065790,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SCPT2/DMT2</name>
+        <styleUrl>#scpt</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>SCPT / DMT</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>SCPT_DMT_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564818.4</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249509.2</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0497956333,56.3857571177,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Bored test piles</name>
+      <open>1</open>
+      <Placemark>
+        <name>Test pile 1</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564819.4712</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249516.41</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0498147608,56.3858217374,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 2</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564825.0695</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249519.436</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0499061613,56.3858481521,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 3</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564831.6495</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249519.117</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0500126319,56.3858443844,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 4</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564837.2478</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249522.143</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0501040327,56.3858707989,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 5</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564822.4976</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249510.8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0498623806,56.3857709286,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 6</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564828.0883</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249513.838</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0499536610,56.3857974521,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 7</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564834.6759</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249513.529</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0500602570,56.3857937731,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Test pile 8</name>
+        <styleUrl>#bored</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Bored pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Bored piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564840.2742</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249516.545</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0501516552,56.3858200978,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Driven test piles</name>
+      <open>1</open>
+      <Placemark>
+        <name>TP1</name>
+        <styleUrl>#driven</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Driven pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Driven piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564843.3655</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249515.316</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0502014085,56.3858086340,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TP2</name>
+        <styleUrl>#driven</styleUrl>
+        <ExtendedData>
+          <Data name="category">
+            <value>Driven pile</value>
+          </Data>
+          <Data name="zone">
+            <value>A</value>
+          </Data>
+          <Data name="source">
+            <value>Driven piles_Hinge.csv</value>
+          </Data>
+          <Data name="easting_m">
+            <value>564854.576</value>
+          </Data>
+          <Data name="northing_m">
+            <value>6249524.673</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>10.0503852525,56.3858911492,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

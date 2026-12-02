@@ -113,3 +113,7 @@ Terrain levels come from `Test site hinge_overview_v4.xlsx`, column I in **Boreh
 CPT candidates are provisional signal changes, not formation identifications: 0.25 m median bins of log qt, log Rf and u2, scaled by median absolute deviation, fitted as two regimes over 0.5–8 m with a candidate between 1–6 m. Review qt, u2 or fs traces and edit or clear picks in the location table. The fixed 3.2 m geostatic assumption is not used to pick the boundary.
 
 All eligible locations in each QGIS zone are projected to their mean northing; the overview shows the line and perpendicular offsets. Offsets and source links are listed. Dashed terrain/boundary connectors are schematic interpolation in projection; no continuous geological surface is asserted. Columns end at the recorded investigation depth. Section controls are independent of depth-profile controls. Exclude individual investigations, export picks and terrain/boundary elevations as CSV, or export the section as SVG. User edits last for the browser session; export CSV to retain them.
+
+### Google Earth export
+
+[Download Hinge boundaries, test piles and CPT locations](exports/Hinge_boundaries_piles_CPT.kml). Download the raw KML from GitHub and open it in Google Earth. Separate folders contain the site outline and zones, 8 bored test piles, 2 driven test piles, 17 CPT locations and 2 combined SCPT/DMT locations. Coordinates are transformed from EPSG:25832 to WGS84; features clamp to Google Earth terrain. Rebuild with `python3 scripts/export_hinge_kml.py` using the installed QGIS/GDAL executable.
