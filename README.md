@@ -10,6 +10,17 @@ Private development repository. Publication is not enabled. The portal includes:
 
 ## Preview
 
+**[Open the GeoData viewer locally](http://127.0.0.1:8765/)** · **[Open the Hinge map](http://127.0.0.1:8765/#hinge)**
+
+These links open the viewer on your own computer, including when clicked from this GitHub README. First start the server from your cloned repository:
+
+```sh
+cd /Users/au232213/Documents/GitHub/GeoData
+python3 serve.py
+```
+
+Keep the terminal running while using the viewer. GitHub Pages is not enabled; these are local links, not a hosted website.
+
 Open `index.html` directly in a browser to use the catalogue, map, embedded tables, plots and CSV downloads. No external JavaScript libraries or network connection are required for the Hinge viewer. External study links need internet access.
 
 To use original PDF, Excel and data file links on the computer with the Hinge research folders:
