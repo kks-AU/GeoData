@@ -39,3 +39,6 @@ def apply_analysis(data,root):
   for r in p['rows'].get('seismic',[]):
    z=r.get('depth_m');vs=r.get('Vs_m_s');r['gamma_Vs_kN_m3']=8.32*math.log10(vs)-1.61*math.log10(z) if numeric(z) and z>0 and numeric(vs) and vs>0 else None
  data['analysis']={'method':'Equations and exclusions from plot_hinge_profiles.m','Nkt':nkt,'calibration_pairs':len(pairs),'gamma_upper_kN_m3':19,'gamma_clay_kN_m3':16.6,'interface_m':3.2,'water_table_m':.8,'phi_eff_deg':25,'CPT_note':'Nkt fitted to 39 vane pairs at TSH.CPT1–3 / TSH.B1–3-A; applying this factor to TFCPT1–10 is an extension of the earlier six-sounding MATLAB analysis. Strength curves start at 3.2 m with positive net resistance.','density_note':'CPT unit weight uses Robertson/Cabal correlation; seismic unit weight uses 8.32 log10(Vs) − 1.61 log10(z). Neither replaces the assumed geostatic unit weights.','lab_note':'Only intact undrained triaxial/DSS strength is shown. Anders/Mark imposed-pressure tests are excluded by default, as in MATLAB; an explicit option includes them.','DMT_note':'Existing Marchetti reduction and ID<1.2 screening; >20 / rupture readings excluded.','zone_counts':{z:sum(p['zone']==z for p in data['points']) for z in ['A','B']}}
+
+ from section_analysis import apply_sections
+ apply_sections(data)

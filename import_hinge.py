@@ -190,6 +190,8 @@ def main():
  if pi_differences:issues.append({'issue':f'{len(pi_differences)} classification records have a reported PI different from wL minus wP. Both reported and calculated values are retained.'})
  # Coordinates remain the QGIS authority. Do not locate DMT1a or test pile-area records by proximity.
  base.update(points=list(points.values()),unlocated=list(unlocated.values()),datasets=datasets,imports=imports,issues=issues,unmapped=[{'identifier':p['name'],'dataset':', '.join(p['rows'])} for p in unlocated.values()],generated='2026-12-02')
+ from section_analysis import apply_overview_metadata
+ apply_overview_metadata(base,site/'Test site hinge_overview_v4.xlsx')
  apply_analysis(base,OUT)
  out=json.dumps(base,ensure_ascii=False,separators=(',',':'),allow_nan=False);(OUT/'data.json').write_text(out);render(base)
  counts=collections.Counter()

@@ -103,3 +103,13 @@ The 2400 × 1320 pixel GeoDanmark / Datafordeleren Ortofoto forår snapshot was 
 - [GeoTeaching](https://kks-au.github.io/GeoTeaching/)
 
 The Hinge tables are working research data with no general reuse licence assigned in this repository. Other studies retain their own licences and citations. A private GitHub repository does not by itself guarantee a private GitHub Pages website.
+
+### West–east cross sections
+
+Below the shared profile plot, select Zone A or Zone B for a separate west–east projection. Zone A includes eight boreholes and ten CPT/SCPT locations; Zone B includes two boreholes and six CPTs. The two displayed layers are **Clay till / fill** and **Eocene / Søvind Marl**. Three borehole boundaries are the recorded GEUS basal Eocene interval tops (2.8, 3.4 and 3.25 m); seven more are the overview’s “Depth to Eocene clay” values. These boundary picks do not invent continuous 2017 AGS geology.
+
+Terrain levels come from `Test site hinge_overview_v4.xlsx`, column I in **Boreholes** and **CPTU SCPT**, explicitly labelled **DVR90**. Every section location has a matched terrain level with sheet, row and cell provenance. Elevation = ground level minus investigation depth. The precise 2019 GeoGIS boundary depth takes precedence over the overview’s rounded depth (3.25 m versus 3.3 m at TSH.B3-A).
+
+CPT candidates are provisional signal changes, not formation identifications: 0.25 m median bins of log qt, log Rf and u2, scaled by median absolute deviation, fitted as two regimes over 0.5–8 m with a candidate between 1–6 m. Review qt, u2 or fs traces and edit or clear picks in the location table. The fixed 3.2 m geostatic assumption is not used to pick the boundary.
+
+All eligible locations in each QGIS zone are projected to their mean northing; the overview shows the line and perpendicular offsets. Offsets and source links are listed. Dashed terrain/boundary connectors are schematic interpolation in projection; no continuous geological surface is asserted. Columns end at the recorded investigation depth. Section controls are independent of depth-profile controls. Exclude individual investigations, export picks and terrain/boundary elevations as CSV, or export the section as SVG. User edits last for the browser session; export CSV to retain them.
