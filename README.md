@@ -2,7 +2,11 @@
 
 Geotechnical research data portal by Kenny K. Sørensen, Aarhus University.
 
-Private development repository. GitHub Pages publication is not enabled.
+Public research repository and GitHub Pages viewer.
+
+**[Open the public GeoData viewer](https://kks-au.github.io/GeoData/)** · **[Open the public Hinge viewer](https://kks-au.github.io/GeoData/#hinge)**
+
+The public viewer includes maps, data plots, CSV exports and the Google Earth fly-in. Original research-file links require the local companion server.
 
 **[Open the GeoData viewer locally](http://127.0.0.1:8765/)** · **[Open the Hinge map and profiles](http://127.0.0.1:8765/#hinge)**
 
@@ -102,7 +106,7 @@ The 2400 × 1320 pixel GeoDanmark / Datafordeleren Ortofoto forår snapshot was 
 - [Rate-test dataset and citation: DOI 10.5281/zenodo.22793529](https://doi.org/10.5281/zenodo.22793529)
 - [GeoTeaching](https://kks-au.github.io/GeoTeaching/)
 
-The Hinge tables are working research data with no general reuse licence assigned in this repository. Other studies retain their own licences and citations. A private GitHub repository does not by itself guarantee a private GitHub Pages website.
+The Hinge tables are working research data with no general reuse licence assigned in this repository. Other studies retain their own licences and citations. 
 
 ### West–east cross sections
 
@@ -117,3 +121,7 @@ All eligible locations in each QGIS zone are projected to their mean northing; t
 ### Google Earth export
 
 [Download Hinge boundaries, test piles and CPT locations](exports/Hinge_boundaries_piles_CPT.kml). Download the raw KML from GitHub and open it in Google Earth. Separate folders contain the site outline and zones, 8 bored test piles, 2 driven test piles, 17 CPT locations and 2 combined SCPT/DMT locations. Coordinates are transformed from EPSG:25832 to WGS84; features clamp to Google Earth terrain. Rebuild with `python3 scripts/export_hinge_kml.py` using the installed QGIS/GDAL executable.
+
+### Hinge fly-in video
+
+Above the Hinge site overview, expand **Watch the Hinge test site fly-in** to play or download the Google Earth animation. Playback starts on request; the MP4 is not preloaded. Keep `assets/hinge-fly-in.mp4` with the viewer. Restart `serve.py` after this update so its asset route is available.
