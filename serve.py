@@ -21,7 +21,7 @@ class Handler(SimpleHTTPRequestHandler):
    if rel in ALLOWED and target.is_relative_to(SITE.resolve()):return str(target)
    return str(ROOT/'__not_available__')
   if path in SEM_ASSETS or path in PARTNER_ASSETS:return str(ROOT/path.lstrip('/'))
-  if path in ['/assets/denmark-eocene.png','/assets/denmark-google-earth.png','/reference-pages.js','/mineralogy-viewer.js','/topic-pages.js','/REFERENCES.md','/README.md','/exports/Hinge_boundaries_piles_CPT.kml','/assets/hinge_orthophoto.png','/assets/hinge-fly-in.mp4','/assets/hinge-contours.png','/assets/denmark.geojson','/assets/eocene-succession.png','/assets/geomorphology-geus.png','/assets/cpt-sbt-reference.png']:
+  if path in ['/assets/denmark-eocene.png','/assets/denmark-google-earth.png','/reference-pages.js','/figure-style.js','/mineralogy-viewer.js','/topic-pages.js','/REFERENCES.md','/README.md','/exports/Hinge_boundaries_piles_CPT.kml','/assets/hinge_orthophoto.png','/assets/hinge-fly-in.mp4','/assets/hinge-contours.png','/assets/denmark.geojson','/assets/eocene-succession.png','/assets/geomorphology-geus.png','/assets/cpt-sbt-reference.png']:
    return str(ROOT/path.lstrip('/'))
   if path in ['/','/index.html']:return str(ROOT/'index.html')
   return str(ROOT/'__not_available__')

@@ -60,17 +60,16 @@ function drawTopicScatter(svg,rows){
  svg.setAttribute('viewBox','0 0 760 690');svg.style.minWidth='';
  let xmax=Math.ceil(Math.max(100,...rows.map(r=>r.value))/50)*50,ymax=Math.ceil(Math.max(80,...rows.map(r=>r.ordinate),.9*(xmax-8))/20)*20;
  const X=x=>85+x/xmax*625,Y=y=>610-y/ymax*545;
- for(let t of axisTicks(0,xmax,true))svg.append(el('line',{x1:X(t.value),x2:X(t.value),y1:65,y2:610,stroke:'#e2e8ec'}),el('text',{x:X(t.value),y:637,'text-anchor':'middle','font-size':16},t.label));
- for(let t of axisTicks(0,ymax,true))svg.append(el('line',{x1:85,x2:710,y1:Y(t.value),y2:Y(t.value),stroke:'#e2e8ec'}),el('text',{x:72,y:Y(t.value)+5,'text-anchor':'end','font-size':16},t.label));
+ figureAxes(svg,{xTicks:axisTicks(0,xmax,true).map(t=>({...t,position:X(t.value)})),yTicks:axisTicks(0,ymax,true).map(t=>({...t,position:Y(t.value)})),grid:$('#figure-grid').checked});
  for(let[ratio,start,label,dash]of [[.73,20,'A-line',''],[.9,8,'U-line','6 4']]){svg.append(el('line',{x1:X(start),x2:X(xmax),y1:Y(0),y2:Y(ratio*(xmax-start)),stroke:'#667e88','stroke-width':1.4,'stroke-dasharray':dash}));let at=xmax*.75;svg.append(el('text',{x:X(at),y:Y(ratio*(at-start))-8,'font-size':14},label));}
  svg.append(el('line',{x1:X(50),x2:X(50),y1:65,y2:610,stroke:'#9baab3','stroke-dasharray':'4 4'}),el('text',{x:395,y:673,'text-anchor':'middle','font-size':17},'Liquid limit wL (%)'),el('text',{x:23,y:335,transform:'rotate(-90 23 335)','text-anchor':'middle','font-size':17},'Plasticity index IP (%)'));
  for(let r of rows){let n=markerSymbol('circle',X(r.value),Y(r.ordinate),5.5,'white',locationColor(r.location));n.setAttribute('data-location',r.location);n.append(el('title',{},`${r.location} · ${r.depth_m} m · wL=${r.value}%, IP=${r.ordinate}%\n${r.record.source}:${r.record.source_row}`));svg.append(n);}return rows.length;
 }
 function drawCPTChart(svg,rows){
  svg.setAttribute('viewBox','0 0 1040 790');svg.style.minWidth='900px';
- const layers=['Clay till / Fill','Eocene / Søvind Marl'];let displayed=0;
+ figureCanvas(svg);const layers=['Clay till / Fill','Eocene / Søvind Marl'];let displayed=0;
  layers.forEach((layer,i)=>{
-  let x=75+i*500,y=85,w=360,h=450;svg.append(el('text',{x:x+w/2,y:35,'text-anchor':'middle','font-size':21,'font-weight':600},layer));
+  let x=75+i*500,y=85,w=360,h=450;figurePanel(svg,x,35,i);svg.append(el('text',{x:x+w/2,y:35,'text-anchor':'middle','font-size':18,'font-weight':400},layer));
   // Crop only the source chart frame, retaining the original nine-zone boundaries.
   let image=el('svg',{x,y,width:w,height:h,viewBox:D.page_data.chart_image.frame.join(' '),preserveAspectRatio:'none'});image.append(el('image',{href:D.page_data.chart_data_uri,width:D.page_data.chart_image.width,height:D.page_data.chart_image.height}));svg.append(image);
   const X=f=>x+(Math.log10(f)+1)/2*w,Y=q=>y+h-Math.log10(q)/3*h;

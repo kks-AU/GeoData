@@ -189,4 +189,13 @@ All 16 method/replicate estimates are checked against the exact peak lists; mean
 
 The site now includes separate Literature and Parameter overview pages. Published-paper links point to AU Pure/ResearchGate records where identified; student projects are bibliographic references only. The Søvind Marl overview reports screened record-level ranges and medians, with counts, source fields and depth coverage in CSV. Measured values, correlations, clay interpretations and unlocated area chemistry are identified separately; missing site-wide parameters remain unquantified. XRD now uses one selectable sample and overlaid conditions with no phase labels. Interpretation uncertainty includes systematic method effects beyond the A/B repeatability statistics. Site overview uses the owner-supplied Google Earth screenshot with the Hinge location labelled. The original regional Eocene-clay map is retained on Engineering Geology. Terrain contours display the original QGIS WMS snapshot without added styling or elevation labels.
 
-Map display update: the Denmark figure is extracted directly from Simonsen & Sørensen (2018), Figure 1 (539 × 821 pixels), replacing the 185 × 282 screenshot. Contours retain the original thin raster geometry with a contrast halo, without morphological thickening. Upright vector elevation annotations are transcribed from the saved WMS labels; no new terrain measurements or interpolated contours are generated.
+The regional Eocene-clay figure on Engineering Geology is extracted directly from Simonsen & Sørensen (2018), Figure 1 (539 × 821 pixels). Site overview uses the supplied Google Earth screenshot. Terrain contours retain the unmodified QGIS WMS snapshot.
+
+
+### Scientific figure presentation
+
+The plotting pages use white backgrounds, Arial/Helvetica text, framed axes with inward ticks, consistent mathematical subscripts, and optional horizontal gridlines (off by default). CPT/DMT panels share depth ticks and use panel letters. Location colours and line patterns remain stable when filtering; open laboratory markers are drawn over the continuous field curves. XRD condition keys sit below the data.
+
+Use **Expand figure** beside the main plot to inspect a multipanel figure across the available window. Its **Download SVG** button exports the same selected data as the standard SVG button, with editable text, vector traces, wrapped legends and selection information. Effective-strength exports also include aligned specimen references, state, water-limit and calcite columns below the figure. The original measurements, reductions, exclusions and axis scaling conventions are retained; no smoothing or downsampling is introduced.
+
+The presentation follows the axis, typography and accessibility principles in the [Nature research figure guide](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/). Final dimensions, type size and file format should be set for the receiving journal.
