@@ -290,6 +290,39 @@ text(ax,145,40,'Silt side of A-line','Color',[.35 .35 .35]);
 title(ax,'Hinge | Casagrande plasticity chart'); legend(ax,'Location','northwest');
 finish(f,figDir,'09_casagrande');
 
+%% 10. Effective failure strengths, with numbered specimen key below plots
+EFpath=fullfile(dataDir,'effective_failure.csv'); EFopts=detectImportOptions(EFpath,'TextType','string');
+EFopts=setvartype(EFopts,{'wl_reported','depth_reported','sample_state','test_type','plot_test_no','test_id'},'string');
+EF=readtable(EFpath,EFopts);
+f=figure('Position',[100 100 1500 1000]); tt=tiledlayout(f,1,2,'TileSpacing','compact');tt.OuterPosition=[0 .30 1 .70];
+recon=contains(lower(EF.sample_state),"recon"); ext=contains(EF.test_type,"CIUE"); drained=contains(EF.test_type,"CID");
+groups={~recon & ~ext & ~drained,~recon & ext,~recon & drained,recon};
+labels={"Intact compression","Intact extension","Intact drained","Reconstituted compression"};
+shapes={'^','v','o','s'}; colours={[.03 .36 .61],[.8 .4 .1],[.03 .49 .41],[.64 .15 .50]};
+for j=1:2
+ ax=nexttile(tt); hold(ax,'on');
+ if j==1, x=EF.p_failure_kPa; y=EF.q_failure_kPa; xl="p′ = (σ′v + 2σ′h)/3 (kPa)"; yl="q = σ′v − σ′h (kPa)";
+ else, x=EF.s_failure_kPa; y=EF.t_failure_kPa; xl="s′ = (σ′v + σ′h)/2 (kPa)"; yl="t = (σ′v − σ′h)/2 (kPa)";end
+ for g=1:4
+  plot(ax,x(groups{g}),y(groups{g}),shapes{g},'LineStyle','none','MarkerSize',8,'MarkerFaceColor','w','Color',colours{g},'LineWidth',1.5,'DisplayName',labels{g});
+ end
+ for k=1:height(EF), text(ax,x(k)+3,y(k)+3,EF.plot_test_no(k),'FontSize',8,'Interpreter','none');end
+ yline(ax,0,':','HandleVisibility','off');grid(ax,'on');xlabel(ax,xl);ylabel(ax,yl);legend(ax,'Location','northwest','FontSize',8);xlim(ax,[0 max(x)*1.15]);
+end
+title(tt,{'Hinge | Effective stresses at failure','Intact and reconstituted specimens; numbered property key below'});
+for col=1:3
+ textLines="Test | Lab no. | State | wL (%) | Calcite (%)";
+ for k=(col-1)*7+1:min(col*7,height(EF))
+  wl=string(EF.wl_reported(k));if ismissing(wl)||wl==""||wl=="NaN",wl="—";end
+  wl=replace(replace(wl," (tap)","")," (deionised)","");
+  ca="—";if isfinite(EF.calcite_percent(k)),ca=string(EF.calcite_percent(k));end
+  lab=EF.test_id(k);if ismissing(lab)||lab=="",lab="—";end
+  textLines=textLines+newline+EF.plot_test_no(k)+" | "+lab+" | "+EF.sample_state(k)+" | "+wl+" | "+ca;
+ end
+ annotation(f,'textbox',[.025+(col-1)*.325 .025 .32 .23],'String',textLines,'Interpreter','none','EdgeColor',[.8 .85 .88],'FontSize',8);
+end
+finish(f,figDir,'10_effective_strength');
+
 fid=fopen(fullfile(here,'calibration_summary.txt'),'w');
 fprintf(fid,'Nkt = %.6f\nPairs = %d\nRMSE = %.3f kPa\nMean bias = %.3f kPa\n',Nkt,height(pairs),rmse,bias);
 fclose(fid);

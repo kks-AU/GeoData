@@ -1,0 +1,22 @@
+location_id,depth_m,depth_reported,sample,test_id,test_type,sample_state,laboratory,sigma_v_failure_kPa,sigma_h_failure_kPa,p_failure_kPa,q_failure_kPa,s_failure_kPa,t_failure_kPa,wl_percent,wl_reported,calcite_percent,source,source_sheet,source_row,stress_source_cells,index_source_cells,plot_test_no
+TFVWP2FG,8.35,8.35,4,AC1,CIUC,Intact,Anders og Mark MSc,428.0,164.0,252.0,264.0,296.0,132.0,163.0,163,,Test site hinge_overview_v4.xlsx,Lab test data,7,AC7:AH7,V7;Z7,T01
+TFVWP2FG,10.35,10.35,7,AC2,CIUC,Intact,Anders og Mark MSc,280.6666666666667,105.66666666666667,164.0,175.0,193.16666666666669,87.5,207.0,207,,Test site hinge_overview_v4.xlsx,Lab test data,8,AC8:AH8,V8;Z8,T02
+TFVWP2FG,8.35,8.35,4,AC3,CIUC,Intact,Anders og Mark MSc,177.0,45.0,89.0,132.0,111.0,66.0,139.0,139,,Test site hinge_overview_v4.xlsx,Lab test data,9,AC9:AH9,V9;Z9,T03
+TFVWP2FG,12.35,12.35,10,LE1,CIUE - lateral ext,Intact,Anders og Mark MSc,361.0,166.0,231.0,195.0,263.5,97.5,160.0,160,,Test site hinge_overview_v4.xlsx,Lab test data,10,AC10:AH10,V10;Z10,T04
+TFVWP2FG,12.35,12.35,10,AE2,CIUE - axial ext,Intact,Anders og Mark MSc,99.66666666666666,236.66666666666666,191.0,-137.0,168.16666666666666,-68.5,168.0,168,,Test site hinge_overview_v4.xlsx,Lab test data,11,AC11:AH11,V11;Z11,T05
+TFVWP2FG,14.35,14.35,12,AE3,CIUE - axial ext,Intact,Anders og Mark MSc,162.0,351.0,288.0,-189.0,256.5,-94.5,165.0,165,,Test site hinge_overview_v4.xlsx,Lab test data,12,AC12:AH12,V12;Z12,T06
+TFVWP2FG,12.35,12.35,10,AE5,CIUE - axial ext,Intact,Anders og Mark MSc,69.66666666666666,224.66666666666666,173.0,-155.0,147.16666666666666,-77.5,226.0,226,,Test site hinge_overview_v4.xlsx,Lab test data,13,AC13:AH13,V13;Z13,T07
+TSH.B3(B),8.35,8.35,17A,B3_intact,CIUC,Intact,Camilla MSc,157.33333333333334,44.333333333333336,82.0,113.0,100.83333333333334,56.5,174.0,174,8.8,Test site hinge_overview_v4.xlsx,Lab test data,14,AC14:AH14,V14;Z14,T08
+TSH B2-C,6.8,6.8,,,CIU + SRS,Intact,Astrid og Victor MSc,170.0,59.0,96.0,111.0,114.5,55.5,149.6,149.6,10.8,Test site hinge_overview_v4.xlsx,Lab test data,37,AC37:AH37,V37;Z37,T09
+TSH B2-C,5.3,5.3,,,CID + SRS,Intact,Astrid og Victor MSc,241.33333333333331,101.33333333333334,148.0,139.99999999999997,171.33333333333331,69.99999999999999,121.4,121.4,11.4,Test site hinge_overview_v4.xlsx,Lab test data,38,AC38:AH38,V38;Z38,T10
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,1 / 6A,NC-200,CIU + SRS,Recon,Astrid og Victor MSc,172.0,58.0,96.0,114.0,115.0,57.0,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,44,AC44:AH44,V44;Z44,T11
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,1 / 6A,OC5-100,CIU + SRS,Recon,Astrid og Victor MSc,298.0,100.0,166.0,198.0,199.0,99.0,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,45,AC45:AH45,V45;Z45,T12
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,1 / 6A,OC7-100,CIU + SRS,Recon,Astrid og Victor MSc,267.66666666666663,80.66666666666667,143.0,186.99999999999994,174.16666666666666,93.49999999999997,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,46,AC46:AH46,V46;Z46,T13
+TSH.B1-C,3.5,3.5,7AA,1,CIU,Intact,GEO Lyngby,257.0,51.0,119.66666666666667,206.0,154.0,103.0,128.9,128.9,4.27,Test site hinge_overview_v4.xlsx,Lab test data,50,AC50:AH50,V50;Z50,T14
+TSH.B1-C,6.8,6.8,14AA,3,CIU,Intact,GEO Lyngby,297.0,86.0,156.33333333333334,211.0,191.5,105.5,,,,Test site hinge_overview_v4.xlsx,Lab test data,51,AC51:AH51,V51;Z51,T15
+TSH.B3-C,5.1,5.1,10AA,2,CIU,Intact,GEO Lyngby,236.0,78.0,130.66666666666666,158.0,157.0,79.0,138.2,138.2,12.3,Test site hinge_overview_v4.xlsx,Lab test data,52,AC52:AH52,V52;Z52,T16
+TSH.B3-C,8.4,8.4,17AA,2,CIU,Intact,GEO Lyngby,245.0,80.0,135.0,165.0,162.5,82.5,159.9,159.9,27.85,Test site hinge_overview_v4.xlsx,Lab test data,53,AC53:AH53,V53;Z53,T17
+TSH.B1-C,4.9,4.9,10AA,1,CIU,Intact,GEO Lyngby,258.0,73.0,134.66666666666666,185.0,165.5,92.5,134.0,134,19.74,Test site hinge_overview_v4.xlsx,Lab test data,54,AC54:AH54,V54;Z54,T18
+TSH.B1-C,8.5,8.5,17AA,1,CIU,Intact,GEO Lyngby,376.0,114.0,201.33333333333334,262.0,245.0,131.0,182.5,182.5,22.21,Test site hinge_overview_v4.xlsx,Lab test data,55,AC55:AH55,V55;Z55,T19
+TSH.B2-C,8.5,8.5,17AA,2,CIU,Intact,GEO Lyngby,220.0,89.0,132.66666666666666,131.0,154.5,65.5,146.5,146.5,21.72,Test site hinge_overview_v4.xlsx,Lab test data,56,AC56:AH56,V56;Z56,T20
+TSH.B3-C,6.3,6.3,13AA,2,CIU,Intact,GEO Lyngby,194.0,71.0,112.0,123.0,132.5,61.5,151.9,151.9,19.45,Test site hinge_overview_v4.xlsx,Lab test data,57,AC57:AH57,V57;Z57,T21

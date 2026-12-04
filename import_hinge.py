@@ -193,6 +193,8 @@ def main():
  base.update(points=list(points.values()),unlocated=list(unlocated.values()),datasets=datasets,imports=imports,issues=issues,unmapped=[{'identifier':p['name'],'dataset':', '.join(p['rows'])} for p in unlocated.values()],generated='2026-12-02')
  from section_analysis import apply_overview_metadata
  apply_overview_metadata(base,site/'Test site hinge_overview_v4.xlsx')
+ from effective_strength import apply_effective_strength
+ apply_effective_strength(base,site/'Test site hinge_overview_v4.xlsx')
  apply_analysis(base,OUT)
  out=json.dumps(base,ensure_ascii=False,separators=(',',':'),allow_nan=False);(OUT/'data.json').write_text(out);render(base)
  counts=collections.Counter()
