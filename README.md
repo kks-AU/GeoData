@@ -120,6 +120,8 @@ All eligible locations in each QGIS zone are projected to their mean northing; t
 
 ### Google Earth export
 
+[Download labelled Hinge site location — Denmark overview](exports/Hinge_test_site_location.kml). Open the KML in Google Earth to show a red site marker labelled **Hinge test site** at 56.385858° N, 10.050193° E, with a Denmark-wide opening view.
+
 [Download Hinge boundaries, test piles and CPT locations](exports/Hinge_boundaries_piles_CPT.kml). Download the raw KML from GitHub and open it in Google Earth. Separate folders contain the site outline and zones, 8 bored test piles, 2 driven test piles, 17 CPT locations and 2 combined SCPT/DMT locations. Coordinates are transformed from EPSG:25832 to WGS84; features clamp to Google Earth terrain. Rebuild with `python3 scripts/export_hinge_kml.py` using the installed QGIS/GDAL executable.
 
 ### Hinge fly-in video

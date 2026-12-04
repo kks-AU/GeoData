@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Hinge test site — Denmark location</name>
+    <description>Site location supplied by the site owner. WGS84 geographic coordinates: latitude 56.385858, longitude 10.050193. Open in Google Earth for a Denmark overview with the Hinge test site labelled.</description>
+    <LookAt>
+      <longitude>10.2</longitude>
+      <latitude>56.1</latitude>
+      <altitude>0</altitude>
+      <heading>0</heading>
+      <tilt>0</tilt>
+      <range>800000</range>
+      <altitudeMode>clampToGround</altitudeMode>
+    </LookAt>
+    <Style id="hinge-location">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.3</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>1.3</scale></LabelStyle>
+      <BalloonStyle><text><![CDATA[<h3>$[name]</h3>$[description]]]></text></BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>Hinge test site</name>
+      <visibility>1</visibility>
+      <description><![CDATA[<p><b>Hinge test site, near Randers, Denmark</b></p><p>Established in 2018 by Aarhus University in collaboration with project partners to support research into soil–structure interaction and the mechanical behaviour of challenging Danish soils.</p><p>Approximately 3,000 m², near Leca Denmark A/S.<br/>Askildrupvej 85, 8940 Randers, Denmark.</p><p>Latitude: 56.385858° N<br/>Longitude: 10.050193° E</p><p><a href="https://kks-au.github.io/GeoData/#hinge/site">Open GeoData site overview</a></p>]]></description>
+      <styleUrl>#hinge-location</styleUrl>
+      <LookAt>
+        <longitude>10.2</longitude>
+        <latitude>56.1</latitude>
+        <altitude>0</altitude>
+        <heading>0</heading>
+        <tilt>0</tilt>
+        <range>800000</range>
+        <altitudeMode>clampToGround</altitudeMode>
+      </LookAt>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>10.050193,56.385858,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
