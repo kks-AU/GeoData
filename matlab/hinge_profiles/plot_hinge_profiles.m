@@ -71,7 +71,7 @@ bias=mean(pairs.prediction_kPa-pairs.cfv_kPa);
 C.su_kPa=C.qnet_kPa/Nkt;
 writetable(pairs,fullfile(here,'calibration_pairs.csv'));
 writetable(C,fullfile(here,'processed_cpt.csv'));
-% Export SBT/Ic boundary candidates for all sixteen available CPT/SCPT profiles.
+% Export SBT/Ic boundary candidates for all available CPT/SCPT profiles (SCPT0 uses adopted a=0.75).
 writeSBTBoundaries(C,fullfile(here,'cpt_sbt_boundaries.csv'));
 
 %% DMT1, DMT1a and DMT2: readings and Marchetti correlations
@@ -147,18 +147,18 @@ finish(f,figDir,'01_undrained_strength');
 f=figure('Position',[130 100 900 800]); t=tiledlayout(f,1,2,'TileSpacing','compact');
 for j=1:2
     ax=nexttile(t); hold(ax,'on');
-    for n=1:2
+    for n=0:2
         s=S(S.sounding=="SCPT"+n,:);
         if j==1, x=s.Vs_m_s; else, x=s.G0_MPa; end
-        plot(ax,x,s.depth_m,'-o','Color',colors(n,:), ...
-            'MarkerFaceColor',colors(n,:),'DisplayName',"SCPT"+n);
+        plot(ax,x,s.depth_m,'-o','Color',colors(n+1,:), ...
+            'MarkerFaceColor',colors(n+1,:),'DisplayName',"SCPT"+n);
     end
-    style(ax,12);
+    style(ax,max(12,2*ceil(max(S.depth_m)/2)));
     if j==1, xlabel(ax,'Shear-wave velocity, V_s (m/s)');
     else, xlabel(ax,'Small-strain shear modulus, G_0 (MPa)'); end
     legend(ax,'Location','southeast');
 end
-title(t,{'Hinge | Seismic CPT','G_0 = (\gamma/g)V_s^2; interval midpoint depths'});
+title(t,{'Hinge | Seismic CPT','G_0 = (\gamma/g)V_s^2; SCPT0 source depths; SCPT1/2 interval midpoints'});
 finish(f,figDir,'02_seismic_Vs_G0');
 
 %% 3. Natural water content and Atterberg limits
@@ -211,10 +211,10 @@ for n=1:numel(ids)
     plot(ax,1000*c.gamma_CPT_kN_m3/9.81,c.depth_m,'Color',colors(n,:), ...
         'DisplayName',strrep(ids(n),'.',' ')+" CPT correlation");
 end
-for n=1:2
+for n=0:2
     s=S(S.sounding=="SCPT"+n,:);
     g=8.32*log10(s.Vs_m_s)-1.61*log10(s.depth_m);
-    plot(ax,1000*g/9.81,s.depth_m,'--o','Color',colors(n,:), ...
+    plot(ax,1000*g/9.81,s.depth_m,'--o','Color',colors(n+1,:), ...
         'LineWidth',2,'DisplayName',"SCPT"+n+" V_s correlation");
 end
 plot(ax,1000*W.gamma_kN_m3/9.81,W.depth_m,'ko','LineStyle','none', ...

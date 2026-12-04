@@ -25,3 +25,14 @@ The parameter-specific **Methods and assumptions** dropdown below the plot links
 - **Geological boundary:** the steady Ic near 3 / increasing qc criterion and the reviewed TFCPT8 pick are site interpretations, not a published Ic-to-geological-age correlation. See [the README](README.md) for the boundary review workflow.
 
 Units, validity screens, exclusions and exact formulas are shown alongside each parameter in the viewer. References document provenance; they do not establish that the empirical relationships are calibrated for Søvind Marl.
+
+## Classification charts and geological figures
+
+- Casagrande, A. (1948), [Classification and Identification of Soils](https://doi.org/10.1061/TACEAT.0006109), Transactions ASCE 113, 901–930. Plasticity chart; A-line IP = 0.73(wL−20), U-line IP = 0.9(wL−8). Paired source-record limits are used; classification is not inferred from unpaired measurements.
+- Robertson (1990), normalized Qt–Fr soil-behaviour chart, reproduced in [Robertson & Cabal, Guide to CPT, Figure 24](https://www.cpt-robertson.com/PublicationsPDF/CPT-Guide-7th-2024.pdf). The user-supplied chart is the background for the split geological panels. Qt uses n=1, while the separate normalized depth panel uses iterative Qtn. SBT zones and geological formation groups are distinct.
+- Simonsen (2018), Eocene succession in the Danish Basin, redrawn after King et al. (2016). User-supplied figure and attribution; Søvind Marl Formation shaded grey. Full bibliographic details have not been supplied.
+- Geomorphology: Geoatlas © GEUS. User-supplied regional screenshot and site interpretation: transgressed marginal moraine, with clay pits south and west of the site.
+- Pore-water chemistry: Mark and Anders (2017), as attributed in `Plots/Plots of results_Hinge_v2.xlsx`, `Soil comp!B70:I79`. No additional salinity or chemical-speciation correlation is applied.
+- Denmark coastline: [Natural Earth](https://www.naturalearthdata.com/), public-domain 1:50m country geometry. Terrain contours: Datafordeleren DHM, `dhm_kurve_0_5_m`, from the site QGIS connection; retrieved 4 December 2026.
+
+SCPT0 (2018) assumptions authorized by the site owner: cone area ratio a=0.75 as for SCPT1/2, qt=qc+(1−a)u₂, and a 57.9 m DVR90 terrain proxy from SCPT1. These are not SCPT0 calibration or surveyed metadata. Raw cone penetration length is retained as nominal depth. Source seismic mean Vs uses paired left/right values and source γ=18 kN/m³ for G0. Coordinates and QGIS zone remain unconfirmed.

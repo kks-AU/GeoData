@@ -195,7 +195,11 @@ def main():
  apply_overview_metadata(base,site/'Test site hinge_overview_v4.xlsx')
  from effective_strength import apply_effective_strength
  apply_effective_strength(base,site/'Test site hinge_overview_v4.xlsx')
+ from site_pages import apply_page_data
+ apply_page_data(base,site)
  apply_analysis(base,OUT)
+ from site_pages import apply_page_layers
+ apply_page_layers(base)
  out=json.dumps(base,ensure_ascii=False,separators=(',',':'),allow_nan=False);(OUT/'data.json').write_text(out);render(base)
  counts=collections.Counter()
  for p in base['points']+base['unlocated']:

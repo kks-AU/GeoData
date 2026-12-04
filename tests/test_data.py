@@ -11,7 +11,7 @@ class HingeData(unittest.TestCase):
   cls.data=json.loads((ROOT/'data.json').read_text());cls.locations={p['name']:p for p in cls.data['points']+cls.data['unlocated']};cls.site=resolve_site()
  def all_rows(self,key):return [r for p in self.locations.values() for r in p['rows'].get(key,[])]
  def test_no_fabricated_coordinates(self):
-  self.assertEqual(len(self.data['points']),61);self.assertEqual({p['name'] for p in self.data['unlocated']},{'DMT1a','Test pile area','TFRP1 + TFVWP1FG'})
+  self.assertEqual(len(self.data['points']),61);self.assertEqual({p['name'] for p in self.data['unlocated']},{'DMT1a','Test pile area','TFRP1 + TFVWP1FG','Pore-water samples · A1/A2 (2017)','SCPT0'})
   self.assertTrue(all(p['x'] is None and p['y'] is None for p in self.data['unlocated']))
  def test_ags_record_counts_and_values(self):
   path=self.site/'Site investigation/Geotekniske boringer/2017 Geo - Thomas Rye Phd/91011_gg2020_export_v12.ags';g=parse_ags(path)
@@ -32,7 +32,7 @@ class HingeData(unittest.TestCase):
    byrow={r['source_row']:r for r in data}
    for i,r in expected:
     x=byrow[i];self.assertEqual(x['depth_m'],number(r[j]));self.assertEqual(x['qt_MPa'],number(r[j+7]));self.assertEqual(x['qc_MPa'],number(r[j+2]));self.assertEqual(x['fs_kPa'],number(r[j+3])*1000 if number(r[j+3]) is not None else None)
-  self.assertEqual(len(self.all_rows('cpt')),19532)
+  self.assertEqual(len(self.all_rows('cpt')),21813)
  def test_vane_and_classification_no_duplicate_export(self):
   self.assertEqual(len(self.all_rows('vane')),63)
   self.assertEqual(sum(r.get('record_kind')=='GeoGIS classification' for r in self.all_rows('classification')),80)
