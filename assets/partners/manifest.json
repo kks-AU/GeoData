@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Aarhus University",
+    "role": "partner",
+    "website": "https://www.au.dk/en/",
+    "file": "aarhus-university.png",
+    "source": "https://medarbejdere.au.dk/fileadmin/www.medarbejdere.au.dk/Kommunikation/branding/Showcase/au_logo.zip (UK/BLUE/aulogo_uk_var2_blue.png)"
+  },
+  {
+    "name": "Aarsleff A/S",
+    "role": "partner",
+    "website": "https://www.aarsleff.dk/",
+    "file": "aarsleff.svg",
+    "source": "https://www.aarsleff.dk/assets/logo.svg"
+  },
+  {
+    "name": "Centrum Pæle",
+    "role": "partner",
+    "website": "https://centrumpaele.dk/",
+    "file": "centrum.png",
+    "source": "Old/Test site description_Hinge_v0.pdf, page 3 (original project acknowledgement logo)"
+  },
+  {
+    "name": "Geo",
+    "role": "partner",
+    "website": "https://www.geo.dk/",
+    "file": "geo.png",
+    "source": "https://www.geo.dk/media/1011/logo.png"
+  },
+  {
+    "name": "DTU",
+    "role": "partner",
+    "website": "https://www.dtu.dk/english",
+    "file": "dtu.png",
+    "source": "TS-2021-04_Test site description_Hinge_v0.docx; nmGeo wordmark from matching Old/Test site description_Hinge_v0.pdf, page 3"
+  },
+  {
+    "name": "Leca",
+    "role": "partner",
+    "website": "https://www.leca.dk/",
+    "file": "leca.png",
+    "source": "TS-2021-04_Test site description_Hinge_v0.docx; nmGeo wordmark from matching Old/Test site description_Hinge_v0.pdf, page 3"
+  },
+  {
+    "name": "nmGeo",
+    "role": "partner",
+    "website": null,
+    "file": "nmgeo.png",
+    "source": "TS-2021-04_Test site description_Hinge_v0.docx; nmGeo wordmark from matching Old/Test site description_Hinge_v0.pdf, page 3"
+  },
+  {
+    "name": "COWI",
+    "role": "partner",
+    "website": "https://www.cowi.com/",
+    "file": "cowi.png",
+    "source": "TS-2021-04_Test site description_Hinge_v0.docx; nmGeo wordmark from matching Old/Test site description_Hinge_v0.pdf, page 3"
+  },
+  {
+    "name": "COWIfonden",
+    "role": "funder",
+    "website": "https://www.cowifonden.com/",
+    "file": "cowifonden.png",
+    "source": "TS-2021-04_Test site description_Hinge_v0.docx; nmGeo wordmark from matching Old/Test site description_Hinge_v0.pdf, page 3"
+  },
+  {
+    "name": "Innovation Fund Denmark",
+    "role": "funder",
+    "website": "https://danmarksinnovationsfond.dk/",
+    "file": "innovation-fund-denmark.svg",
+    "source": "https://danmarksinnovationsfond.dk/wp-content/uploads/2026/06/di-logo-dark.svg"
+  }
+]
