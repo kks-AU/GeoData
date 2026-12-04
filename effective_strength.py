@@ -22,3 +22,26 @@ def apply_effective_strength(data,path):
   p['rows'].setdefault('effective_strength',[]).append(rec)
  w.close()
  data['datasets']['effective_strength']={'label':'Effective stress at laboratory failure','mode':'points','fields':{'p_failure_kPa':'Mean effective stress p′ (kPa)','q_failure_kPa':'Signed deviator stress q (kPa)','s_failure_kPa':'Effective stress s′ (kPa)','t_failure_kPa':'Signed shear stress t (kPa)','wl_percent':'Liquid limit (%)','calcite_percent':'Calcite (%)'},'note':'Failure summaries, not complete stress paths. Reconstituted composite samples retain their source description and have no inferred point coordinate or single depth.'}
+
+ apply_shear_strength(data,path)
+
+def apply_shear_strength(data,path):
+ import openpyxl
+ def number(v):return float(v) if isinstance(v,(int,float)) and math.isfinite(v) else None
+ def norm(v):return re.sub(r'[^A-Z0-9]','',str(v).upper()).replace('TSHBH','TSHB')
+ aliases={norm(a):p for p in data['points'] for a in [p['name'],*p['name'].split('/')]}
+ for p in data['points']+data.get('unlocated',[]):p['rows'].pop('shear_strength',None)
+ w=openpyxl.load_workbook(path,data_only=True,read_only=True);counts={'DSS':0,'RS':0}
+ for i,r in enumerate(w['Lab test data'].values,1):
+  if i<7 or str(r[8]) not in ['DSS','RS']:continue
+  kind=str(r[8]);counts[kind]+=1;name=str(r[0]);p=aliases.get(norm(name)) or next((p for p in data['unlocated'] if p['name']==name),None)
+  if p is None:continue
+  common={'location_id':name,'depth_m':number(r[7]),'depth_reported':str(r[7]),'test_id':str(r[2] or ''),'sample':str(r[1] or ''),'test_type':kind,'sample_state':str(r[9]),'test_family':kind,'wl_percent':number(r[21]),'wl_reported':str(r[21]) if r[21] is not None else None,'calcite_percent':number(r[25]),'source':path.name,'source_sheet':'Lab test data','source_row':i,'notes':str(r[63] or ''),'shear_strain_percent':number(r[42])}
+  stages=[(41,40,'')] if kind=='DSS' else [(44,45,'a'),(46,47,'b'),(48,49,'c')]
+  for normal,shear,suffix in stages:
+   x=number(r[normal]);y=number(r[shear])
+   if x is None or y is None:continue
+   rec={**common,'plot_test_no':('D' if kind=='DSS' else 'R')+f'{counts[kind]:02d}'+suffix,'sigma_normal_failure_kPa':x,'tau_failure_kPa':y,'result_type':'Reported DSS (15% strain)' if kind=='DSS' else 'Residual ring shear','stress_source_cells':f'{openpyxl.utils.get_column_letter(normal+1)}{i};{openpyxl.utils.get_column_letter(shear+1)}{i}'}
+   p['rows'].setdefault('shear_strength',[]).append(rec)
+ w.close()
+ data['datasets']['shear_strength']={'label':'DSS and residual ring shear stress pairs','mode':'points','fields':{'sigma_normal_failure_kPa':'Effective normal stress σ′n (kPa)','tau_failure_kPa':'Shear stress τ (kPa)'},'note':'DSS uses reported stresses at 15% shear strain; ring shear uses the three reported residual stress pairs. Sample-state qualifications and DSS source notes are retained.'}

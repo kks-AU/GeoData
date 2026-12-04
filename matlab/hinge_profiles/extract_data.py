@@ -101,3 +101,14 @@ for i,r in enumerate(rows('Test site hinge_overview_v4.xlsx','Lab test data'),1)
  sv=num(r[29]);sh=num(r[28])
  effective.append([r[0],num(r[7]),str(r[7]),str(r[1] or ''),str(r[2] or ''),str(r[8]),str(r[9]),str(r[60] or ''),sv,sh,(sv+2*sh)/3,sv-sh,(sv+sh)/2,(sv-sh)/2,num(r[21]),str(r[21] or ''),num(r[25]),'Test site hinge_overview_v4.xlsx','Lab test data',i,f'AC{i}:AH{i}',f'V{i};Z{i}',f'T{len(effective)+1:02d}'])
 out('effective_failure',['location_id','depth_m','depth_reported','sample','test_id','test_type','sample_state','laboratory','sigma_v_failure_kPa','sigma_h_failure_kPa','p_failure_kPa','q_failure_kPa','s_failure_kPa','t_failure_kPa','wl_percent','wl_reported','calcite_percent','source','source_sheet','source_row','stress_source_cells','index_source_cells','plot_test_no'],effective)
+
+# Direct DSS and residual ring-shear pairs; retain original sample states.
+shear=[];counts={'DSS':0,'RS':0}
+for i,r in enumerate(rows('Test site hinge_overview_v4.xlsx','Lab test data'),1):
+ if i<7 or str(r[8]) not in counts:continue
+ kind=str(r[8]);counts[kind]+=1
+ stages=[(41,40,'')] if kind=='DSS' else [(44,45,'a'),(46,47,'b'),(48,49,'c')]
+ for normal,tau,suffix in stages:
+  if not math.isfinite(num(r[normal])) or not math.isfinite(num(r[tau])):continue
+  shear.append([r[0],num(r[7]),str(r[7]),str(r[2] or ''),str(r[1] or ''),kind,str(r[9]),kind,num(r[21]),str(r[21] or ''),num(r[25]),'Test site hinge_overview_v4.xlsx','Lab test data',i,str(r[63] or ''),num(r[42]),('D' if kind=='DSS' else 'R')+f'{counts[kind]:02d}'+suffix,num(r[normal]),num(r[tau]),'Reported DSS (15% strain)' if kind=='DSS' else 'Residual ring shear','overview stress pair'])
+out('shear_failure',['location_id','depth_m','depth_reported','test_id','sample','test_type','sample_state','test_family','wl_percent','wl_reported','calcite_percent','source','source_sheet','source_row','notes','shear_strain_percent','plot_test_no','sigma_normal_failure_kPa','tau_failure_kPa','result_type','stress_source_cells'],shear)

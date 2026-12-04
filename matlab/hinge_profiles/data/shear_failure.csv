@@ -1,0 +1,14 @@
+location_id,depth_m,depth_reported,test_id,sample,test_type,sample_state,test_family,wl_percent,wl_reported,calcite_percent,source,source_sheet,source_row,notes,shear_strain_percent,plot_test_no,sigma_normal_failure_kPa,tau_failure_kPa,result_type,stress_source_cells
+TFVWP1FG,6.2,6.2,,3A,RS,Remoulded,RS,130.6,130.6,12.8,Test site hinge_overview_v4.xlsx,Lab test data,40,,,R02a,25.0,3.1783,Residual ring shear,AS40;AT40
+TFVWP1FG,6.2,6.2,,3A,RS,Remoulded,RS,130.6,130.6,12.8,Test site hinge_overview_v4.xlsx,Lab test data,40,,,R02b,50.0,7.44,Residual ring shear,AU40;AV40
+TFVWP1FG,6.2,6.2,,3A,RS,Remoulded,RS,130.6,130.6,12.8,Test site hinge_overview_v4.xlsx,Lab test data,40,,,R02c,100.0,14.82,Residual ring shear,AW40;AX40
+TSH B2-C,5.3,5.3,,,RS,Remoulded,RS,123.7,123.7,11.3,Test site hinge_overview_v4.xlsx,Lab test data,39,,,R01a,25.0,4.01,Residual ring shear,AS39;AT39
+TSH B2-C,5.3,5.3,,,RS,Remoulded,RS,123.7,123.7,11.3,Test site hinge_overview_v4.xlsx,Lab test data,39,,,R01b,50.0,7.886666666666667,Residual ring shear,AU39;AV39
+TSH B2-C,5.3,5.3,,,RS,Remoulded,RS,123.7,123.7,11.3,Test site hinge_overview_v4.xlsx,Lab test data,39,,,R01c,100.0,14.281500000000001,Residual ring shear,AW39;AX39
+TSH.B3-C,4.1,4.1,1,8AA,DSS,Intact,DSS,127.0,127,,Test site hinge_overview_v4.xlsx,Lab test data,58,"Results looks strange, very small quantities (a few g) used for water content",15.0,D01,41.6,23.4,Reported DSS (15% strain),AP58;AO58
+TSH.B3-C,5.17,5.17,1,10AA,DSS,Intact,DSS,129.0,129,,Test site hinge_overview_v4.xlsx,Lab test data,59,"Results looks strange, very small quantities (a few g) used for water content",15.0,D02,87.5,45.4,Reported DSS (15% strain),AP59;AO59
+TSH.B3-C,6.35,6.35,1,13AA,DSS,Intact,DSS,131.0,131,,Test site hinge_overview_v4.xlsx,Lab test data,60,"Results looks strange, very small quantities (a few g) used for water content",15.0,D03,63.6,42.0,Reported DSS (15% strain),AP60;AO60
+TSH.B3-C,8.45,8.45,1,17AA,DSS,Intact,DSS,169.0,169,,Test site hinge_overview_v4.xlsx,Lab test data,61,"Results looks strange, very small quantities (a few g) used for water content",15.0,D04,90.3,40.6,Reported DSS (15% strain),AP61;AO61
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,,1 / 6A,RS,Recon,RS,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,41,,,R03a,25.0,5.0,Residual ring shear,AS41;AT41
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,,1 / 6A,RS,Recon,RS,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,41,,,R03b,50.0,8.7,Residual ring shear,AU41;AV41
+TFRP1 + TFVWP1FG,,5-5.5 / 9-9.5,,1 / 6A,RS,Recon,RS,,159 (tap) / 159.5 (deionised),12.1,Test site hinge_overview_v4.xlsx,Lab test data,41,,,R03c,100.0,15.536666666666667,Residual ring shear,AW41;AX41

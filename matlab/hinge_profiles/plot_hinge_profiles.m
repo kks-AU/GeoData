@@ -323,6 +323,34 @@ for col=1:3
 end
 finish(f,figDir,'10_effective_strength');
 
+%% 11. Tau–sigma: triaxial Mohr circles, DSS and residual ring shear
+SF=readtable(fullfile(dataDir,'shear_failure.csv'),'TextType','string');
+f=figure('Position',[100 100 1500 1000]);ax=axes(f,'Position',[.09 .40 .87 .51]);hold(ax,'on');
+for g=1:4
+ idsGroup=find(groups{g});
+ for n=1:numel(idsGroup)
+  k=idsGroup(n);a=linspace(0,pi,100);rad=abs(EF.t_failure_kPa(k));circleStyle='-';if recon(k),circleStyle='--';end
+  h=plot(ax,EF.s_failure_kPa(k)+rad*cos(a),rad*sin(a),circleStyle,'Color',colours{g},'LineWidth',1.0);
+  if n==1,h.DisplayName=labels{g}+" (Mohr circles)";else,h.HandleVisibility='off';end
+  text(ax,EF.s_failure_kPa(k)+3,rad+3,EF.plot_test_no(k),'FontSize',7);
+ end
+end
+isDSS=SF.test_family=="DSS";isRecon=contains(lower(SF.sample_state),"recon");
+gs={isDSS,~isDSS & ~isRecon,~isDSS & isRecon};names={"Intact DSS (15% strain)","Remoulded ring shear (residual)","Reconstituted ring shear (residual)"};icons={'d','o','s'};cols={[.1 .1 .1],[.45 .33 .64],[.75 .14 .3]};
+for g=1:3
+ mask=gs{g};plot(ax,SF.sigma_normal_failure_kPa(mask),SF.tau_failure_kPa(mask),icons{g},'LineStyle','none','MarkerSize',5.5,'MarkerFaceColor','w','Color',cols{g},'LineWidth',1,'DisplayName',names{g});
+ for k=find(mask)',text(ax,SF.sigma_normal_failure_kPa(k)+3,SF.tau_failure_kPa(k)+3,SF.plot_test_no(k),'FontSize',7);end
+end
+grid(ax,'on');xlabel(ax,"Effective normal stress σ′n (kPa)");ylabel(ax,"Shear stress τ (kPa)");axis(ax,'equal');ylim(ax,[0 170]);xlim(ax,[0 470]);legend(ax,'Location','northeast','FontSize',8);
+title(ax,{'Hinge | Effective shear strength','Triaxial failure circles; reported DSS and residual ring-shear points'});
+key=[EF.plot_test_no+" | "+EF.sample_state;SF.plot_test_no+" | "+SF.sample_state+" | "+SF.test_family];
+for col=1:3
+ lines="Test | State | Test family";
+ for k=(col-1)*12+1:min(col*12,numel(key)),lines=lines+newline+key(k);end
+ annotation(f,'textbox',[.03+(col-1)*.325 .02 .31 .31],'String',lines,'Interpreter','none','FontSize',8,'EdgeColor',[.8 .85 .88]);
+end
+finish(f,figDir,'11_tau_sigma');
+
 fid=fopen(fullfile(here,'calibration_summary.txt'),'w');
 fprintf(fid,'Nkt = %.6f\nPairs = %d\nRMSE = %.3f kPa\nMean bias = %.3f kPa\n',Nkt,height(pairs),rmse,bias);
 fclose(fid);
