@@ -53,16 +53,16 @@ for j,ident in enumerate(a[0]):
  if not isinstance(ident,str) or not __import__('re').fullmatch(r'TFCPT\d+',ident):continue
  assert str(a[2][j+2]).lower()=='mpa' and str(a[2][j+3]).lower()=='mpa'
  for i,r in enumerate(a[3:],4):
-  if math.isfinite(num(r[j])):cpt.append([ident,num(r[j]),num(r[j+7]),num(r[j+5]),num(r[j+3])*1000,f,i])
+  if math.isfinite(num(r[j])):cpt.append([ident,num(r[j]),num(r[j+7]),num(r[j+5]),num(r[j+3])*1000,f,i,num(r[j+2])])
 for n in range(1,5):
  f=f'Field test/CPTu/2019 Aarsleff_COWI-Jannie Knudsen Phd/TSH.CPT{n}_CPT Data.xlsx'
  for i,r in enumerate(rows(f,'CPT Data'),1):
-  if i>1 and math.isfinite(num(r[1])): cpt.append([f'TSH.CPT{n}',num(r[1]),num(r[8]),num(r[6]),num(r[4])*1000,f,i])
+  if i>1 and math.isfinite(num(r[1])): cpt.append([f'TSH.CPT{n}',num(r[1]),num(r[8]),num(r[6]),num(r[4])*1000,f,i,num(r[3])])
 f='Field test/CPTu/2022 Geo test site characterisation/205931_CPT_Rådata_mod.xlsx'
 for n in [1,2]:
  for i,r in enumerate(rows(f,f'SCPT{n}'),1):
-  if i>=13 and math.isfinite(num(r[2])): cpt.append([f'SCPT{n}',num(r[2]),num(r[8]),num(r[6]),num(r[5])*1000,f,i])
-out('cpt',['sounding','depth_m','qt_MPa','u2_MPa','fs_kPa','source','source_row'],cpt)
+  if i>=13 and math.isfinite(num(r[2])): cpt.append([f'SCPT{n}',num(r[2]),num(r[8]),num(r[6]),num(r[5])*1000,f,i,num(r[3])])
+out('cpt',['sounding','depth_m','qt_MPa','u2_MPa','fs_kPa','source','source_row','qc_MPa'],cpt)
 seismic=[]
 for n in [1,2]:
  f=f'Field test/Seismic CPT/2021 Geo/SCPT{n}_tabulated_results_v1.xlsx'

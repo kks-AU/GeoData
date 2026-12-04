@@ -323,26 +323,48 @@ function finish(f,d,name)
 end
 
 function writeSBTBoundaries(C,path)
-% SBTn 2–4 corresponds to Ic >= 2.6; behaviour classes, not mineralogy.
-% Boundary fits use Ic alone; qt/u2/fs are not fitted directly.
+% Start of settled Ic near 3, not the initial transition/overshoot.
+% Ic is preferred; a sustained measured qc rise is the alternative.
 ids=unique(C.sounding,'stable');
-T=table('Size',[0 5],'VariableTypes',{'string','double','double','double','double'}, ...
- 'VariableNames',{'sounding','boundary_depth_m','upper_Ic','lower_Ic','clay_silt_fraction'});
+T=table('Size',[0 9],'VariableTypes',{'string','double','string','double','double','double','double','double','double'}, ...
+ 'VariableNames',{'sounding','boundary_depth_m','criterion','Ic_candidate_m','qc_candidate_m','median_value','slope_per_m','fraction','R2'});
 for k=1:numel(ids)
- c=C(C.sounding==ids(k) & C.depth_m>=0.5 & C.depth_m<8 & isfinite(C.Ic),:);
- bins=unique(floor(c.depth_m/0.25)); z=[]; v=[];
- for j=1:numel(bins)
-  values=c.Ic(floor(c.depth_m/0.25)==bins(j));
-  if numel(values)>=3, z(end+1)=(bins(j)+0.5)*0.25; v(end+1)=median(values); end
+ c=C(C.sounding==ids(k) & C.depth_m>=0.5,:); bb=floor(c.depth_m/0.25);
+ binmax=max(bb); med=nan(binmax+1,2);
+ for b=unique(bb)'
+  for field=1:2
+   if field==1, vals=c.Ic(bb==b); else, vals=c.qc_MPa(bb==b); vals=vals(vals>0); end
+   vals=vals(isfinite(vals));
+   if numel(vals)>=3, med(b+1,field)=median(vals); end
+  end
  end
- best=Inf; pick=NaN; upper=NaN; lower=NaN; fraction=NaN;
- for i=5:numel(v)-7
-  depth=(z(i-1)+z(i))/2; a=v(1:i-1); b=v(i:end); share=mean(b>=2.6);
-  if depth<1 || depth>6 || z(i)-z(i-1)>0.251 || share<0.8 || median(b)-median(a)<0.15, continue; end
-  score=sum((a-mean(a)).^2)+sum((b-mean(b)).^2);
-  if score<best, best=score; pick=depth; upper=median(a); lower=median(b); fraction=share; end
+ candidates=nan(1,2); metrics=nan(2,4);
+ for field=1:2
+  for b=4:32
+   if b+16>size(med,1), continue; end
+   values=med(b+(1:8),field); following=med(b+(9:16),field);
+   if any(~isfinite([values;following])), continue; end
+   [slope,r2]=trendFit(values);
+   if field==1
+    fraction=mean(abs(values-3)<=0.2); tail=mean(abs(following-3)<=0.2);
+    ok=fraction>=0.8 && tail>=0.75 && abs(slope)<=0.05;
+   else
+    fraction=mean(diff(values)>=-0.05); [tailslope,~]=trendFit(following);
+    [~,fullr2]=trendFit([values;following]);
+    ok=slope>=0.1 && r2>=0.7 && fraction>=0.8 && tailslope>=0.1 && fullr2>=0.7;
+   end
+   if ok, candidates(field)=b*0.25; metrics(field,:)=[median(values),slope,fraction,r2]; break; end
+  end
  end
- T(end+1,:)={ids(k),pick,upper,lower,fraction};
+ if isfinite(candidates(1)), f=1; criterion="Steady Ic around 3";
+ elseif isfinite(candidates(2)), f=2; criterion="Steadily rising measured qc";
+ else, f=1; criterion="No qualifying steady regime"; end
+ T(end+1,:)={ids(k),candidates(f),criterion,candidates(1),candidates(2),metrics(f,1),metrics(f,2),metrics(f,3),metrics(f,4)};
 end
 writetable(T,path);
+end
+function [slope,r2]=trendFit(values)
+ x=(0:numel(values)-1)'*0.25; values=values(:);
+ coeff=polyfit(x,values,1); slope=coeff(1); ss=sum((values-mean(values)).^2);
+ if ss>1e-12, r2=1-sum((values-polyval(coeff,x)).^2)/ss; else, r2=0; end
 end

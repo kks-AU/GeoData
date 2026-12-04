@@ -3,25 +3,46 @@ import math,statistics
 
 def median(values):return statistics.median(values) if values else None
 
+# Explicit operational interpretation of “steadily around 3 / steadily rising qc”.
+STEADY={'Ic_target':3.0,'Ic_band':0.2,'window_m':2.0,'Ic_fraction':0.8,'Ic_max_slope_per_m':0.05,'qc_min_slope_MPa_per_m':0.1,'qc_min_R2':0.7,'qc_rising_fraction':0.8}
+
 def cpt_pick(rows):
- """Two-regime Ic fit, screened for sustained clay/silt SBTn classes 2–4."""
+ """Start of sustained Ic~3; measured qc trend is the alternative if Ic fails."""
  bins={}
  for r in rows:
-  z=r.get('depth_m');ic=r.get('Ic_CPT')
-  if z is None or ic is None or not math.isfinite(ic) or not .5<=z<8:continue
-  bins.setdefault(math.floor(z/.25),[]).append(ic)
- obs=[((b+.5)*.25,median(v)) for b,v in sorted(bins.items()) if len(v)>=3]
- candidates=[]
- for i in range(4,len(obs)-7):
-  depth=(obs[i-1][0]+obs[i][0])/2;upper=[v for _,v in obs[:i]];lower=[v for _,v in obs[i:]]
-  if not 1<=depth<=6 or obs[i][0]-obs[i-1][0]>.251:continue
-  fraction=sum(v>=2.6 for v in lower)/len(lower)
-  if fraction<.8 or median(lower)-median(upper)<.15:continue
-  score=sum((v-sum(upper)/len(upper))**2 for v in upper)+sum((v-sum(lower)/len(lower))**2 for v in lower)
-  candidates.append((score,depth,median(upper),median(lower),fraction))
- if not candidates:return None
- _,depth,upper,lower,fraction=min(candidates)
- return {'depth_m':round(depth,2),'upper_Ic':upper,'lower_Ic':lower,'clay_silt_fraction':fraction,'basis':'SBT/Ic boundary: two-regime fit of 0.25 m median Ic bins over 0.5–8 m; candidate 1–6 m; ≥80% of lower bins Ic≥2.6 (SBTn 2–4), median Ic increase ≥0.15. Inferred, not formation identification.'}
+  z=r.get('depth_m')
+  if z is None or z<.5:continue
+  b=bins.setdefault(math.floor(z/.25),{'ic':[],'qc':[]})
+  for key,field in [('ic','Ic_CPT'),('qc','qc_MPa')]:
+   v=r.get(field)
+   if v is not None and math.isfinite(v) and (key=='ic' or v>0):b[key].append(v)
+ obs={b:{k:median(v) if len(v)>=3 else None for k,v in values.items()} for b,values in bins.items()}
+ def fit(v):
+  x=[j*.25 for j in range(len(v))];xm=sum(x)/len(x);ym=sum(v)/len(v);sxx=sum((a-xm)**2 for a in x);slope=sum((a-xm)*(b-ym) for a,b in zip(x,v))/sxx;ss=sum((b-ym)**2 for b in v);error=sum((b-(ym+slope*(a-xm)))**2 for a,b in zip(x,v));return slope,1-error/ss if ss>1e-12 else 0
+ picks={}
+ for key in ['ic','qc']:
+  for b in sorted(obs):
+   depth=b*.25
+   if not 1<=depth<=8:continue
+   values=[obs.get(j,{}).get(key) for j in range(b,b+8)]
+   following=[obs.get(j,{}).get(key) for j in range(b+8,b+16)]
+   if any(v is None for v in values+following):continue
+   slope,r2=fit(values)
+   if key=='ic':
+    fraction=sum(abs(v-3)<=.2 for v in values)/8
+    tail=sum(abs(v-3)<=.2 for v in following)/8
+    ok=fraction>=.8 and tail>=.75 and abs(slope)<=.05
+   else:
+    fraction=sum(values[j+1]>=values[j]-.05 for j in range(7))/7
+    tail_slope,_=fit(following)
+    whole_slope,whole_r2=fit(values+following)
+    ok=slope>=.1 and r2>=.7 and fraction>=.8 and tail_slope>=.1 and whole_r2>=.7
+   if ok:
+    picks[key]={'depth_m':depth,'median_value':median(values),'slope_per_m':slope,'fraction':fraction,'R2':r2};break
+ key='ic' if 'ic' in picks else 'qc' if 'qc' in picks else None
+ if key is None:return None
+ pick=picks[key]
+ return {'depth_m':pick['depth_m'],'criterion':'Steady Ic around 3' if key=='ic' else 'Steadily rising measured qc','Ic_candidate_m':picks.get('ic',{}).get('depth_m'),'qc_candidate_m':picks.get('qc',{}).get('depth_m'),'window_m':2,'median_value':pick['median_value'],'slope_per_m':pick['slope_per_m'],'fraction':pick['fraction'],'R2':pick['R2'],'basis':'Steady Ic: ≥80% of 2 m bins within 3±0.2, |slope|≤0.05/m, next 2 m ≥75% in band. Alternative measured qc: 2 m slope≥0.1 MPa/m, R²≥0.7, ≥80% non-decreasing steps (0.05 MPa tolerance), next 2 m slope≥0.1, full 4 m R²≥0.7. Ic preferred when both qualify. Inferred geological boundary.'}
 
 def apply_overview_metadata(data,path):
  import openpyxl,re

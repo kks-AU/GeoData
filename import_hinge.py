@@ -141,13 +141,13 @@ def main():
   f=site/f'Field test/CPTu/2019 Aarsleff_COWI-Jannie Knudsen Phd/TSH.CPT{n}_CPT Data.xlsx';title,rows=read(f,'CPT Data')
   for i,r in enumerate(rows[1:],2):
    if number(r[1]) is None:continue
-   add('cpt',f'TSH.CPT{n}',{'depth_m':number(r[1]),'qt_MPa':number(r[8]),'u2_MPa':number(r[6]),'fs_kPa':number(r[4])*1000 if number(r[4]) is not None else None},rel(f),title,i)
+   add('cpt',f'TSH.CPT{n}',{'depth_m':number(r[1]),'qc_MPa':number(r[3]),'qt_MPa':number(r[8]),'u2_MPa':number(r[6]),'fs_kPa':number(r[4])*1000 if number(r[4]) is not None else None},rel(f),title,i)
  f=site/'Field test/CPTu/2022 Geo test site characterisation/205931_CPT_Rådata_mod.xlsx'
  for n in [1,2]:
   title,rows=read(f,f'SCPT{n}')
   for i,r in enumerate(rows[12:],13):
    if number(r[2]) is None:continue
-   add('cpt',f'SCPT{n}',{'depth_m':number(r[2]),'qt_MPa':number(r[8]),'u2_MPa':number(r[6]),'fs_kPa':number(r[5])*1000 if number(r[5]) is not None else None},rel(f),title,i)
+   add('cpt',f'SCPT{n}',{'depth_m':number(r[2]),'qc_MPa':number(r[3]),'qt_MPa':number(r[8]),'u2_MPa':number(r[6]),'fs_kPa':number(r[5])*1000 if number(r[5]) is not None else None},rel(f),title,i)
  # Existing interpreted DMT export: preserve derived values and reading exclusions.
  f=OUT/'inputs/processed_dmt.csv'
  if f.exists():

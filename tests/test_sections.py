@@ -33,7 +33,7 @@ class SectionInterpretation(unittest.TestCase):
 
  def test_no_forced_boundary_without_sustained_sbt_change(self):
   self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':2.3} for i in range(50,800)]))
-  self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':3.0} for i in range(50,800)]))
+  self.assertEqual(cpt_pick([{'depth_m':i/100,'Ic_CPT':3.0} for i in range(50,1000)])['depth_m'],1)
 
  def test_matches_executed_matlab_boundary_export(self):
   import csv,math
@@ -44,3 +44,11 @@ class SectionInterpretation(unittest.TestCase):
    v=float(r['boundary_depth_m']);b=ps[r['sounding']]['boundary']
    if math.isnan(v):self.assertIsNone(b)
    else:self.assertEqual(v,b['depth_m'])
+
+ def test_settled_ic_after_overshoot(self):
+  rows=[{'depth_m':i/100,'Ic_CPT':2.4 if i<250 else 3.4 if i<350 else 3.0} for i in range(50,1100)]
+  pick=cpt_pick(rows);self.assertEqual(pick['depth_m'],3.5);self.assertEqual(pick['criterion'],'Steady Ic around 3')
+ def test_measured_qc_alternative_rejects_short_peak(self):
+  rows=[{'depth_m':i/100,'Ic_CPT':2.5,'qc_MPa':1 if i<325 else 1+(i/100-3.25)*.3} for i in range(50,1200)]
+  p=cpt_pick(rows);self.assertIsNotNone(p);self.assertEqual(p['criterion'],'Steadily rising measured qc')
+  self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':2.5,'qc_MPa':1 if i<300 or i>350 else 3} for i in range(50,1200)]))
