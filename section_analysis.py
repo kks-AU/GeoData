@@ -4,31 +4,24 @@ import math,statistics
 def median(values):return statistics.median(values) if values else None
 
 def cpt_pick(rows):
- """Two-regime change point in 0.25 m bins; a candidate, not lithology identification."""
+ """Two-regime Ic fit, screened for sustained clay/silt SBTn classes 2–4."""
  bins={}
  for r in rows:
-  z=r.get('depth_m');qt=r.get('qt_MPa');fs=r.get('fs_kPa');u=r.get('u2_MPa')
-  if z is None or not .5<=z<=8 or qt is None or qt<=0 or fs is None or fs<=0 or u is None:continue
-  bins.setdefault(math.floor(z/.25),[]).append([math.log10(qt),math.log10(100*fs/(1000*qt)),u])
- observations=[]
- for b,vs in sorted(bins.items()):
-  if len(vs)>=3:observations.append(((b+.5)*.25,[median([v[j] for v in vs]) for j in range(3)]))
- if len(observations)<12:return None
- scales=[]
- for j in range(3):
-  vals=[v[j] for _,v in observations];m=median(vals);scales.append(max(median([abs(v-m) for v in vals]),.05))
- obs=[(z,[v[j]/scales[j] for j in range(3)]) for z,v in observations]
- def error(vs):
-  return sum(sum((v[j]-sum(x[j] for x in vs)/len(vs))**2 for v in vs) for j in range(3))
- total=error([v for _,v in obs]);candidates=[]
- for i in range(4,len(obs)-6):
-  depth=(obs[i-1][0]+obs[i][0])/2
-  if not 1<=depth<=6:continue
-  score=error([v for _,v in obs[:i]])+error([v for _,v in obs[i:]])
-  candidates.append((score,depth))
- if not candidates or total<=0:return None
- score,depth=min(candidates)
- return {'depth_m':round(depth,2),'improvement':round(1-score/total,3),'basis':'Provisional CPT change point: log qt, log Rf and u2; 0.25 m bins, 0.5–8 m window, candidate 1–6 m. Not a formation identification.'}
+  z=r.get('depth_m');ic=r.get('Ic_CPT')
+  if z is None or ic is None or not math.isfinite(ic) or not .5<=z<8:continue
+  bins.setdefault(math.floor(z/.25),[]).append(ic)
+ obs=[((b+.5)*.25,median(v)) for b,v in sorted(bins.items()) if len(v)>=3]
+ candidates=[]
+ for i in range(4,len(obs)-7):
+  depth=(obs[i-1][0]+obs[i][0])/2;upper=[v for _,v in obs[:i]];lower=[v for _,v in obs[i:]]
+  if not 1<=depth<=6 or obs[i][0]-obs[i-1][0]>.251:continue
+  fraction=sum(v>=2.6 for v in lower)/len(lower)
+  if fraction<.8 or median(lower)-median(upper)<.15:continue
+  score=sum((v-sum(upper)/len(upper))**2 for v in upper)+sum((v-sum(lower)/len(lower))**2 for v in lower)
+  candidates.append((score,depth,median(upper),median(lower),fraction))
+ if not candidates:return None
+ _,depth,upper,lower,fraction=min(candidates)
+ return {'depth_m':round(depth,2),'upper_Ic':upper,'lower_Ic':lower,'clay_silt_fraction':fraction,'basis':'SBT/Ic boundary: two-regime fit of 0.25 m median Ic bins over 0.5–8 m; candidate 1–6 m; ≥80% of lower bins Ic≥2.6 (SBTn 2–4), median Ic increase ≥0.15. Inferred, not formation identification.'}
 
 def apply_overview_metadata(data,path):
  import openpyxl,re

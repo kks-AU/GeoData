@@ -1,0 +1,22 @@
+borehole,test_id,depth_m,test_type,su_kPa,pc_kPa,w_percent,wp_percent,wl_percent,gamma_kN_m3,laboratory,source,source_row
+TFVWP2FG,AC1,8.35,CIUC,132.0,300.0,50.9,39.8,163.0,16.8,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,7
+TFVWP2FG,AC2,10.35,CIUC,87.5,200.0,51.4,56.5,207.0,17.0,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,8
+TFVWP2FG,AC3,8.35,CIUC,66.0,100.0,nan,37.3,139.0,17.6,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,9
+TFVWP2FG,LE1,12.35,CIUE - lateral ext,97.5,300.0,53.5,43.4,160.0,16.7,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,10
+TFVWP2FG,AE2,12.35,CIUE - axial ext,68.5,200.0,48.3,44.4,168.0,17.1,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,11
+TFVWP2FG,AE3,14.35,CIUE - axial ext,94.5,300.0,49.4,45.0,165.0,17.4,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,12
+TFVWP2FG,AE5,12.35,CIUE - axial ext,77.5,150.0,53.0,52.0,226.0,16.9,Anders og Mark MSc,Test site hinge_overview_v4.xlsx,13
+TSH.B3(B),B3_intact,8.35,CIUC,56.5,nan,54.0,53.0,174.0,16.6,Camilla MSc,Test site hinge_overview_v4.xlsx,14
+TSH B2-C,,6.8,CIU + SRS,55.6,124.0,52.0,39.2,149.6,nan,Astrid og Victor MSc,Test site hinge_overview_v4.xlsx,37
+TSH.B1-C,1,3.5,CIU,103.0,nan,56.1,43.5,128.9,16.2846,GEO Lyngby,Test site hinge_overview_v4.xlsx,50
+TSH.B1-C,3,6.8,CIU,105.5,nan,54.1,nan,nan,16.0884,GEO Lyngby,Test site hinge_overview_v4.xlsx,51
+TSH.B3-C,2,5.1,CIU,79.0,nan,55.5,32.7,138.2,16.3827,GEO Lyngby,Test site hinge_overview_v4.xlsx,52
+TSH.B3-C,2,8.4,CIU,82.5,nan,49.0,31.1,159.9,16.3827,GEO Lyngby,Test site hinge_overview_v4.xlsx,53
+TSH.B1-C,1,4.9,CIU,92.5,nan,53.7,30.6,134.0,16.4808,GEO Lyngby,Test site hinge_overview_v4.xlsx,54
+TSH.B1-C,1,8.5,CIU,131.0,nan,57.1,29.5,182.5,16.5789,GEO Lyngby,Test site hinge_overview_v4.xlsx,55
+TSH.B2-C,2,8.5,CIU,65.5,nan,65.3,25.4,146.5,16.1865,GEO Lyngby,Test site hinge_overview_v4.xlsx,56
+TSH.B3-C,2,6.3,CIU,61.5,nan,54.4,26.5,151.9,16.775100000000002,GEO Lyngby,Test site hinge_overview_v4.xlsx,57
+TSH.B3-C,1,4.1,DSS,23.4,nan,62.5,41.0,127.0,16.1,DTU,Test site hinge_overview_v4.xlsx,58
+TSH.B3-C,1,5.17,DSS,45.4,nan,53.7,43.0,129.0,16.7,DTU,Test site hinge_overview_v4.xlsx,59
+TSH.B3-C,1,6.35,DSS,42.0,nan,48.8,41.0,131.0,17.0,DTU,Test site hinge_overview_v4.xlsx,60
+TSH.B3-C,1,8.45,DSS,40.6,nan,52.4,43.0,169.0,16.5,DTU,Test site hinge_overview_v4.xlsx,61

@@ -1,0 +1,348 @@
+%% Hinge test site: field and laboratory profiles
+% Run this script from any directory. Portable inputs in ./data retain source
+% workbook names and row numbers; extract_data.py rebuilds them read-only.
+clear; close all; clc
+here=fileparts(mfilename('fullpath')); dataDir=fullfile(here,'data');
+figDir=fullfile(here,'figures'); if ~isfolder(figDir), mkdir(figDir); end
+L=readtable(fullfile(dataDir,'lab.csv'),'TextType','string');
+V=readtable(fullfile(dataDir,'vane.csv'),'TextType','string');
+W=readtable(fullfile(dataDir,'classification.csv'),'TextType','string');
+C=readtable(fullfile(dataDir,'cpt.csv'),'TextType','string');
+S=readtable(fullfile(dataDir,'seismic.csv'),'TextType','string');
+O=readtable(fullfile(dataDir,'oedometer.csv'),'TextType','string');
+H=readtable(fullfile(dataDir,'calcite.csv'),'TextType','string');
+P=readtable(fullfile(dataDir,'lab_properties.csv'),'TextType','string');
+% Site overview, Lab test data!O1: gamma=19 above 3.2 m, 16.6 below;
+% water table 0.8 m. These are assumptions, not measured pore pressures.
+zInterface=3.2; gammaUpper=19; gammaClay=16.6; waterTable=0.8;
+C.sigma_v_kPa=gammaUpper*min(C.depth_m,zInterface)+ ...
+    gammaClay*max(C.depth_m-zInterface,0);
+C.u0_kPa=9.81*max(C.depth_m-waterTable,0);
+C.qnet_kPa=1000*C.qt_MPa-C.sigma_v_kPa;
+C.Bq=(1000*C.u2_MPa-C.u0_kPa)./C.qnet_kPa;
+C.Bq(C.qnet_kPa<=0 | C.depth_m<0.2)=NaN;
+C.sigma_eff_kPa=C.sigma_v_kPa-C.u0_kPa;
+C.Qt=C.qnet_kPa./C.sigma_eff_kPa;
+C.Fr=100*C.fs_kPa./C.qnet_kPa;
+C.Rf=100*C.fs_kPa./(1000*C.qt_MPa);
+valid=C.qnet_kPa>0 & C.sigma_eff_kPa>0 & C.fs_kPa>0 & C.depth_m>=0.2;
+% Robertson variable-exponent normalized Qtn and Ic, pa=100 kPa.
+C.Qtn=nan(height(C),1); C.Ic=C.Qtn;
+nn=ones(sum(valid),1); q=C.qnet_kPa(valid); sv=C.sigma_eff_kPa(valid);
+for iteration=1:30
+    Qtn=(q/100).*(100./sv).^nn;
+    Ic=sqrt((3.47-log10(Qtn)).^2+(log10(C.Fr(valid))+1.22).^2);
+    nn=min(1,0.381*Ic+0.05*sv/100-0.15);
+end
+C.Qtn(valid)=Qtn; C.Ic(valid)=Ic;
+C.SBTn=nan(height(C),1);
+C.SBTn(valid)=7-discretize(Ic,[-Inf 1.31 2.05 2.60 2.95 3.60 Inf])+1;
+% Ic-only SBTn classes 2--7; cannot identify all 9 chart zones.
+C.gamma_CPT_kN_m3=nan(height(C),1);
+C.gamma_CPT_kN_m3(valid)=9.81*(0.27*log10(C.Rf(valid))+ ...
+    0.36*log10(C.qt_MPa(valid)/0.1)+1.236);
+C.OCR=nan(height(C),1); C.K0=C.OCR;
+clay=valid & C.depth_m>=3.2 & C.Ic>=2.6;
+C.OCR(clay)=0.25*C.Qt(clay).^1.25;
+phiEff_deg=25; % provisional assumption: editable, not a measured site value
+C.K0(clay)=(1-sind(phiEff_deg))*C.OCR(clay).^sind(phiEff_deg);
+
+%% Fit one Nkt to local pairs: CPT1/B1-A, CPT2/B2-A, CPT3/B3-A
+% Median qnet in +/-0.10 m around each LL-layer vane test, z >= 3.4 m.
+% Minimize sum((qnet/Nkt-cfv).^2), no intercept, no vane correction.
+pairs=table('Size',[0 5],'VariableTypes',{'string','double','double','double','double'}, ...
+    'VariableNames',{'borehole','depth_m','cfv_kPa','qnet_kPa','prediction_kPa'});
+for n=1:3
+    v=V(V.borehole=="TSH.B"+n+"-A" & V.layer=="LL" & V.depth_m>=3.4,:);
+    c=C(C.sounding=="TSH.CPT"+n,:);
+    for k=1:height(v)
+        q=median(c.qnet_kPa(abs(c.depth_m-v.depth_m(k))<=0.10),'omitnan');
+        if isfinite(q) && q>0 && v.cfv_kPa(k)>0
+            pairs(end+1,:)={v.borehole(k),v.depth_m(k),v.cfv_kPa(k),q,NaN};
+        end
+    end
+end
+assert(height(pairs)>=10,'Insufficient CPT-vane pairs');
+Nkt=sum(pairs.qnet_kPa.^2)/sum(pairs.qnet_kPa.*pairs.cfv_kPa);
+pairs.prediction_kPa=pairs.qnet_kPa/Nkt;
+rmse=sqrt(mean((pairs.prediction_kPa-pairs.cfv_kPa).^2));
+bias=mean(pairs.prediction_kPa-pairs.cfv_kPa);
+C.su_kPa=C.qnet_kPa/Nkt;
+writetable(pairs,fullfile(here,'calibration_pairs.csv'));
+writetable(C,fullfile(here,'processed_cpt.csv'));
+% Export SBT/Ic boundary candidates for all sixteen available CPT/SCPT profiles.
+writeSBTBoundaries(C,fullfile(here,'cpt_sbt_boundaries.csv'));
+
+%% DMT1, DMT1a and DMT2: readings and Marchetti correlations
+% Use recorded initial corrections for DMT1/1a. DMT1a final corrections
+% are marked overinflated, so do not average them with initial corrections.
+% B>20 and '*' (rupture) give no numeric estimate and are excluded.
+% Gauge zero Zm=0 assumed.
+D=readtable(fullfile(dataDir,'dmt_raw.csv'),'TextType','string');
+D.p0_kPa=100*(1.05*(D.A_bar+D.deltaA_bar)-0.05*(D.B_bar-D.deltaB_bar));
+D.p1_kPa=100*(D.B_bar-D.deltaB_bar);
+du=9.81*max(D.depth_m-waterTable,0);
+deff=gammaUpper*min(D.depth_m,zInterface)+gammaClay*max(D.depth_m-zInterface,0)-du;
+D.Kd=(D.p0_kPa-du)./deff;
+D.Id=(D.p1_kPa-D.p0_kPa)./(D.p0_kPa-du);
+D.su_kPa=nan(height(D),1); D.OCR=D.su_kPa; D.K0=D.su_kPa;
+positive=D.Kd>0 & deff>0 & isfinite(D.Kd);
+D.su_kPa(positive)=0.22*deff(positive).*(0.5*D.Kd(positive)).^1.25;
+D.OCR(positive)=(0.5*D.Kd(positive)).^1.56;
+D.K0(positive)=(D.Kd(positive)/1.5).^0.47-0.6;
+% Apply only to numeric A/B pairs with clay-like material index, Id < 1.2.
+% This includes DMT1 numeric readings above the high-plasticity clay interface.
+ok=positive & D.Id>=0 & D.Id<1.2 & D.B_gt20==0;
+D.included_in_correlations=ok;
+D.su_kPa(~ok)=NaN; D.OCR(~ok)=NaN; D.K0(~ok)=NaN;
+writetable(D,fullfile(here,'processed_dmt.csv'));
+set(groot,'defaultAxesFontName','Arial','defaultAxesFontSize',11, ...
+    'defaultLineLineWidth',1.15,'defaultFigureColor','w');
+ids=unique(C.sounding,'stable'); colors=lines(numel(ids));
+
+%% 1. Undrained shear strength, CPT net resistance on linked upper axis
+f=figure('Position',[100 100 790 880]);
+ax=axes(f,'Position',[.13 .28 .80 .56]); hold(ax,'on');
+for n=1:numel(ids)
+    c=C(C.sounding==ids(n) & C.depth_m>=3.2 & C.qnet_kPa>0,:);
+    plot(ax,c.su_kPa,c.depth_m,'Color',colors(n,:), ...
+        'DisplayName',strrep(ids(n),'.',' '));
+end
+plot(ax,V.cfv_kPa,V.depth_m,'ko','MarkerSize',5,'MarkerFaceColor','w', ...
+    'LineStyle','none','DisplayName','Field vane c_{fv}');
+plotDMT(ax,D,'su_kPa');
+% Anders and Mark used imposed consolidation stresses, not in-situ stress.
+% Exclude their shear strengths from this figure only; retain source data.
+excludeAM=contains(L.laboratory,"Anders",'IgnoreCase',true) & ...
+    contains(L.laboratory,"Mark",'IgnoreCase',true);
+LS=L(~excludeAM,:);
+isDSS=LS.test_type=="DSS"; isExt=contains(LS.test_type,"CIUE");
+scatter(ax,LS.su_kPa(~isDSS & ~isExt),LS.depth_m(~isDSS & ~isExt),55, ...
+    [0 .35 .65],'^','filled','DisplayName','Intact triaxial compression');
+if any(isExt)
+scatter(ax,LS.su_kPa(isExt),LS.depth_m(isExt),55,[.8 .25 .1],'v', ...
+    'filled','DisplayName','Intact triaxial extension |q|/2');
+end
+scatter(ax,LS.su_kPa(isDSS),LS.depth_m(isDSS),58,[0 .5 .35],'s', ...
+    'filled','DisplayName','Intact simple shear');
+style(ax,16); xlim(ax,[0 450]); xlabel(ax,'Undrained shear strength, s_u or c_{fv} (kPa)');
+annotation(f,'textbox',[.13 .955 .8 .035],'String','Hinge | Undrained shear strength', ...
+    'EdgeColor','none','FontSize',14,'FontWeight','bold','HorizontalAlignment','center');
+lg=legend(ax,'Location','southoutside','NumColumns',3,'FontSize',8); lg.Position=[.08 .025 .85 .15];
+top=axes(f,'Position',ax.Position,'Color','none','XAxisLocation','top', ...
+    'YDir','reverse','YLim',ax.YLim,'YTick',[],'XLim',ax.XLim*Nkt/1000, ...
+    'Box','off','FontSize',10);
+xlabel(top,sprintf('CPT net resistance q_t - \\sigma_{v0} (MPa) | N_{kt} = %.2f',Nkt));
+% Upper axis is a unit conversion of the CPT strength curves, not independent data.
+addlistener(ax,'XLim','PostSet',@(~,~)set(top,'XLim',ax.XLim*Nkt/1000));
+annotation(f,'textbox',[.13 .185 .8 .045],'String', ...
+    sprintf('CPT fit: %d local vane pairs; RMSE %.1f kPa.\nLab consolidation histories differ; isolated CPT peaks exceed the 450 kPa view.',height(pairs),rmse), ...
+    'EdgeColor','none','FontSize',9);
+finish(f,figDir,'01_undrained_strength');
+
+%% 2. Seismic velocity and small-strain shear modulus
+f=figure('Position',[130 100 900 800]); t=tiledlayout(f,1,2,'TileSpacing','compact');
+for j=1:2
+    ax=nexttile(t); hold(ax,'on');
+    for n=1:2
+        s=S(S.sounding=="SCPT"+n,:);
+        if j==1, x=s.Vs_m_s; else, x=s.G0_MPa; end
+        plot(ax,x,s.depth_m,'-o','Color',colors(n,:), ...
+            'MarkerFaceColor',colors(n,:),'DisplayName',"SCPT"+n);
+    end
+    style(ax,12);
+    if j==1, xlabel(ax,'Shear-wave velocity, V_s (m/s)');
+    else, xlabel(ax,'Small-strain shear modulus, G_0 (MPa)'); end
+    legend(ax,'Location','southeast');
+end
+title(t,{'Hinge | Seismic CPT','G_0 = (\gamma/g)V_s^2; interval midpoint depths'});
+finish(f,figDir,'02_seismic_Vs_G0');
+
+%% 3. Natural water content and Atterberg limits
+f=figure('Position',[150 100 690 830]); ax=axes(f); hold(ax,'on');
+% Classification workbook contains in-situ water contents. Lab w0 values are
+% deliberately not used as natural water contents after laboratory treatment.
+plot(ax,W.w_percent,W.depth_m,'o','LineStyle','none','Color',[.1 .4 .7], ...
+    'MarkerFaceColor',[.1 .4 .7],'MarkerSize',4,'DisplayName','Natural water content, w');
+% Add intact specimen Atterberg pairs, deduplicated by borehole/depth/wp/wl.
+limits=[W.depth_m W.wp_percent W.wl_percent];
+limits=[limits; P.depth_m P.wp_percent P.wl_percent];
+limits=unique(limits(all(isfinite(limits),2),:),'rows');
+writetable(array2table(limits,'VariableNames',{'depth_m','wp_percent','wl_percent'}),fullfile(here,'plotted_atterberg_pairs.csv'));
+for k=1:size(limits,1)
+    plot(ax,limits(k,2:3),repmat(limits(k,1),1,2),'-','Color',[.65 .65 .65], ...
+        'HandleVisibility','off');
+end
+plot(ax,limits(:,2),limits(:,1),'s','LineStyle','none','Color',[0 .5 .3], ...
+    'MarkerFaceColor','w','MarkerSize',5,'DisplayName','Plastic limit, w_P');
+plot(ax,limits(:,3),limits(:,1),'d','LineStyle','none','Color',[.75 .2 .15], ...
+    'MarkerFaceColor','w','MarkerSize',5,'DisplayName','Liquid limit, w_L');
+style(ax,16); xlim(ax,[0 250]); xlabel(ax,'Water content / Atterberg limits (%)');
+title(ax,'Hinge | Natural water content and consistency limits');
+legend(ax,'Location','southeast'); finish(f,figDir,'03_water_content_atterberg');
+
+%% 4. CPT profiles: source corrected qt, measured u2, sleeve fs and Bq
+f=figure('Position',[60 100 1850 850]); t=tiledlayout(f,1,7,'TileSpacing','compact','Padding','compact');
+vars={'qt_MPa','u2_MPa','fs_kPa','Qt','Bq','Ic','SBTn'};
+labels={'q_t (MPa)','u_2 (MPa)','f_s (kPa)','Q_t (-)','B_q (-)','I_c (-)','SBT_n class'};
+aa=gobjects(1,7);
+for j=1:7
+    aa(j)=nexttile(t); hold(aa(j),'on');
+    for n=1:numel(ids)
+        c=C(C.sounding==ids(n),:);
+        plot(aa(j),c.(vars{j}),c.depth_m,'Color',colors(n,:),'DisplayName',strrep(ids(n),'.',' '));
+    end
+    style(aa(j),12); xlabel(aa(j),labels{j});
+    if j==7, xlim(aa(j),[1.5 7.5]); xticks(aa(j),2:7); end
+    if j==4, set(aa(j),'XScale','log'); xlim(aa(j),[1 1000]); end
+    if j>1, ylabel(aa(j),''); aa(j).YTickLabel=[]; end
+end
+linkaxes(aa,'y'); title(t,'Hinge | CPT profiles','FontWeight','bold');
+lg=legend(aa(1),'Orientation','horizontal','NumColumns',6); lg.Layout.Tile='south';
+finish(f,figDir,'04_CPT_panels');
+
+%% 5. Bulk density: laboratory measurements and independent correlations
+f=figure('Position',[100 100 780 850]); ax=axes(f); hold(ax,'on');
+for n=1:numel(ids)
+    c=C(C.sounding==ids(n),:);
+    plot(ax,1000*c.gamma_CPT_kN_m3/9.81,c.depth_m,'Color',colors(n,:), ...
+        'DisplayName',strrep(ids(n),'.',' ')+" CPT correlation");
+end
+for n=1:2
+    s=S(S.sounding=="SCPT"+n,:);
+    g=8.32*log10(s.Vs_m_s)-1.61*log10(s.depth_m);
+    plot(ax,1000*g/9.81,s.depth_m,'--o','Color',colors(n,:), ...
+        'LineWidth',2,'DisplayName',"SCPT"+n+" V_s correlation");
+end
+plot(ax,1000*W.gamma_kN_m3/9.81,W.depth_m,'ko','LineStyle','none', ...
+    'MarkerFaceColor','w','DisplayName','Classification laboratory');
+plot(ax,1000*P.gamma_kN_m3/9.81,P.depth_m,'ks','LineStyle','none', ...
+    'MarkerFaceColor',[.6 .6 .6],'DisplayName','Intact test specimens');
+style(ax,16); xlabel(ax,'Bulk density, \rho (kg/m^3)');
+title(ax,'Hinge | Bulk density'); legend(ax,'Location','southoutside','NumColumns',2,'FontSize',9);
+finish(f,figDir,'05_bulk_density');
+
+%% 6. Adopted geostatic stress profile (same assumptions as CPT interpretation)
+z=(0:.05:16)'; sv=gammaUpper*min(z,zInterface)+gammaClay*max(z-zInterface,0);
+u=9.81*max(z-waterTable,0);
+f=figure('Position',[100 100 630 820]); ax=axes(f); hold(ax,'on');
+plot(ax,sv,z,'DisplayName','Total vertical stress, \sigma_{v0}');
+plot(ax,u,z,'DisplayName','Hydrostatic pore pressure, u_0');
+plot(ax,sv-u,z,'--','DisplayName','Effective vertical stress, \sigma''_{v0}');
+style(ax,16); xlabel(ax,'Stress / pore pressure (kPa)');
+title(ax,{'Hinge | Adopted in-situ stresses','\gamma = 19 / 16.6 kN/m^3; interface 3.2 m; water table 0.8 m'});
+legend(ax,'Location','southeast'); finish(f,figDir,'06_stresses');
+
+%% 7. OCR and K0: CPT correlations, interpreted DMT2 and oedometer yield
+f=figure('Position',[100 100 1050 850]); t=tiledlayout(f,1,2,'TileSpacing','compact');
+for j=1:2
+    ax=nexttile(t); hold(ax,'on');
+    if j==1, ocrAx=ax; end
+    if j==1, prop='OCR'; else, prop='K0'; end
+    for n=1:numel(ids)
+        c=C(C.sounding==ids(n),:);
+        plot(ax,c.(prop),c.depth_m,'Color',colors(n,:),'DisplayName',strrep(ids(n),'.',' '));
+    end
+    plotDMT(ax,D,prop);
+    if j==1 && height(O)>0
+        sig=gammaUpper*min(O.depth_m,zInterface)+gammaClay*max(O.depth_m-zInterface,0)-9.81*max(O.depth_m-waterTable,0);
+        plot(ax,O.yield_kPa./sig,O.depth_m,'ks','LineStyle','none','MarkerFaceColor','w','DisplayName','Oedometer yield / adopted stress');
+    end
+    style(ax,16); xlabel(ax,[prop ' (-)']);
+    if j==1, title(ax,'CPT OCR = 0.25 Q_t^{1.25}');
+    else, title(ax,sprintf('CPT K_0: assumed \\phi'' = %g deg',phiEff_deg)); end
+end
+title(t,'Hinge | Stress history and at-rest stress ratio');
+lg=legend(ocrAx,'NumColumns',4,'FontSize',9); lg.Layout.Tile='south';
+finish(f,figDir,'07_OCR_K0');
+
+%% 8. Calcite content, retained as reported in source compilation
+f=figure('Position',[100 100 630 820]); ax=axes(f); hold(ax,'on');
+bh=unique(H.borehole,'stable'); cc=lines(numel(bh));
+for n=1:numel(bh)
+    h=H(H.borehole==bh(n),:);
+    plot(ax,h.calcite_percent,h.depth_m,'o','LineStyle','none','Color',cc(n,:), ...
+        'MarkerFaceColor',cc(n,:),'DisplayName',bh(n));
+end
+style(ax,16); xlabel(ax,'Reported calcite content (%)');
+title(ax,'Hinge | Calcite content'); legend(ax,'Location','southeast','Interpreter','none');
+finish(f,figDir,'08_calcite');
+
+%% 9. Casagrande chart: paired limits; PI = wL-wP
+f=figure('Position',[100 100 900 650]); ax=axes(f); hold(ax,'on');
+wl=(0:250)'; plot(ax,wl,max(0,.73*(wl-20)),'k-','DisplayName','A-line: I_P = 0.73(w_L - 20)');
+plot(ax,wl,max(0,.9*(wl-8)),'k--','DisplayName','U-line: I_P = 0.90(w_L - 8)');
+xline(ax,50,':','w_L = 50%','HandleVisibility','off');
+scatter(ax,limits(:,3),limits(:,3)-limits(:,2),55,limits(:,1),'filled', ...
+    'MarkerEdgeColor',[.2 .2 .2],'DisplayName','Hinge paired Atterberg limits');
+cb=colorbar(ax); cb.Label.String='Depth below ground level (m)';
+xlabel(ax,'Liquid limit, w_L (%)'); ylabel(ax,'Plasticity index, I_P = w_L - w_P (%)');
+xlim(ax,[0 250]); ylim(ax,[0 210]); grid(ax,'on'); box(ax,'on');
+text(ax,20,145,'Clay side of A-line','Color',[.35 .35 .35]);
+text(ax,145,40,'Silt side of A-line','Color',[.35 .35 .35]);
+title(ax,'Hinge | Casagrande plasticity chart'); legend(ax,'Location','northwest');
+finish(f,figDir,'09_casagrande');
+
+fid=fopen(fullfile(here,'calibration_summary.txt'),'w');
+fprintf(fid,'Nkt = %.6f\nPairs = %d\nRMSE = %.3f kPa\nMean bias = %.3f kPa\n',Nkt,height(pairs),rmse,bias);
+fclose(fid);
+fprintf('Nkt %.3f | %d pairs | RMSE %.2f kPa | bias %.2f kPa\n',Nkt,height(pairs),rmse,bias);
+function style(ax,zmax)
+    set(ax,'YDir','reverse','YLim',[0 zmax],'Box','on','XGrid','on','YGrid','on', ...
+        'GridAlpha',.15,'YTick',0:2:zmax,'TickDir','out');
+    ylabel(ax,'Depth below ground level (m)');
+end
+function plotDMT(ax,D,prop)
+    names=["DMT1","DMT1a","DMT2"];
+    cols=[.8 .1 .5; .25 .25 .25; .40 .15 .60];
+    for k=1:3
+        a=D(D.sounding==names(k),:);
+        if any(isfinite(a.(prop)))
+            if k==3, fmt='-d'; label=names(k)+" (Marchetti)";
+            else, fmt='--o'; label=names(k)+" (equipment issues)"; end
+            % NaN rows preserve gaps at excluded/failed measurements.
+            plot(ax,a.(prop),a.depth_m,fmt,'MarkerSize',3,'Color',cols(k,:), ...
+                'LineWidth',1.5,'DisplayName',label);
+        end
+    end
+end
+function finish(f,d,name)
+    % Optional selective export; calculations and figure construction are identical.
+    selected=getenv('HINGE_EXPORT_FIGURES');
+    if ~isempty(selected) && ~any(string(name)==split(string(selected),',')), return; end
+    axs=findall(f,'Type','axes');
+    for k=1:numel(axs), axs(k).Toolbar.Visible='off'; end
+    % Render locally before copying complete files into OneDrive storage.
+    staging=tempname; mkdir(staging);
+    exportgraphics(f,fullfile(staging,[name '.png']),'Resolution',180);
+    exportgraphics(f,fullfile(staging,[name '.pdf']),'ContentType','vector');
+    savefig(f,fullfile(staging,[name '.fig']));
+    for ext={'.png','.pdf','.fig'}
+        copyfile(fullfile(staging,[name ext{1}]),fullfile(d,[name ext{1}]),'f');
+    end
+end
+
+function writeSBTBoundaries(C,path)
+% SBTn 2–4 corresponds to Ic >= 2.6; behaviour classes, not mineralogy.
+% Boundary fits use Ic alone; qt/u2/fs are not fitted directly.
+ids=unique(C.sounding,'stable');
+T=table('Size',[0 5],'VariableTypes',{'string','double','double','double','double'}, ...
+ 'VariableNames',{'sounding','boundary_depth_m','upper_Ic','lower_Ic','clay_silt_fraction'});
+for k=1:numel(ids)
+ c=C(C.sounding==ids(k) & C.depth_m>=0.5 & C.depth_m<8 & isfinite(C.Ic),:);
+ bins=unique(floor(c.depth_m/0.25)); z=[]; v=[];
+ for j=1:numel(bins)
+  values=c.Ic(floor(c.depth_m/0.25)==bins(j));
+  if numel(values)>=3, z(end+1)=(bins(j)+0.5)*0.25; v(end+1)=median(values); end
+ end
+ best=Inf; pick=NaN; upper=NaN; lower=NaN; fraction=NaN;
+ for i=5:numel(v)-7
+  depth=(z(i-1)+z(i))/2; a=v(1:i-1); b=v(i:end); share=mean(b>=2.6);
+  if depth<1 || depth>6 || z(i)-z(i-1)>0.251 || share<0.8 || median(b)-median(a)<0.15, continue; end
+  score=sum((a-mean(a)).^2)+sum((b-mean(b)).^2);
+  if score<best, best=score; pick=depth; upper=median(a); lower=median(b); fraction=share; end
+ end
+ T(end+1,:)={ids(k),pick,upper,lower,fraction};
+end
+writetable(T,path);
+end

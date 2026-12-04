@@ -25,7 +25,7 @@ def apply_analysis(data,root):
  for p in data['points']+data.get('unlocated',[]):
   for r in p['rows'].get('cpt',[]):
    z=r['depth_m'];sv=19*min(z,3.2)+16.6*max(z-3.2,0);u0=9.81*max(z-.8,0);eff=sv-u0;qt=r.get('qt_MPa');fs=r.get('fs_kPa');u=r.get('u2_MPa');q=1000*qt-sv if numeric(qt) else None
-   r.update(sigma_v_kPa=sv,u0_kPa=u0,sigma_eff_kPa=eff,qnet_MPa=q/1000 if numeric(q) else None,su_CPT_kPa=q/nkt if numeric(q) and q>0 and z>=3.2 else None,gamma_CPT_kN_m3=None,OCR_CPT=None,K0_CPT=None,Ic_CPT=None,Qt_CPT=None,Bq_CPT=None)
+   r.update(sigma_v_kPa=sv,u0_kPa=u0,sigma_eff_kPa=eff,SBTn_CPT=None,qnet_MPa=q/1000 if numeric(q) else None,su_CPT_kPa=q/nkt if numeric(q) and q>0 and z>=3.2 else None,gamma_CPT_kN_m3=None,OCR_CPT=None,K0_CPT=None,Ic_CPT=None,Qt_CPT=None,Bq_CPT=None)
    if numeric(q) and q>0 and z>=.2 and numeric(u):r['Bq_CPT']=(1000*u-u0)/q
    valid=numeric(q) and q>0 and eff>0 and numeric(fs) and fs>0 and z>=.2 and numeric(qt) and qt>0
    if valid:
@@ -33,7 +33,7 @@ def apply_analysis(data,root):
     exponent=1
     for _ in range(30):
      qtn=(q/100)*(100/eff)**exponent;ic=math.sqrt((3.47-math.log10(qtn))**2+(math.log10(fr)+1.22)**2);exponent=min(1,.381*ic+.05*eff/100-.15)
-    r['Ic_CPT']=ic;r['Qt_CPT']=q/eff
+    r['SBTn_CPT']=7-sum(ic>=edge for edge in [1.31,2.05,2.6,2.95,3.6]);r['Ic_CPT']=ic;r['Qt_CPT']=q/eff
     if z>=3.2 and ic>=2.6:
      ocr=.25*(q/eff)**1.25;r['OCR_CPT']=ocr;r['K0_CPT']=(1-math.sin(math.radians(25)))*ocr**math.sin(math.radians(25))
   for r in p['rows'].get('seismic',[]):

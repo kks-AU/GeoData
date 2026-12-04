@@ -1,0 +1,39 @@
+borehole,depth_m,wp_percent,wl_percent,gamma_kN_m3,source,source_row
+TFVWP2FG,8.35,39.8,163.0,16.8,Test site hinge_overview_v4.xlsx,7
+TFVWP2FG,10.35,56.5,207.0,17.0,Test site hinge_overview_v4.xlsx,8
+TFVWP2FG,8.35,37.3,139.0,17.6,Test site hinge_overview_v4.xlsx,9
+TFVWP2FG,12.35,43.4,160.0,16.7,Test site hinge_overview_v4.xlsx,10
+TFVWP2FG,12.35,44.4,168.0,17.1,Test site hinge_overview_v4.xlsx,11
+TFVWP2FG,14.35,45.0,165.0,17.4,Test site hinge_overview_v4.xlsx,12
+TFVWP2FG,12.35,52.0,226.0,16.9,Test site hinge_overview_v4.xlsx,13
+TSH.B3(B),8.35,53.0,174.0,16.6,Test site hinge_overview_v4.xlsx,14
+TFSP6,9.9,54.0,220.0,16.3,Test site hinge_overview_v4.xlsx,25
+TFSP6,9.8,nan,nan,16.7,Test site hinge_overview_v4.xlsx,26
+TFSP6,9.7,45.0,185.0,16.09,Test site hinge_overview_v4.xlsx,27
+TFSP6,9.6,nan,nan,16.38,Test site hinge_overview_v4.xlsx,28
+TFSP9,12.0,nan,nan,nan,Test site hinge_overview_v4.xlsx,29
+TFSP9,11.9,nan,nan,nan,Test site hinge_overview_v4.xlsx,30
+TFSP9,11.8,nan,nan,nan,Test site hinge_overview_v4.xlsx,31
+TFSP9,11.6,nan,nan,nan,Test site hinge_overview_v4.xlsx,32
+TFVWP05FG,12.45,nan,nan,nan,Test site hinge_overview_v4.xlsx,33
+TFVWP05FG,11.45,nan,nan,nan,Test site hinge_overview_v4.xlsx,34
+TFVWP05DP,5.5,nan,nan,nan,Test site hinge_overview_v4.xlsx,35
+TFVWP05DP,8.5,nan,nan,nan,Test site hinge_overview_v4.xlsx,36
+TSH B2-C,6.8,39.2,149.6,nan,Test site hinge_overview_v4.xlsx,37
+TSH B2-C,5.3,32.4,121.4,nan,Test site hinge_overview_v4.xlsx,38
+TSH B2-C,8.4,37.1,199.2,nan,Test site hinge_overview_v4.xlsx,42
+TSH.B1-C,7.0,39.9,141.7,16.677,Test site hinge_overview_v4.xlsx,47
+TSH.B1-C,6.9,nan,nan,16.775100000000002,Test site hinge_overview_v4.xlsx,48
+TSH.B2-C,8.6,40.2,170.3,16.3827,Test site hinge_overview_v4.xlsx,49
+TSH.B1-C,3.5,43.5,128.9,16.2846,Test site hinge_overview_v4.xlsx,50
+TSH.B1-C,6.8,nan,nan,16.0884,Test site hinge_overview_v4.xlsx,51
+TSH.B3-C,5.1,32.7,138.2,16.3827,Test site hinge_overview_v4.xlsx,52
+TSH.B3-C,8.4,31.1,159.9,16.3827,Test site hinge_overview_v4.xlsx,53
+TSH.B1-C,4.9,30.6,134.0,16.4808,Test site hinge_overview_v4.xlsx,54
+TSH.B1-C,8.5,29.5,182.5,16.5789,Test site hinge_overview_v4.xlsx,55
+TSH.B2-C,8.5,25.4,146.5,16.1865,Test site hinge_overview_v4.xlsx,56
+TSH.B3-C,6.3,26.5,151.9,16.775100000000002,Test site hinge_overview_v4.xlsx,57
+TSH.B3-C,4.1,41.0,127.0,16.1,Test site hinge_overview_v4.xlsx,58
+TSH.B3-C,5.17,43.0,129.0,16.7,Test site hinge_overview_v4.xlsx,59
+TSH.B3-C,6.35,41.0,131.0,17.0,Test site hinge_overview_v4.xlsx,60
+TSH.B3-C,8.45,43.0,169.0,16.5,Test site hinge_overview_v4.xlsx,61

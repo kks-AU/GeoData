@@ -1,0 +1,241 @@
+borehole,sample,depth_m,w_percent,wp_percent,wl_percent,gamma_kN_m3,source,source_row
+TSH.B1-A,1,0.2,23.5,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,2
+TSH.B1-A,2,0.5,24.6,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,3
+TSH.B1-A,3,1.08,15.2,nan,nan,20.7,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,4
+TSH.B1-A,3A,1.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,5
+TSH.B1-A,4,1.5,20.8,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,6
+TSH.B1-A,5,2.08,20.6,nan,nan,20.1,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,7
+TSH.B1-A,5A,2.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,8
+TSH.B1-A,6,2.5,37.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,9
+TSH.B1-A,7,3.08,40.7,nan,nan,16.9,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,10
+TSH.B1-A,8,3.5,67.9,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,11
+TSH.B1-A,9,4.08,61.6,nan,nan,16.0,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,12
+TSH.B1-A,9A,4.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,13
+TSH.B1-A,10,4.5,48.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,14
+TSH.B1-A,11,5.08,59.5,nan,nan,16.6,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,15
+TSH.B1-A,11A,5.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,16
+TSH.B1-A,12,5.5,56.6,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,17
+TSH.B1-A,13,6.08,59.8,nan,nan,16.2,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,18
+TSH.B1-A,14,6.5,56.4,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,19
+TSH.B1-A,14A,6.85,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,20
+TSH.B1-A,15,7.08,57.0,nan,nan,16.6,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,21
+TSH.B1-A,16,7.5,57.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,22
+TSH.B1-A,17,8.08,54.6,nan,nan,16.7,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,23
+TSH.B1-A,17A,8.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,24
+TSH.B1-A,18,8.5,54.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,25
+TSH.B1-A,19,9.08,54.4,nan,nan,16.1,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,26
+TSH.B1-A,20,9.5,55.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,27
+TSH.B1-A,21,10.08,50.8,nan,nan,16.6,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,28
+TSH.B2-A,1,0.2,25.2,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,29
+TSH.B2-A,2,0.5,21.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,30
+TSH.B2-A,3,1.08,17.3,nan,nan,19.5,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,31
+TSH.B2-A,3A,1.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,32
+TSH.B2-A,4,1.5,20.5,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,33
+TSH.B2-A,5,2.08,18.2,nan,nan,20.0,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,34
+TSH.B2-A,5A,2.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,35
+TSH.B2-A,6,2.5,20.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,36
+TSH.B2-A,7,3.08,24.3,nan,nan,18.5,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,37
+TSH.B2-A,8,3.5,60.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,38
+TSH.B2-A,9,4.08,51.8,nan,nan,17.2,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,39
+TSH.B2-A,9A,4.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,40
+TSH.B2-A,10,4.5,50.6,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,41
+TSH.B2-A,11,5.08,53.9,nan,nan,17.0,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,42
+TSH.B2-A,11A,5.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,43
+TSH.B2-A,12,5.5,52.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,44
+TSH.B2-A,13,6.08,54.8,nan,nan,16.6,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,45
+TSH.B2-A,14,6.5,57.0,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,46
+TSH.B2-A,14A,6.85,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,47
+TSH.B2-A,15,7.08,57.2,nan,nan,16.4,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,48
+TSH.B2-A,16,7.5,56.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,49
+TSH.B2-A,17,8.08,59.3,nan,nan,16.4,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,50
+TSH.B2-A,17A,8.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,51
+TSH.B2-A,18,8.5,52.9,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,52
+TSH.B2-A,19,9.08,53.0,nan,nan,17.0,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,53
+TSH.B2-A,20,9.5,53.8,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,54
+TSH.B2-A,21,10.08,55.3,nan,nan,16.7,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,55
+TSH.B3-A,1,0.2,37.6,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,56
+TSH.B3-A,2,0.5,21.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,57
+TSH.B3-A,3,1.08,17.4,nan,nan,20.9,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,58
+TSH.B3-A,3A,1.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,59
+TSH.B3-A,4,1.5,18.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,60
+TSH.B3-A,5,2.08,17.1,nan,nan,20.7,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,61
+TSH.B3-A,5A,2.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,62
+TSH.B3-A,6,2.5,29.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,63
+TSH.B3-A,7,3.08,35.3,nan,nan,16.5,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,64
+TSH.B3-A,8,3.5,60.1,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,65
+TSH.B3-A,9,4.08,49.4,nan,nan,16.2,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,66
+TSH.B3-A,9A,4.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,67
+TSH.B3-A,10,4.5,56.5,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,68
+TSH.B3-A,11,5.08,58.9,nan,nan,16.2,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,69
+TSH.B3-A,11A,5.35,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,70
+TSH.B3-A,12,5.5,55.3,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,71
+TSH.B3-A,13,6.08,47.5,nan,nan,17.4,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,72
+TSH.B3-A,14,6.5,49.5,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,73
+TSH.B3-A,14A,6.85,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,74
+TSH.B3-A,15,7.08,52.9,nan,nan,17.0,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,75
+TSH.B3-A,16,7.5,52.9,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,76
+TSH.B3-A,17,8.08,51.4,nan,nan,16.8,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,77
+TSH.B3-A,18,8.5,56.0,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,78
+TSH.B3-A,19,9.08,52.1,nan,nan,16.9,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,79
+TSH.B3-A,20,9.5,51.4,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,80
+TSH.B3-A,21,10.08,nan,nan,nan,nan,Lab testing/Classification test/2023 Aarsleff-COWI/A070212_Klassifikationsforsøg.xlsx,81
+TFSP6,,0.2,23.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,4
+TFSP7,,0.2,27.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,4
+TFSP8,,0.2,35.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,4
+TFSP9,,0.2,32.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,4
+Test pile area,,0.2,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,4
+TFSP6,,0.5,17.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,5
+TFSP7,,0.5,28.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,5
+TFSP8,,0.5,34.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,5
+TFSP9,,0.5,16.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,5
+Test pile area,,0.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,5
+TFSP6,,1.0,18.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,6
+TFSP7,,1.0,17.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,6
+TFSP8,,1.0,18.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,6
+TFSP9,,1.0,19.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,6
+Test pile area,,1.0,16.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,6
+TFSP6,,1.5,16.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,7
+TFSP7,,1.5,18.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,7
+TFSP8,,1.5,47.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,7
+TFSP9,,1.5,20.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,7
+Test pile area,,1.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,7
+TFSP6,,2.0,19.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,8
+TFSP7,,2.0,17.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,8
+TFSP8,,2.0,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,8
+TFSP9,,2.0,16.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,8
+Test pile area,,2.0,16.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,8
+TFSP6,,2.5,49.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,9
+TFSP7,,2.5,17.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,9
+TFSP8,,2.5,74.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,9
+TFSP9,,2.5,16.5,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,9
+Test pile area,,2.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,9
+TFSP6,,3.0,33.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,10
+TFSP7,,3.0,17.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,10
+TFSP8,,3.0,69.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,10
+TFSP9,,3.0,14.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,10
+Test pile area,,3.0,41.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,10
+TFSP6,,3.5,59.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+TFSP7,,3.5,57.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+TFSP8,,3.5,71.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+TFSP9,,3.5,40.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+Test pile area,,3.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,11
+TFSP6,,4.0,62.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+TFSP7,,4.0,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+TFSP8,,4.0,71.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+TFSP9,,4.0,57.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+Test pile area,,4.0,62.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,12
+TFSP6,,4.5,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP7,,4.5,62.0,46.0,174.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP8,,4.5,66.0,48.0,159.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP9,,4.5,65.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+Test pile area,,4.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,13
+TFSP6,,5.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP7,,5.0,59.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP8,,5.0,66.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP9,,5.0,60.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+Test pile area,,5.0,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,14
+TFSP6,,5.5,51.0,37.0,123.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP7,,5.5,50.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP8,,5.5,62.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP9,,5.5,60.0,42.0,185.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+Test pile area,,5.5,nan,37.0,123.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,15
+TFSP6,,6.0,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+TFSP7,,6.0,52.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+TFSP8,,6.0,62.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+TFSP9,,6.0,60.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+Test pile area,,6.0,54.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,16
+TFSP6,,6.5,41.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP7,,6.5,47.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP8,,6.5,60.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP9,,6.5,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+Test pile area,,6.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,17
+TFSP6,,7.0,46.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP7,,7.0,49.0,36.0,179.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP8,,7.0,60.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP9,,7.0,64.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+Test pile area,,7.0,55.0,31.0,150.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,18
+TFSP6,,7.5,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+TFSP7,,7.5,55.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+TFSP8,,7.5,58.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+TFSP9,,7.5,59.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+Test pile area,,7.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,19
+TFSP6,,8.0,46.0,38.0,169.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP7,,8.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP8,,8.0,59.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP9,,8.0,52.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+Test pile area,,8.0,49.0,27.0,160.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,20
+TFSP6,,8.1,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,21
+TFSP7,,8.1,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,21
+TFSP8,,8.1,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,21
+TFSP9,,8.1,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,21
+Test pile area,,8.1,nan,35.0,207.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,21
+TFSP6,,8.5,55.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP7,,8.5,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP8,,8.5,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP9,,8.5,53.0,44.0,242.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+Test pile area,,8.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,22
+TFSP6,,9.0,49.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP7,,9.0,45.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP8,,9.0,57.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP9,,9.0,52.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+Test pile area,,9.0,55.0,11.0,175.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,23
+TFSP6,,9.5,54.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP7,,9.5,53.0,41.0,218.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP8,,9.5,58.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP9,,9.5,52.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+Test pile area,,9.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,24
+TFSP6,,10.0,42.0,50.0,217.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP7,,10.0,54.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP8,,10.0,58.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP9,,10.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+Test pile area,,10.0,46.0,28.0,174.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,25
+TFSP6,,10.5,45.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP7,,10.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP8,,10.5,57.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP9,,10.5,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+Test pile area,,10.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,26
+TFSP6,,11.0,54.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP7,,11.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP8,,11.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP9,,11.0,48.0,36.0,184.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+Test pile area,,11.0,48.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,27
+TFSP6,,11.5,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP7,,11.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP8,,11.5,57.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP9,,11.5,36.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+Test pile area,,11.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,28
+TFSP6,,12.0,52.0,46.0,235.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+TFSP7,,12.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+TFSP8,,12.0,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+TFSP9,,12.0,nan,40.0,196.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+Test pile area,,12.0,50.0,27.0,214.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,29
+TFSP6,,12.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+TFSP7,,12.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+TFSP8,,12.5,55.0,47.0,219.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+TFSP9,,12.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+Test pile area,,12.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,30
+TFSP6,,13.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,31
+TFSP7,,13.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,31
+TFSP8,,13.0,56.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,31
+TFSP9,,13.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,31
+Test pile area,,13.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,31
+TFSP6,,13.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+TFSP7,,13.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+TFSP8,,13.5,54.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+TFSP9,,13.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+Test pile area,,13.5,nan,44.0,230.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,32
+TFSP6,,14.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33
+TFSP7,,14.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33
+TFSP8,,14.0,53.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33
+TFSP9,,14.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33
+Test pile area,,14.0,50.0,31.0,233.0,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,33
+TFSP6,,14.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,34
+TFSP7,,14.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,34
+TFSP8,,14.5,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,34
+TFSP9,,14.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,34
+Test pile area,,14.5,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,34
+TFSP6,,15.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,35
+TFSP7,,15.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,35
+TFSP8,,15.0,51.0,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,35
+TFSP9,,15.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,35
+Test pile area,,15.0,nan,nan,nan,nan,Lab testing/Classification test/2017 TFHinge_IP_TRS/Soil_parameters_test_pile_Area.xlsx,35

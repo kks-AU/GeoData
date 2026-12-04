@@ -8,9 +8,10 @@ class SectionInterpretation(unittest.TestCase):
   self.assertEqual(len([p for p in ps if p['zone']=='A']),18)
   self.assertEqual(len([p for p in ps if p['zone']=='B']),8)
   self.assertEqual({p['name']:p['boundary']['depth_m'] for p in ps if p['name'].startswith('TSH.B')},{'TSH.B1-A':2.8,'TSH.B2-A':3.4,'TSH.B3-A':3.25})
-  for p in ps:self.assertLessEqual(p['boundary']['depth_m'],p['final_depth_m'])
+  for p in ps:
+   if p['boundary']:self.assertLessEqual(p['boundary']['depth_m'],p['final_depth_m'])
  def test_signal_change_and_insufficient_data(self):
-  rows=[{'depth_m':i/100,'qt_MPa':5 if i<300 else 1,'fs_kPa':50 if i<300 else 30,'u2_MPa':.01 if i<300 else .3} for i in range(50,801)]
+  rows=[{'depth_m':i/100,'Ic_CPT':2.3 if i<300 else 3.0} for i in range(50,801)]
   self.assertAlmostEqual(cpt_pick(rows)['depth_m'],3,delta=.25)
   self.assertIsNone(cpt_pick(rows[:8]))
  def test_rebuild_is_reproducible_and_preserves_measurements(self):
@@ -18,7 +19,8 @@ class SectionInterpretation(unittest.TestCase):
   self.assertEqual(d['sections'],sections);self.assertEqual(json.dumps(d['points'],sort_keys=True),before)
  def test_all_sources_allowlisted(self):
   d=json.loads((ROOT/'data.json').read_text());allowed={f['path'] for p in d['points']+d.get('unlocated',[]) for f in p['files']}
-  for p in d['sections']['locations']:self.assertIn(p['boundary']['source'],allowed)
+  for p in d['sections']['locations']:
+   if p['boundary']:self.assertIn(p['boundary']['source'],allowed)
 
  def test_terrain_dvr90_and_overview_boundaries(self):
   d=json.loads((ROOT/'data.json').read_text());ps={p['name']:p for p in d['sections']['locations']}
@@ -28,3 +30,17 @@ class SectionInterpretation(unittest.TestCase):
   self.assertEqual(ps['TFSP8']['boundary']['depth_m'],1.3)
   self.assertAlmostEqual(ps['TFSP8']['ground_level_m']-ps['TFSP8']['boundary']['depth_m'],56.8)
   self.assertTrue(all(p['terrain_source']['datum']=='DVR90' for p in ps.values()))
+
+ def test_no_forced_boundary_without_sustained_sbt_change(self):
+  self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':2.3} for i in range(50,800)]))
+  self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':3.0} for i in range(50,800)]))
+
+ def test_matches_executed_matlab_boundary_export(self):
+  import csv,math
+  d=json.loads((ROOT/'data.json').read_text());ps={p['name'].split('/')[0]:p for p in d['sections']['locations'] if p['kind']=='CPT'}
+  with (ROOT/'matlab/hinge_profiles/cpt_sbt_boundaries.csv').open() as f:rows=list(csv.DictReader(f))
+  self.assertEqual(len(rows),16)
+  for r in rows:
+   v=float(r['boundary_depth_m']);b=ps[r['sounding']]['boundary']
+   if math.isnan(v):self.assertIsNone(b)
+   else:self.assertEqual(v,b['depth_m'])
