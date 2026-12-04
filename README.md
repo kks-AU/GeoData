@@ -133,3 +133,7 @@ The [MATLAB script](matlab/hinge_profiles/plot_hinge_profiles.m) and portable `d
 The settled-regime revision was rerun in MATLAB R2025b and checked against all sixteen viewer picks. Twenty-three checks pass, including overshoot rejection, sustained qc growth, short-peak rejection and no-pick cases. Both Ic and qc candidate depths and the selected criterion are retained in the boundary CSV.
 
 TFCPT8 has a user-reviewed boundary at **3.0 m depth / 54.9 m DVR90**, based on the steady rise in measured qc. `matlab/hinge_profiles/data/section_reviews.csv` preserves this review for future rebuilds. The automatic 6.75 m candidate is retained separately; reviewed picks use square markers and an explicit criterion label. MATLAB retains automatic results in `cpt_sbt_boundaries.csv` and exports the adopted interpretation in `cpt_reviewed_boundaries.csv`.
+
+### Swell-test K0
+
+The K0 profile includes separately selectable 1D swell (4 values, overview v4 `Lab test data!BF33:BF36`) and triaxial swelling-stage interpretations (8 values, `AN50:AN57`). Cached workbook results are retained with sample, depth, source row and method. The workbook interprets K0 as `(3 p′swelling / σ′v0 − 1)/2`, using its adopted effective vertical stress. These are swell-based interpretations, rather than direct in-situ horizontal stress measurements. Three qualified BF entries (rows 47–49) are retained as reported strings, not plotted as exact values. MATLAB receives the same twelve numeric results through `data/swell_k0.csv`.

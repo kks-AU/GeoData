@@ -12,6 +12,7 @@ S=readtable(fullfile(dataDir,'seismic.csv'),'TextType','string');
 O=readtable(fullfile(dataDir,'oedometer.csv'),'TextType','string');
 H=readtable(fullfile(dataDir,'calcite.csv'),'TextType','string');
 P=readtable(fullfile(dataDir,'lab_properties.csv'),'TextType','string');
+SW=readtable(fullfile(dataDir,'swell_k0.csv'),'TextType','string');
 % Site overview, Lab test data!O1: gamma=19 above 3.2 m, 16.6 below;
 % water table 0.8 m. These are assumptions, not measured pore pressures.
 zInterface=3.2; gammaUpper=19; gammaClay=16.6; waterTable=0.8;
@@ -247,6 +248,12 @@ for j=1:2
     if j==1 && height(O)>0
         sig=gammaUpper*min(O.depth_m,zInterface)+gammaClay*max(O.depth_m-zInterface,0)-9.81*max(O.depth_m-waterTable,0);
         plot(ax,O.yield_kPa./sig,O.depth_m,'ks','LineStyle','none','MarkerFaceColor','w','DisplayName','Oedometer yield / adopted stress');
+    end
+    if j==2
+        a=SW.method=="1D swell";
+        plot(ax,SW.K0(a),SW.depth_m(a),'p','Color',[.65 .1 .6],'MarkerFaceColor',[.65 .1 .6],'LineStyle','none','DisplayName','1D swell interpretation');
+        plot(ax,SW.K0(~a),SW.depth_m(~a),'^','Color',[.85 .4 .1],'MarkerFaceColor',[.85 .4 .1],'LineStyle','none','DisplayName','Triaxial swell interpretation');
+        legend(ax,'Location','southeast','FontSize',8);
     end
     style(ax,16); xlabel(ax,[prop ' (-)']);
     if j==1, title(ax,'CPT OCR = 0.25 Q_t^{1.25}');

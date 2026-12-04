@@ -1,0 +1,13 @@
+borehole,depth_m,K0,method,sigma_eff_kPa,swell_pressure_kPa,source,source_row,source_cell
+TFVWP05DP,5.5,2.336986741815293,1D swell,52.873000000000005,100.0,Test site hinge_overview_v4.xlsx,35,BF35
+TFVWP05DP,8.5,3.0225209235012223,1D swell,73.243,172.0,Test site hinge_overview_v4.xlsx,36,BF36
+TFVWP05FG,11.45,3.1505545519359726,1D swell,93.27350000000001,227.0,Test site hinge_overview_v4.xlsx,34,BF34
+TFVWP05FG,12.45,3.022763045466129,1D swell,100.0635,235.0,Test site hinge_overview_v4.xlsx,33,BF33
+TSH.B1-C,3.5,1.7141348331763926,Triaxial swell,39.293,58.0,Test site hinge_overview_v4.xlsx,50,AN50
+TSH.B1-C,4.9,1.836113444947642,Triaxial swell,48.79900000000001,76.0,Test site hinge_overview_v4.xlsx,54,AN54
+TSH.B1-C,6.8,2.271474878444084,Triaxial swell,61.7,114.0,Test site hinge_overview_v4.xlsx,51,AN51
+TSH.B1-C,8.5,4.4561050202749755,Triaxial swell,73.243,242.0,Test site hinge_overview_v4.xlsx,55,AN55
+TSH.B2-C,8.5,1.752775009215898,Triaxial swell,73.243,110.0,Test site hinge_overview_v4.xlsx,56,AN56
+TSH.B3-C,5.1,2.460703391351158,Triaxial swell,50.157,99.0,Test site hinge_overview_v4.xlsx,52,AN52
+TSH.B3-C,6.3,1.8411371237458194,Triaxial swell,58.305,91.0,Test site hinge_overview_v4.xlsx,57,AN57
+TSH.B3-C,8.4,1.856540433272697,Triaxial swell,72.56400000000001,114.0,Test site hinge_overview_v4.xlsx,53,AN53

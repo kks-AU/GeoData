@@ -85,3 +85,11 @@ for sounding,da,db in [('DMT1',-.17,.45),('DMT1a',-.17,.46),('DMT2',.10,.805)]:
     # Preserve the recorded qualifier; never substitute 20 for a >20 value.
     dmt.append([sounding,z,a,b,int(censored),raw_b,da,db,f,i])
 out('dmt_raw',['sounding','depth_m','A_bar','B_bar','B_gt20','B_recorded','deltaA_bar','deltaB_bar','source','source_row'],sorted(dmt))
+
+# Swell-test K0 interpretations: retain workbook numeric formula results only.
+swell=[]
+for i,r in enumerate(rows('Test site hinge_overview_v4.xlsx','Lab test data'),1):
+ if i<7 or not r[0] or not math.isfinite(num(r[7])):continue
+ for j,pressure,method,col in [(57,56,'1D swell','BF'),(39,38,'Triaxial swell','AN')]:
+  if math.isfinite(num(r[j])):swell.append([r[0],num(r[7]),num(r[j]),method,num(r[14]),num(r[pressure]),'Test site hinge_overview_v4.xlsx',i,col+str(i)])
+out('swell_k0',['borehole','depth_m','K0','method','sigma_eff_kPa','swell_pressure_kPa','source','source_row','source_cell'],swell)
