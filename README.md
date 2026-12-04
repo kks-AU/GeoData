@@ -199,3 +199,10 @@ The plotting pages use white backgrounds, Arial/Helvetica text, framed axes with
 Use **Expand figure** beside the main plot to inspect a multipanel figure across the available window. Its **Download SVG** button exports the same selected data as the standard SVG button, with editable text, vector traces, wrapped legends and selection information. Effective-strength exports also include aligned specimen references, state, water-limit and calcite columns below the figure. The original measurements, reductions, exclusions and axis scaling conventions are retained; no smoothing or downsampling is introduced.
 
 The presentation follows the axis, typography and accessibility principles in the [Nature research figure guide](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/). Final dimensions, type size and file format should be set for the receiving journal.
+
+
+### Equations and mathematical notation
+
+Methods and assumptions use native MathML with the bundled **STIX Two Math** font: stacked fractions, roots, powers, primes and indexed variables. Variables use mathematical italic letters; function names, descriptive indices and units remain upright. Equations are numbered within each methods panel. The same notation is used in parameter headings, specimen-table headings and plot labels. XRD normalization equations remain in the existing methods dropdown; the two mineralogy interpretations have their own calculation dropdown.
+
+The equation renderer transcribes the existing CPT, DMT, geostatic-stress, swell, triaxial/Mohr, plasticity and XRD relationships; it does not calculate plotted values. All 48 existing data/reduction checks pass. The original STIX font and SIL Open Font License are retained in `assets/fonts/`. SVG downloads embed the font to preserve mathematical glyphs when transferred to another computer.

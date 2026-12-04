@@ -24,7 +24,7 @@ function figureLegend(svg,items,width,top){
  }
  return y+rowHeight;
 }
-function exportScientificFigure(){
+async function exportScientificFigure(){
  let source=$('#unified-plot'),[, ,w,h]=source.getAttribute('viewBox').split(/\s+/).map(Number),out=el('svg',{xmlns:NS,viewBox:`0 0 ${w} ${h+150}`,'font-family':'Arial, Helvetica, sans-serif',fill:'#222222'});
  let paper=el('rect',{x:0,y:0,width:w,height:h+150,fill:'white'});out.append(paper);let plot=source.cloneNode(true);plot.removeAttribute('id');plot.removeAttribute('style');plot.setAttribute('x',0);plot.setAttribute('y',0);plot.setAttribute('width',w);plot.setAttribute('height',h);out.append(plot);
  let y=figureLegend(out,[...$('#unified-legend').children],w,h+28)+12;
@@ -36,11 +36,11 @@ function exportScientificFigure(){
   const xs=[40,104,224,370,506,616],heads=['Plot no.','Original lab no.','Result / test','State','wL (%)','Calcite (%)'];heads.forEach((t,i)=>out.append(el('text',{x:xs[i],y,'font-size':12,'font-weight':600},t)));y+=22;
   for(let r of [...currentRows].sort((a,b)=>a.record.plot_test_no.localeCompare(b.record.plot_test_no))){let v=r.record,vals=[v.plot_test_no,v.test_id||'—',v.result_type||v.test_type||'—',v.sample_state==='Recon'?'Reconstituted':v.sample_state,v.wl_reported??'—',v.calcite_percent??'—'],lines=vals.map((v,i)=>figureWrap(v,[8,15,19,17,10,12][i])),height=Math.max(...lines.map(a=>a.length))*16+10;vals.forEach((_,i)=>lines[i].forEach((t,j)=>out.append(el('text',{x:xs[i],y:y+j*16,'font-size':11},t))));out.append(el('line',{x1:40,x2:w-40,y1:y+height-12,y2:y+height-12,stroke:'#dedede','stroke-width':.6}));y+=height;}
  }
- let total=y+25;paper.setAttribute('height',total);out.setAttribute('viewBox',`0 0 ${w} ${total}`);out.setAttribute('width',w);out.setAttribute('height',total);download('Hinge_'+mode+'_selected.svg',new XMLSerializer().serializeToString(out),'image/svg+xml');
+ let total=y+25;paper.setAttribute('height',total);out.setAttribute('viewBox',`0 0 ${w} ${total}`);out.setAttribute('width',w);out.setAttribute('height',total);figureTypeset(out);await embedScientificMathFont(out);download('Hinge_'+mode+'_selected.svg',new XMLSerializer().serializeToString(out),'image/svg+xml');
 }
 
 function expandScientificFigure(){
- let dialog=$('#figure-dialog'),host=$('#figure-dialog-content'),plot=$('#unified-plot').cloneNode(true);host.replaceChildren();$('#figure-dialog-title').textContent=profiles[mode].label;
+ let dialog=$('#figure-dialog'),host=$('#figure-dialog-content'),plot=$('#unified-plot').cloneNode(true);host.replaceChildren();$('#figure-dialog-title').innerHTML=equationProse(profiles[mode].label);
  plot.removeAttribute('id');plot.removeAttribute('style');for(let n of plot.querySelectorAll('[id]'))n.id='expanded-'+n.id;
  for(let n of plot.querySelectorAll('[clip-path]'))n.setAttribute('clip-path',n.getAttribute('clip-path').replace('url(#','url(#expanded-'));
  host.append(plot,$('#unified-legend').cloneNode(true));let legend=host.querySelector('#unified-legend');legend.removeAttribute('id');
@@ -49,9 +49,9 @@ function expandScientificFigure(){
 }
 
 function figureTypeset(svg){
- const notation={su:['s','u'],cfv:['c','fv'],wL:['w','L'],wP:['w','P'],IP:['I','P'],Qtn:['Q','tn'],Qt:['Q','t'],Fr:['F','r'],Bq:['B','q'],Ic:['I','c'],SBTn:['SBT','n'],KD:['K','D'],ED:['E','D'],ID:['I','D'],K0:['K','0'],G0:['G','0'],Vs:['V','s'],fs:['f','s'],qt:['q','t'],qc:['q','c'],u2:['u','2']};
- for(let text of svg.querySelectorAll('text')){if(text.childElementCount)continue;let value=text.textContent,matches=[...value.matchAll(/\b(su|cfv|wL|wP|IP|Qtn|Qt|Fr|Bq|Ic|SBTn|KD|ED|ID|K0|G0|Vs|fs|qt|qc|u2)\b/g)];if(!matches.length)continue;text.replaceChildren();let start=0;
-  for(let m of matches){if(m.index>start)text.append(document.createTextNode(value.slice(start,m.index)));let [base,sub]=notation[m[0]];text.append(el('tspan',{'font-style':'italic'},base),el('tspan',{'baseline-shift':'sub','font-size':'75%'},sub));start=m.index+m[0].length;}
+ const notation={su:['s','u'],cfv:['c','fv'],wL:['w','L'],wP:['w','P'],IP:['I','P'],Qtn:['Q','tn'],Qt:['Q','t'],Fr:['F','r'],Bq:['B','q'],Ic:['I','c'],SBTn:['SBT','n'],KD:['K','D'],ED:['E','D'],ID:['I','D'],K0:['K','0'],G0:['G','0'],Vs:['V','s'],fs:['f','s'],qt:['q','t'],qc:['q','c'],u2:['u','2'],'σ′n':['σ′','n'],'σv0':['σ','v0'],'σ′v0':['σ′','v0'],'u₀':['u','0'],'p′':['p′',''],'s′':['s′',''],q:['q',''],t:['t',''],τ:['τ',''],γ:['γ',''],ρ:['ρ',''],'2θ':['2θ','']};
+ for(let text of svg.querySelectorAll('text')){if(text.childElementCount)continue;let value=text.textContent,pattern=new RegExp('(?<![\\p{L}\\p{N}_])('+Object.keys(notation).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}_])','gu'),matches=[...value.matchAll(pattern)];if(!matches.length)continue;text.replaceChildren();let start=0;
+  for(let m of matches){if(m.index>start)text.append(document.createTextNode(value.slice(start,m.index)));let [base,sub]=notation[m[0]];text.append(el('tspan',{'font-family':'STIX Two Math','font-style':'normal'},base==='SBT'?base:mathItalic(base)),el('tspan',{'baseline-shift':'sub','font-size':'75%','font-family':'STIX Two Math','font-style':'normal'},sub));start=m.index+m[0].length;}
   if(start<value.length)text.append(document.createTextNode(value.slice(start)));
  }
 }
