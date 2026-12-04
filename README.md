@@ -156,7 +156,7 @@ The Hinge viewer now has five separately addressable pages. Area and individual-
 
 - [Site overview](https://kks-au.github.io/GeoData/#hinge/site): investigation locations, zones, the QGIS DHM 0.5 m contour snapshot, Denmark locator and fly-in.
 - [Engineering Geology](https://kks-au.github.io/GeoData/#hinge/geology): supplied Simonsen (2018) succession and GEUS Geoatlas geomorphology figures, plus the existing west–east cross sections.
-- [Soil composition](https://kks-au.github.io/GeoData/#hinge/composition): calcite profiles and a pore-water Mg/Na/K/Ca results table. SEM, XRD and chemical composition await supplied data.
+- [Soil composition](https://kks-au.github.io/GeoData/#hinge/composition): calcite profiles and a pore-water Mg/Na/K/Ca results table. Five supplied SEM images and the XRD patterns/mineralogy are included; additional chemical composition can be added later.
 - [State and Index properties](https://kks-au.github.io/GeoData/#hinge/state): water content/Atterberg limits, unit weight, Casagrande chart and adopted pore-pressure/vertical-stress profiles.
 - [Engineering properties](https://kks-au.github.io/GeoData/#hinge/engineering): remaining profiles and effective-strength plots, including the CPT soil-behaviour chart split into Clay till / Fill and Eocene / Søvind Marl.
 
@@ -169,3 +169,19 @@ The terrain layer is a transparent WMS snapshot from the QGIS DHM 0.5 m contour 
 SCPT0 is the distinct 9 July 2018 investigation (Geo project 92151.14, overview CPTU SCPT row 23). It adds **2,281 raw cone readings and 38 left/right-mean seismic depths**. As authorized by the site owner, **a=0.75**, matching SCPT1/2, gives qt=qc+0.25u₂. Its terrain proxy is SCPT1’s **57.9 m DVR90**; no nearest-location relationship can be established without SCPT0 coordinates. SCPT0 remains unlocated with no confirmed zone, available under Full site; it is not placed arbitrarily on the map or cross-section projection. Cone results use reported penetration length as nominal depth without inclination correction (recorded inclinations reach about 8.9°). The two-layer CPT chart includes its inferred 3.25 m boundary; qt, stress normalization and this boundary remain assumption-dependent. Seismic Vs is the arithmetic mean of corresponding left/right results; G0 uses the source γ=18 kN/m³. Individual source Gmax values remain in the records. Portable MATLAB inputs also include SCPT0 and the seismic plots include SCPT0–2.
 
 The GEUS geomorphology map now marks the owner-specified site location, matched from the annotated screenshot. This regional marker is indicative, not a surveyed footprint. Pore-water chemistry is presented as a four-sample table with reported totals, provenance and CSV download; it is no longer a depth-chart option.
+
+
+## SEM and XRD
+
+[SEM gallery](https://kks-au.github.io/GeoData/#hinge/composition/sem-panel), [XRD sample plots](https://kks-au.github.io/GeoData/#hinge/composition/xrd-panel) and [MATLAB mineralogy](https://kks-au.github.io/GeoData/#hinge/composition/mineral-interpretation) are on Soil composition. The five SEM TIFFs are converted losslessly to full-resolution PNG, with instrument strips and scale bars intact. The Word overview identifies TSH B3-C at **3.7 m for Cryo SEM**, **6.3 m for sample1-1_013** and **3.8 m for so-03_035**. The gallery keeps dry and cryo preparation separate; images open at full resolution.
+
+`mineralogy.py` imports **40 XRD scan workbooks / 18,824 measured points**: four sample depths, A/B replicates and bulk, water saturated, ethylene glycol, 350°C and 550°C treatments. Each sample has one combined plot; conditions have separate vertical offsets and replicates retain solid/dashed line styles. Angle range, replicate, treatment and optional source-background subtraction can be changed. By default Irel=100 I/Imax, with Imax calculated independently for each scan in the displayed angle range. No smoothing is applied. Displayed values can be exported as CSV with raw counts, fitted background, normalization maximum and exact source rows; plots export as standalone SVG.
+
+Peak labels use the **source EG peak lists**, selecting the largest integrated-area peak within the supplied MATLAB windows: Smectite 5.15±0.30°, I (illite) 8.90±0.25°, K (kaolinite) 12.40±0.25° 2θ. They are candidate assignments, not automatic phase confirmation. No illite peak is labelled for BH3-5.17 because neither EG replicate has a picked peak in that window. The plots and details retain the actual peak positions and d spacings.
+
+The interpretation panel preserves both supplied MATLAB methods, with their exported replicate results, means and sample standard deviations:
+
+- [Main EG + 550°C method](matlab/mineralogy/XRD_analysis.m): illite-based cross-scan scaling, 550°C subtraction at 7 Å for kaolinite, the 550°C 4.75 Å chlorite residual, and weights 1:4:2:2 (Smectite:Illite:Kaolinite:Chlorite).
+- [Alternative EG-only method](matlab/mineralogy/XRD_analysis_no_scaling.m): the selected EG reflection areas normalized without extra weights or 550°C subtraction.
+
+All 16 method/replicate estimates are checked against the exact peak lists; mean and standard-deviation exports are checked separately. These are semiquantitative **selected-clay assemblage estimates**, not whole-soil mass percentages. Zero selected-window contribution does not prove a mineral is absent. Unaltered copies of both scripts and all six result CSVs are in `matlab/mineralogy/`; original peak lists and scan workbooks remain linked through the local source server. SEM locations and XRD sample labels are retained independently: filenames lacking an A/B/C borehole suffix are not assigned a QGIS location by inference.

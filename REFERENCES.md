@@ -36,3 +36,11 @@ Units, validity screens, exclusions and exact formulas are shown alongside each 
 - Denmark coastline: [Natural Earth](https://www.naturalearthdata.com/), public-domain 1:50m country geometry. Terrain contours: Datafordeleren DHM, `dhm_kurve_0_5_m`, from the site QGIS connection; retrieved 4 December 2026.
 
 SCPT0 (2018) assumptions authorized by the site owner: cone area ratio a=0.75 as for SCPT1/2, qt=qc+(1−a)u₂, and a 57.9 m DVR90 terrain proxy from SCPT1. These are not SCPT0 calibration or surveyed metadata. Raw cone penetration length is retained as nominal depth. Source seismic mean Vs uses paired left/right values and source γ=18 kN/m³ for G0. Coordinates and QGIS zone remain unconfirmed.
+
+
+## SEM and clay mineralogy
+
+- *SEM overview DTU 2023.docx*, table 1: TSH B3-C, Cryo SEM at 3.7 m, dry SEM image series sample1-1 at 6.3 m and so-03 at 3.8 m. Original image scale bars, magnifications and DTU Nanolab instrument strips are preserved.
+- [XRD_analysis.m](matlab/mineralogy/XRD_analysis.m), supplied main MATLAB analysis: EG/550°C processing with fixed peak windows and weights labelled “Biscaye” in the script. Its exact equations and outputs are reproduced, without treating the estimates as calibrated bulk mineral mass fractions.
+- [XRD_analysis_no_scaling.m](matlab/mineralogy/XRD_analysis_no_scaling.m), supplied alternative: unweighted EG-only areas normalized to 100%. The script refers to an unspecified paper; that reference has not been inferred.
+- [USGS, A Laboratory Manual for X-Ray Powder Diffraction, clay mineral identification](https://pubs.usgs.gov/of/2001/of01-041/htmldocs/flow/d6/d6f4.htm): treatment-dependent mineral identification context. The viewer’s actual label windows and quantification come from the supplied MATLAB scripts and local peak lists, rather than a new automatic mineral identification procedure.

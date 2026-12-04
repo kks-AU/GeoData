@@ -25,7 +25,7 @@ function initTopicPages(){
  const terrain=document.createElement('label');terrain.className='button';terrain.innerHTML='<input id="terrain-contours" type="checkbox" checked> Terrain contours · 0.5 m';host.querySelector('.map-tools').append(terrain);$('#terrain-contours').onchange=renderMap;
  host.querySelector('.site-overview > h2').textContent='Zones and investigation locations';host.querySelector('.site-overview > .meta').textContent='Zone A is west of the QGIS divider; Zone B is east. Clicking a location changes the shared selection used on all plotting pages.';
  const note=document.createElement('p');note.className='meta';note.textContent='Terrain contours: Datafordeleren DHM, 0.5 m interval, from the QGIS WMS layer. Saved snapshot retrieved 4 December 2026; the elevation datum is not established by this WMS image. Cross sections use the overview’s DVR90 levels.';host.querySelector('.map-panel').after(note);
- renderChemistryTable();topicReady=true;drawDenmark();
+ renderChemistryTable();initMineralogy();topicReady=true;drawDenmark();
 }
 function showTopicPage(){
  if(!topicReady)return;
@@ -37,6 +37,7 @@ function showTopicPage(){
   $('#'+key+'-plots').append($('#plot-workspace'));let allowed=topicModes(key),select=$('#profile-mode');select.replaceChildren(...allowed.map(k=>new Option(profiles[k].label,k)));switchTopicMode(allowed.includes(topicLastMode[key])?topicLastMode[key]:allowed[0]);
  }
  document.title='Hinge · '+topicNames[key]+' | GeoData';
+ const sub=location.hash.split('/')[2];if(key==='composition'&&['chemistry-panel','sem-panel','xrd-panel','mineral-interpretation','composition-plots'].includes(sub))requestAnimationFrame(()=>$('#'+sub).scrollIntoView({block:'start'}));
 }
 function drawDenmark(){
  let svg=$('#denmark-map');svg.append(el('rect',{width:500,height:430,fill:'#e5f1f5'}));
