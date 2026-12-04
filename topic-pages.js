@@ -1,6 +1,6 @@
 /* Hinge topic routes share the existing plot selection and source-record viewer. */
 let topicReady=false,activeTopic='site';
-const topicNames={site:'Site overview',geology:'Engineering Geology',composition:'Soil composition',state:'State and Index properties',engineering:'Engineering properties'};
+const topicNames={site:'Site overview',geology:'Engineering Geology',composition:'Soil composition',state:'State and Index properties',engineering:'Engineering properties',parameters:'Parameter overview',literature:'Literature'};
 const topicLastMode={composition:'calcite',state:'water',engineering:'strength'};
 function addTopicProfiles(){
  Object.assign(methodDefs,{chem_Mg:['Magnesium Mg','circle','#9a4f19'],chem_Na:['Sodium Na','square','#255d9d'],chem_K:['Potassium K','triangle','#8b3285'],chem_Ca:['Calcium Ca','diamond','#13785b'],plasticity:['Paired Atterberg limits','circle','#165b86'],model_u:['Hydrostatic pore pressure u₀','line','#2775aa'],model_total:['Total vertical stress σv0','line','#744a30'],model_eff:['Effective vertical stress σ′v0','line','#111111']});
@@ -16,7 +16,7 @@ function switchTopicMode(next){mode=next;enabledMethods=new Set(profiles[mode].m
 function initTopicPages(){
  const host=$('#hinge'),nav=document.createElement('nav');nav.className='topic-nav';nav.setAttribute('aria-label','Hinge topic pages');nav.innerHTML=Object.entries(topicNames).map(([k,v])=>`<a href="#hinge/${k}" data-topic="${k}">${v}</a>`).join('');host.querySelector('.viewer-head').after(nav);
  const content=document.createElement('div');content.innerHTML=`
- <section id="topic-site" class="topic-page"><div class="topic-opening"><p class="tag">Hinge research site</p><h2>Site overview</h2><p>Explore the investigation locations and QGIS zones, then follow the topic pages for geology, composition, index properties and engineering behaviour.</p></div><section class="panel denmark-panel"><div><h3>Hinge in Denmark</h3><p>Central Jutland, Denmark.</p><p id="site-coordinates" class="meta"></p><p class="meta">Coastline: Natural Earth, public domain. Site position transformed from the centre of the QGIS site outline.</p></div><svg id="denmark-map" viewBox="0 0 500 430" role="img" aria-label="Map of Denmark with Hinge test site marked"></svg></section><div id="overview-map-slot"></div><div id="film-slot"></div></section>
+ <section id="topic-site" class="topic-page"><div class="topic-opening"><p class="tag">Hinge research site</p><h2>Site overview</h2><p>Explore the investigation locations and QGIS zones, then follow the topic pages for geology, composition, index properties and engineering behaviour.</p></div><section class="panel denmark-panel"><div><h3>Hinge in Denmark</h3><p>Map of Denmark (Jutland and Funen).</p><p id="site-coordinates" class="meta"></p><p class="meta">Areas with near-surface Eocene clays are marked by grey bands. The red circle marks the test site near Randers. Figure supplied by the site owner.</p></div><img id="denmark-map" src="assets/denmark-eocene.png" alt="Jutland and Funen with near-surface Eocene clay bands shaded grey and Hinge near Randers circled red" style="width:100%;max-width:300px;max-height:460px;object-fit:contain;justify-self:center"></section><div id="overview-map-slot"></div><div id="film-slot"></div></section>
  <section id="topic-geology" class="topic-page" hidden><div class="topic-opening"><p class="tag">Regional setting and site interpretation</p><h2>Engineering Geology</h2><p>The basal Eocene unit is grouped as <strong>Eocene / Søvind Marl</strong>, overlain by Clay till / Fill in the simplified site interpretation.</p></div><div class="geology-figures"><figure class="panel succession"><h3>Eocene succession</h3><img src="assets/eocene-succession.png" alt="Eocene succession in the Danish Basin, with Søvind Marl Formation shaded grey"><figcaption>Simonsen (2018). Eocene succession in the Danish Basin, redrawn after King et al. (2016). Søvind Marl Formation is marked grey. Figure supplied by the site owner.</figcaption></figure><figure class="panel"><h3>Geomorphology</h3><svg class="geomorph-map" viewBox="0 0 625 411" role="img" aria-label="GEUS Geoatlas geomorphology map with Hinge test site marked"><image href="assets/geomorphology-geus.png" width="625" height="411"/><circle cx="425" cy="226" r="11" fill="none" stroke="#c51e2d" stroke-width="2" data-site-marker="Hinge"/><path d="M433 218L457 190H512" fill="none" stroke="#c51e2d" stroke-width="1.5"/><text x="459" y="184" fill="#8c1420" stroke="white" stroke-width="3" paint-order="stroke" font-family="Arial,sans-serif" font-size="14" font-weight="700">Hinge test site</text></svg><figcaption>Geomorphology. Geoatlas © GEUS. Figure supplied by the site owner.</figcaption><p>The site is located on a <strong>transgressed marginal moraine</strong>. Clay pits lie south and west of the test site.</p><p class="meta">The site marker follows the owner’s circled position. It is an indicative regional location; the QGIS footprint is shown on Site overview.</p></figure></div><div id="geology-section-slot"></div></section>
  <section id="topic-composition" class="topic-page" hidden><div class="topic-opening"><p class="tag">Mineralogy and pore fluid</p><h2>Soil composition</h2><p>Calcite / carbonate measurements and pore-water chemistry from the site studies.</p><p class="meta">SEM, XRD and chemical composition will be added when supplied.</p></div><section class="panel" id="chemistry-panel"><h3>Pore-water chemistry</h3><p>Mark and Anders (2017), test area A1/A2. Concentrations in mg/L; no confirmed individual QGIS location or zone assignment.</p><div id="chemistry-table" class="tablewrap"></div><p class="meta">The 7 m source total is 382.58 mg/L; the displayed rounded components sum to 382.57 mg/L. Source totals are retained. The four cations do not represent a complete ionic analysis or measured salinity.</p><p class="meta">Source: Plots of results_Hinge_v2.xlsx · Soil comp · B73:H79.</p><button id="chemistry-csv" type="button">Download chemistry CSV</button></section><div id="composition-plots"></div></section>
  <section id="topic-state" class="topic-page" hidden><div class="topic-opening"><p class="tag">Natural state and classification</p><h2>State and Index properties</h2><p>Water content, Atterberg limits, unit weight and the plasticity chart, alongside the adopted pore-pressure and vertical-stress profiles.</p></div><div id="state-plots"></div></section>
@@ -25,12 +25,13 @@ function initTopicPages(){
  const terrain=document.createElement('label');terrain.className='button';terrain.innerHTML='<input id="terrain-contours" type="checkbox" checked> Terrain contours · 0.5 m';host.querySelector('.map-tools').append(terrain);$('#terrain-contours').onchange=renderMap;
  host.querySelector('.site-overview > h2').textContent='Zones and investigation locations';host.querySelector('.site-overview > .meta').textContent='Zone A is west of the QGIS divider; Zone B is east. Clicking a location changes the shared selection used on all plotting pages.';
  const note=document.createElement('p');note.className='meta';note.textContent='Terrain contours: Datafordeleren DHM, 0.5 m interval, from the QGIS WMS layer. Saved snapshot retrieved 4 December 2026; the elevation datum is not established by this WMS image. Cross sections use the overview’s DVR90 levels.';host.querySelector('.map-panel').after(note);
- renderChemistryTable();initMineralogy();topicReady=true;drawDenmark();
+ initReferencePages();renderChemistryTable();initMineralogy();topicReady=true;drawDenmark();
 }
 function showTopicPage(){
  if(!topicReady)return;
  let key=location.hash.split('/')[1]||'site';if(!topicNames[key])key='site';
  if(['composition','state','engineering'].includes(activeTopic))topicLastMode[activeTopic]=mode;
+ $('#plot-workspace').hidden=!['composition','state','engineering'].includes(key);
  activeTopic=key;for(let[k]of Object.entries(topicNames))$('#topic-'+k).hidden=k!==key;
  for(let a of document.querySelectorAll('[data-topic]')){a.setAttribute('aria-current',a.dataset.topic===key?'page':'false');}
  if(['composition','state','engineering'].includes(key)){
@@ -39,14 +40,8 @@ function showTopicPage(){
  document.title='Hinge · '+topicNames[key]+' | GeoData';
  const sub=location.hash.split('/')[2];if(key==='composition'&&['chemistry-panel','sem-panel','xrd-panel','mineral-interpretation','composition-plots'].includes(sub))requestAnimationFrame(()=>$('#'+sub).scrollIntoView({block:'start'}));
 }
-function drawDenmark(){
- let svg=$('#denmark-map');svg.append(el('rect',{width:500,height:430,fill:'#e5f1f5'}));
- const X=lon=>30+(lon-7.9)/7.8*440,Y=lat=>400-(lat-54.4)/3.6*370;
- for(let f of D.page_data.denmark.features){let polygons=f.geometry.type==='MultiPolygon'?f.geometry.coordinates:[f.geometry.coordinates];for(let poly of polygons){let d=poly.map(ring=>ring.map(([lon,lat],i)=>(i?'L':'M')+X(lon).toFixed(2)+','+Y(lat).toFixed(2)).join('')+'Z').join('');svg.append(el('path',{d,fill:'#c8d4c3',stroke:'#607b71','stroke-width':.8}));}}
- // Coordinates are generated from the site polygon, not an approximate hand-placed marker.
- let [lon,lat]=D.page_data.site_lon_lat,x=X(lon),y=Y(lat);svg.append(el('circle',{cx:x,cy:y,r:7,fill:'#b32b37',stroke:'white','stroke-width':2}),el('line',{x1:x+8,y1:y,x2:x+45,y2:y-20,stroke:'#b32b37','stroke-width':1.5}),el('text',{x:x+50,y:y-21,'font-size':18,'font-weight':700},'Hinge'));
- $('#site-coordinates').textContent=`${lat.toFixed(5)}° N, ${lon.toFixed(5)}° E (WGS84)`;
-}
+function drawDenmark(){$('#site-coordinates').textContent='Test site: Hinge, near Randers.';}
+
 function topicCollectRows(){
  let result=[],emit=(p,m,r,v,k,d=false,extra={})=>result.push({...rawRecord(p,m,r,v,k,d),...extra});
  if(mode==='stress_model'){

@@ -202,6 +202,9 @@ def main():
  apply_page_layers(base)
  from mineralogy import apply_mineralogy
  apply_mineralogy(base,site,OUT)
+ from overview_catalogue import apply_parameter_overview
+ apply_parameter_overview(base)
+ base["literature"]=json.loads((OUT/"literature.json").read_text())
  out=json.dumps(base,ensure_ascii=False,separators=(',',':'),allow_nan=False);(OUT/'data.json').write_text(out);render(base)
  counts=collections.Counter()
  for p in base['points']+base['unlocated']:

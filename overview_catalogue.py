@@ -1,0 +1,29 @@
+"""Auditable descriptive ranges screened below adopted Eocene boundaries."""
+import math,statistics,json
+
+def apply_parameter_overview(data):
+ picks={p['name']:p['boundary']['depth_m'] for p in data['sections']['locations'] if p.get('boundary')}
+ rows=[]
+ specs=[('Index','Natural water content','%','classification','w_percent',False),('Index','Liquid limit wL','%','classification','wl_percent',False),('Index','Plastic limit wP','%','classification','wp_percent',False),('Index','Plasticity index IP','%','classification','PI_percent',False),('Index','Measured bulk unit weight','kN/m³','classification','gamma_kN_m3',False),('Index','Measured intact specimen unit weight','kN/m³','lab','gamma_kN_m3',True),('Engineering','DMT dilatometer modulus ED','MPa','dmt_interpreted','ED_MPa',False),('Engineering','DMT horizontal stress index KD','–','dmt_interpreted','Kd',False),('Engineering','DMT material index ID','–','dmt_interpreted','Id',False),('Index','Initial void ratio (intact specimens)','–','lab','void_ratio',True),('Composition','Calcite / carbonate','%','calcite','calcite_percent',False),('Engineering','Intact field-vane strength','kPa','vane','cfv_kPa',False),('Engineering','Remoulded field-vane strength','kPa','vane','crv_kPa',False),('Engineering','Field-vane sensitivity','–','vane','sensitivity',False),('Engineering','Laboratory undrained strength (intact)','kPa','lab','su_kPa',True),('Engineering','Oedometer yield stress (intact)','kPa','lab','yield_kPa',True),('Engineering','Oedometer modulus (intact)','MPa','lab','Eoed_MPa',True),('Engineering','Normalized compression index (intact)','–','lab','Cc_normalized',True),('Engineering','Swelling index (intact)','–','lab','Cs_reported',True),('Engineering','Shear-wave velocity','m/s','seismic','Vs_m_s',False),('Engineering','G0 derived from Vs and source unit weight','MPa','seismic','G0_MPa',False),('Interpretation','K0 from 1D swell (intact)','–','lab','K0_swell_1d',True),('Interpretation','K0 from triaxial swell (intact)','–','lab','K0_swell_triax',True),('CPT correlation','Undrained strength','kPa','cpt','su_CPT_kPa',False),('CPT correlation','Unit weight','kN/m³','cpt','gamma_CPT_kN_m3',False),('CPT correlation','OCR','–','cpt','OCR_CPT',False),('CPT correlation','K0','–','cpt','K0_CPT',False),('DMT correlation','Undrained strength','kPa','dmt_interpreted','su_kPa',False),('DMT correlation','OCR','–','dmt_interpreted','OCR',False),('DMT correlation','K0','–','dmt_interpreted','K0',False)]
+ for category,label,unit,dataset,key,intact in specs:
+  vals=[];seen=set();locations=set();sources=set();depths=[]
+  for p in data['points']:
+   boundary=picks.get(p['name'])
+   if boundary is None:continue
+   for r in p['rows'].get(dataset,[]):
+    z=r.get('depth_m');v=r.get(key)
+    if key=='gamma_kN_m3' and v is None and r.get('bulk_density_Mg_m3') is not None:v=r['bulk_density_Mg_m3']*9.81
+    if not isinstance(z,(int,float)) or z<boundary or not isinstance(v,(int,float)) or not math.isfinite(v) or r.get('plot_excluded'):continue
+    if intact and r.get('sample_state','').lower()!='intact':continue
+    if dataset=='lab' and 'Anders' in r.get('laboratory','') and 'Mark' in r.get('laboratory',''):continue
+    identity=(p['name'],z,v,r.get('test_type'),r.get('sample_state'))
+    if identity in seen:continue
+    seen.add(identity);vals.append(v);locations.add(p['name']);sources.add(r['source']);depths.append(z)
+  rows.append({'category':category,'parameter':label,'unit':unit,'n':len(vals),'locations':len(locations),'min':min(vals) if vals else None,'median':statistics.median(vals) if vals else None,'max':max(vals) if vals else None,'depth_min':min(depths) if vals else None,'depth_max':max(depths) if vals else None,'sources':sorted(sources),'dataset':dataset,'field':key})
+ for method in data['mineralogy']['interpretations']:
+  for mineral in ['Smectite','Illite','Kaolinite','Chlorite']:
+   vs=[r[mineral] for r in method['means']];rows.append({'category':'Clay interpretation','parameter':mineral+' · '+method['label'],'unit':'% selected clay','n':4,'locations':None,'min':min(vs),'median':statistics.median(vs),'max':max(vs),'depth_min':4.16,'depth_max':8.45,'sources':[method['script']],'dataset':'mineralogy','field':mineral})
+ for ion in ['Mg','Na','K','Ca']:
+  vs=[r[ion+'_mg_L'] for p in data['unlocated'] for r in p['rows'].get('chemistry',[])];rows.append({'category':'Supporting site chemistry','parameter':ion+' in pore water (A1/A2 area; formation not independently confirmed)','unit':'mg/L','n':len(vs),'locations':None,'min':min(vs),'median':statistics.median(vs),'max':max(vs),'depth_min':6,'depth_max':14,'sources':['Plots/Plots of results_Hinge_v2.xlsx'],'dataset':'chemistry','field':ion})
+ for label,unit in [('Hydraulic conductivity / permeability','m/s'),('Effective friction angle φ′','degrees'),('Effective cohesion c′','kPa')]:rows.append({'category':'Not summarized','parameter':label,'unit':unit,'n':0,'min':None,'median':None,'max':None,'sources':[],'note':'No validated site-wide numeric compilation or fitted effective-strength envelope in the imported data. Consult the cited studies and individual tests.'})
+ data['parameter_overview']={'rows':rows,'screen':'Measured and field-correlation records are included only at mapped locations with an adopted Eocene boundary and at depths at or below it. Intact laboratory state is required where stated; Anders/Mark imposed-pressure tests are excluded. Identical location/depth/value/type/state entries are counted once. Unattributed records are excluded rather than assigned a formation.','statistics':'Ranges and medians describe imported records, not independent spatial samples or characteristic design parameters. Correlated and interpreted quantities are separate from measurements. Clay fractions and unlocated pore-water chemistry have their own explicitly identified scope.'}
