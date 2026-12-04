@@ -25,7 +25,7 @@ def apply_analysis(data,root):
  for p in data['points']+data.get('unlocated',[]):
   for r in p['rows'].get('cpt',[]):
    z=r['depth_m'];sv=19*min(z,3.2)+16.6*max(z-3.2,0);u0=9.81*max(z-.8,0);eff=sv-u0;qt=r.get('qt_MPa');fs=r.get('fs_kPa');u=r.get('u2_MPa');q=1000*qt-sv if numeric(qt) else None
-   r.update(sigma_v_kPa=sv,u0_kPa=u0,sigma_eff_kPa=eff,SBTn_CPT=None,qnet_MPa=q/1000 if numeric(q) else None,su_CPT_kPa=q/nkt if numeric(q) and q>0 and z>=3.2 else None,gamma_CPT_kN_m3=None,OCR_CPT=None,K0_CPT=None,Ic_CPT=None,Qt_CPT=None,Bq_CPT=None)
+   r.update(sigma_v_kPa=sv,u0_kPa=u0,sigma_eff_kPa=eff,SBTn_CPT=None,qnet_MPa=q/1000 if numeric(q) else None,su_CPT_kPa=q/nkt if numeric(q) and q>0 and z>=3.2 else None,gamma_CPT_kN_m3=None,OCR_CPT=None,K0_CPT=None,Ic_CPT=None,Qtn_CPT=None,Fr_CPT=None,Qt_CPT=None,Bq_CPT=None)
    if numeric(q) and q>0 and z>=.2 and numeric(u):r['Bq_CPT']=(1000*u-u0)/q
    valid=numeric(q) and q>0 and eff>0 and numeric(fs) and fs>0 and z>=.2 and numeric(qt) and qt>0
    if valid:
@@ -33,9 +33,11 @@ def apply_analysis(data,root):
     exponent=1
     for _ in range(30):
      qtn=(q/100)*(100/eff)**exponent;ic=math.sqrt((3.47-math.log10(qtn))**2+(math.log10(fr)+1.22)**2);exponent=min(1,.381*ic+.05*eff/100-.15)
-    r['SBTn_CPT']=7-sum(ic>=edge for edge in [1.31,2.05,2.6,2.95,3.6]);r['Ic_CPT']=ic;r['Qt_CPT']=q/eff
+    r['Qtn_CPT']=qtn;r['Fr_CPT']=fr;r['SBTn_CPT']=7-sum(ic>=edge for edge in [1.31,2.05,2.6,2.95,3.6]);r['Ic_CPT']=ic;r['Qt_CPT']=q/eff
     if z>=3.2 and ic>=2.6:
      ocr=.25*(q/eff)**1.25;r['OCR_CPT']=ocr;r['K0_CPT']=(1-math.sin(math.radians(25)))*ocr**math.sin(math.radians(25))
+  for r in p['rows'].get('dmt_interpreted',[]):
+   a=r.get('p0_kPa');b=r.get('p1_kPa');r['ED_MPa']=34.7*(b-a)/1000 if numeric(a) and numeric(b) and b>a and not r.get('plot_excluded') else None
   for r in p['rows'].get('seismic',[]):
    z=r.get('depth_m');vs=r.get('Vs_m_s');r['gamma_Vs_kN_m3']=8.32*math.log10(vs)-1.61*math.log10(z) if numeric(z) and z>0 and numeric(vs) and vs>0 else None
  data['analysis']={'method':'Equations and exclusions from plot_hinge_profiles.m','Nkt':nkt,'calibration_pairs':len(pairs),'gamma_upper_kN_m3':19,'gamma_clay_kN_m3':16.6,'interface_m':3.2,'water_table_m':.8,'phi_eff_deg':25,'CPT_note':'Nkt fitted to 39 vane pairs at TSH.CPT1–3 / TSH.B1–3-A; applying this factor to TFCPT1–10 is an extension of the earlier six-sounding MATLAB analysis. Strength curves start at 3.2 m with positive net resistance.','density_note':'CPT unit weight uses Robertson/Cabal correlation; seismic unit weight uses 8.32 log10(Vs) − 1.61 log10(z). Neither replaces the assumed geostatic unit weights.','lab_note':'Only intact undrained triaxial/DSS strength is shown. Anders/Mark imposed-pressure tests are excluded by default, as in MATLAB; an explicit option includes them.','DMT_note':'Existing Marchetti reduction and ID<1.2 screening; >20 / rupture readings excluded.','zone_counts':{z:sum(p['zone']==z for p in data['points']) for z in ['A','B']}}

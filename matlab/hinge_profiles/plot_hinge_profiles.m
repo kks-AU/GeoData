@@ -82,6 +82,8 @@ writeSBTBoundaries(C,fullfile(here,'cpt_sbt_boundaries.csv'));
 D=readtable(fullfile(dataDir,'dmt_raw.csv'),'TextType','string');
 D.p0_kPa=100*(1.05*(D.A_bar+D.deltaA_bar)-0.05*(D.B_bar-D.deltaB_bar));
 D.p1_kPa=100*(D.B_bar-D.deltaB_bar);
+D.ED_MPa=34.7*(D.p1_kPa-D.p0_kPa)/1000;
+D.ED_MPa(D.B_gt20~=0 | ~isfinite(D.ED_MPa) | D.ED_MPa<=0)=NaN;
 du=9.81*max(D.depth_m-waterTable,0);
 deff=gammaUpper*min(D.depth_m,zInterface)+gammaClay*max(D.depth_m-zInterface,0)-du;
 D.Kd=(D.p0_kPa-du)./deff;

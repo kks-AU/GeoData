@@ -1,0 +1,27 @@
+# Correlations used in the Hinge viewer
+
+The parameter-specific **Methods and assumptions** dropdown below the plot links the enabled methods to these sources. Published correlations give estimates; the data screens and local assumptions are documented separately.
+
+| Application | Reference and equation used |
+|---|---|
+| CPT unit weight | Robertson, P.K. & Cabal, K.L. (2010), [Estimating soil unit weight from CPT](https://cpt-robertson.com/PublicationsPDF/Unit%20Weight%20Rob%20%26%20Cabal%20CPT10.pdf), CPT’10. γ/γw = 0.27 log10(Rf) + 0.36 log10(qt/pa) + 1.236. |
+| CPT normalization and soil behaviour | Robertson, P.K. (2009), [Interpretation of cone penetration tests—a unified approach](https://doi.org/10.1139/T09-065), Canadian Geotechnical Journal 46, 1337–1355. Qtn, Fr, Ic and stress exponent n. The workflow uses 30 iterations; SBTn is a behaviour classification, not a formation identification. |
+| CPT OCR | Robertson, P.K. & Cabal, K.L. (2015), [Guide to Cone Penetration Testing, 6th edition](https://cpt-robertson.com/PublicationsPDF/CPT%20Guide%206th%202015.pdf), printed p. 40, presenting Robertson (2009): OCR = 0.25 Qt^1.25. Qt here uses stress exponent 1, rather than the iterated Qtn. |
+| OCR to K0 | Mayne, P.W. & Kulhawy, F.H. (1982), [K0–OCR relationships in soil](https://doi.org/10.1061/AJGEB6.0001306), Journal of the Geotechnical Engineering Division 108(6), 851–872. K0 = (1−sin φ′) OCR^(sin φ′). |
+| Seismic unit weight | Mayne, P.W. (2007), [Cone Penetration Testing, NCHRP Synthesis 368](https://www.geoengineer.org/storage/publication/24048/publication_file/7872/568ed98382174-Mayne_2007___NCHRP_368___Cone_Penetration_Testing.pdf), printed p. 31. γ = 8.32 log10(Vs) − 1.61 log10(z), with Vs in m/s and z in m. Also reproduced in [FHWA GEC 3 (2011)](https://highways.dot.gov/media/180496), Figure 4-8. |
+| DMT reduction and clay correlations | Marchetti, S., Monaco, P., Totani, G. & Calabrese, M. (2001), [The Flat Dilatometer Test (DMT) in Soil Investigations](https://www.marchetti-dmt.it/conference/dmt15/papers%20DMT%202015%20%28pdf%29/TC16%20DMT%20Report%202001.pdf), ISSMGE TC16 report. ID = (p1−p0)/(p0−u0); KD = (p0−u0)/σ′v0; ED = 34.7(p1−p0); OCR = (0.5 KD)^1.56; K0 = (KD/1.5)^0.47−0.6; su = 0.22 σ′v0 (0.5 KD)^1.25. ED is a dilatometer modulus, not directly Young’s modulus. |
+| CPT undrained strength | Robertson & Cabal (2015), guide above: su = (qt−σv0)/Nkt. The cone factor used here is calibrated locally, as described below. |
+
+## Local assumptions and interpretations
+
+- **CPT cone factor:** Nkt = 5.8780146367, fitted to 39 local field-vane pairs in the MATLAB workflow. See [calibration pairs](inputs/calibration_pairs.csv). This value is not a literature recommendation.
+- **Adopted stresses:** γ = 19 kN/m³ above 3.2 m and 16.6 kN/m³ below; groundwater at 0.8 m. These are local modelling assumptions. They are not updated by the displayed empirical unit-weight estimates.
+- **CPT K0:** φ′ = 25° is provisional. The depth ≥3.2 m and Ic ≥2.6 screens are implementation choices, not a published universal applicability limit.
+- **DMT:** initial membrane corrections are used for DMT1/1a. Overinflated/ruptured readings are excluded. Clay correlations use ID <1.2; intermediate ID/KD/ED panels retain valid readings outside that clay screen. ED is converted from kPa to MPa for plotting.
+- **Swell K0:** the source is *Test site hinge_overview_v4.xlsx*, “Lab test data”, BF33–BF36 and AN50–AN57, using effective vertical stress in column O. K0 = (3 p′swelling/σ′v0−1)/2 is the workbook’s interpretation, obtained by rearranging mean effective stress. Its use of swelling pressure as representative mean stress is an interpretation, not a direct measurement of in-situ K0. Qualified upper-limit records are not plotted as exact values.
+- **Oedometer OCR:** reported yield stress divided by the adopted effective overburden stress; intact specimens only.
+- **G0:** G0 = ρ Vs² is the elastic identity, not an empirical correlation. Imported seismic results retain their recorded unit weight.
+- **Laboratory strengths and classification:** reported results are retained. The p′–q, s′–t and Mohr-circle plots use stress transformations, without fitting a failure envelope or inferring friction angle. DSS and ring-shear normal/shear stresses come from the overview. Intact, reconstituted and remoulded states remain distinct.
+- **Geological boundary:** the steady Ic near 3 / increasing qc criterion and the reviewed TFCPT8 pick are site interpretations, not a published Ic-to-geological-age correlation. See [the README](README.md) for the boundary review workflow.
+
+Units, validity screens, exclusions and exact formulas are shown alongside each parameter in the viewer. References document provenance; they do not establish that the empirical relationships are calibrated for Søvind Marl.
