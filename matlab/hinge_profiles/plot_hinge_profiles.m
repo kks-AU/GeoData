@@ -251,8 +251,8 @@ for j=1:2
     end
     if j==2
         a=SW.method=="1D swell";
-        plot(ax,SW.K0(a),SW.depth_m(a),'p','Color',[.65 .1 .6],'MarkerFaceColor',[.65 .1 .6],'LineStyle','none','DisplayName','1D swell interpretation');
-        plot(ax,SW.K0(~a),SW.depth_m(~a),'^','Color',[.85 .4 .1],'MarkerFaceColor',[.85 .4 .1],'LineStyle','none','DisplayName','Triaxial swell interpretation');
+        plot(ax,SW.K0(a),SW.depth_m(a),'s','Color',[0 .37 .7],'MarkerFaceColor','w','MarkerSize',8,'LineWidth',1.5,'LineStyle','none','DisplayName','1D swell interpretation');
+        plot(ax,SW.K0(~a),SW.depth_m(~a),'^','Color',[.85 .4 .1],'MarkerFaceColor','w','MarkerSize',8,'LineWidth',1.5,'LineStyle','none','DisplayName','Triaxial swell interpretation');
         legend(ax,'Location','southeast','FontSize',8);
     end
     style(ax,16); xlabel(ax,[prop ' (-)']);
@@ -301,7 +301,7 @@ function style(ax,zmax)
 end
 function plotDMT(ax,D,prop)
     names=["DMT1","DMT1a","DMT2"];
-    cols=[.8 .1 .5; .25 .25 .25; .40 .15 .60];
+    cols=[0 .5 .46; .2 .35 .35; 0 .5 .46];
     for k=1:3
         a=D(D.sounding==names(k),:);
         if any(isfinite(a.(prop)))
