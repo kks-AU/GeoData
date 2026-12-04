@@ -362,6 +362,15 @@ for k=1:numel(ids)
  T(end+1,:)={ids(k),candidates(f),criterion,candidates(1),candidates(2),metrics(f,1),metrics(f,2),metrics(f,3),metrics(f,4)};
 end
 writetable(T,path);
+% Preserve automatic candidates; apply documented geological review separately.
+reviews=readtable(fullfile(fileparts(path),'data','section_reviews.csv'),'TextType','string');
+T.automatic_boundary_depth_m=T.boundary_depth_m;
+for j=1:height(reviews)
+ match=T.sounding==reviews.sounding(j);
+ T.boundary_depth_m(match)=reviews.boundary_depth_m(j);
+ T.criterion(match)="Reviewed qc interpretation";
+end
+writetable(T,fullfile(fileparts(path),'cpt_reviewed_boundaries.csv'));
 end
 function [slope,r2]=trendFit(values)
  x=(0:numel(values)-1)'*0.25; values=values(:);

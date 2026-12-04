@@ -60,6 +60,9 @@ def apply_overview_metadata(data,path):
  w.close()
 
 def apply_sections(data):
+ import csv
+ from pathlib import Path
+ with (Path(__file__).resolve().parent/'matlab/hinge_profiles/data/section_reviews.csv').open() as f:reviews={r['sounding']:r for r in csv.DictReader(f)}
  locations=[]
  for p in data['points']:
   cpt=p['rows'].get('cpt',[]);strata=[r for r in p['rows'].get('stratigraphy',[]) if r.get('interpretation')=='T']
@@ -76,5 +79,7 @@ def apply_sections(data):
    pick=cpt_pick(cpt)
    if pick:
     pick.update(source=cpt[0]['source'],source_sheet=cpt[0].get('source_sheet'));record['boundary']=pick
+  if p['name'] in reviews:
+   review=reviews[p['name']];automatic=record['boundary'];record['boundary']={**(automatic or {}),'depth_m':float(review['boundary_depth_m']),'automatic_depth_m':automatic['depth_m'] if automatic else None,'criterion':'Reviewed qc interpretation','basis':review['reason'],'reviewed':True}
   locations.append(record)
  data['sections']={'locations':locations,'vertical_datum':'DVR90; elevation = overview ground level minus investigation depth.','geology_note':'Søvind Marl is the requested simplified basal grouping. Recorded basal Eocene intervals are grouped as Eocene / Søvind Marl as requested. CPT changes are provisional signal changes, not formation identification.','projection':'Separate W–E projections of all eligible investigations within each QGIS zone; northing offset is reported. Dashed connectors are schematic interpolation in elevation, not a mapped geological surface.'}

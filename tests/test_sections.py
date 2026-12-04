@@ -43,7 +43,7 @@ class SectionInterpretation(unittest.TestCase):
   for r in rows:
    v=float(r['boundary_depth_m']);b=ps[r['sounding']]['boundary']
    if math.isnan(v):self.assertIsNone(b)
-   else:self.assertEqual(v,b['depth_m'])
+   else:self.assertEqual(v,b.get('automatic_depth_m',b['depth_m']))
 
  def test_settled_ic_after_overshoot(self):
   rows=[{'depth_m':i/100,'Ic_CPT':2.4 if i<250 else 3.4 if i<350 else 3.0} for i in range(50,1100)]
@@ -52,3 +52,10 @@ class SectionInterpretation(unittest.TestCase):
   rows=[{'depth_m':i/100,'Ic_CPT':2.5,'qc_MPa':1 if i<325 else 1+(i/100-3.25)*.3} for i in range(50,1200)]
   p=cpt_pick(rows);self.assertIsNotNone(p);self.assertEqual(p['criterion'],'Steadily rising measured qc')
   self.assertIsNone(cpt_pick([{'depth_m':i/100,'Ic_CPT':2.5,'qc_MPa':1 if i<300 or i>350 else 3} for i in range(50,1200)]))
+
+ def test_reviewed_cpt8_boundary(self):
+  d=json.loads((ROOT/'data.json').read_text());p=next(p for p in d['sections']['locations'] if p['name']=='TFCPT8')
+  self.assertEqual(p['boundary']['depth_m'],3.0)
+  self.assertAlmostEqual(p['ground_level_m']-p['boundary']['depth_m'],54.9)
+  self.assertTrue(p['boundary']['reviewed'])
+  self.assertEqual(p['boundary']['automatic_depth_m'],6.75)
