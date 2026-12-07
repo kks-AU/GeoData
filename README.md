@@ -110,7 +110,7 @@ The Hinge tables are working research data with no general reuse licence assigne
 
 ### West–east cross sections
 
-Below the shared profile plot, select Zone A or Zone B for a separate west–east projection. Zone A includes eight boreholes and ten CPT/SCPT locations; Zone B includes two boreholes and six CPTs. The two displayed layers are **Clay till / fill** and **Eocene / Søvind Marl**. Three borehole boundaries are the recorded GEUS basal Eocene interval tops (2.8, 3.4 and 3.25 m); seven more are the overview’s “Depth to Eocene clay” values. These boundary picks do not invent continuous 2017 AGS geology.
+Below the shared profile plot, select Zone A or Zone B for a southwest–northeast projection through the zone area centroid, parallel to the longest Zone A site boundary. The adjacent map shows only included BHs and CPTs and their perpendicular projections. The main overview has no section lines or yellow selection rings. Zone A includes eight boreholes and ten CPT/SCPT locations; Zone B includes two boreholes and six CPTs. The two displayed layers are **Clay till / fill** and **Eocene / Søvind Marl**. Three borehole boundaries are the recorded GEUS basal Eocene interval tops (2.8, 3.4 and 3.25 m); seven more are the overview’s “Depth to Eocene clay” values. These boundary picks do not invent continuous 2017 AGS geology.
 
 Terrain levels come from `Test site hinge_overview_v4.xlsx`, column I in **Boreholes** and **CPTU SCPT**, explicitly labelled **DVR90**. Every section location has a matched terrain level with sheet, row and cell provenance. Elevation = ground level minus investigation depth. The precise 2019 GeoGIS boundary depth takes precedence over the overview’s rounded depth (3.25 m versus 3.3 m at TSH.B3-A).
 
@@ -155,7 +155,7 @@ Correlation sources and local assumptions are listed in [REFERENCES.md](REFERENC
 The Hinge viewer now has seven separately addressable pages. Area and individual-location selections carry between the plotting pages:
 
 - [Site overview](https://kks-au.github.io/GeoData/#hinge/site): investigation locations, zones, the QGIS DHM 0.5 m contour snapshot, Denmark locator and fly-in.
-- [Engineering Geology](https://kks-au.github.io/GeoData/#hinge/geology): supplied Simonsen (2018) succession and GEUS Geoatlas geomorphology figures, plus the existing west–east cross sections.
+- [Engineering Geology](https://kks-au.github.io/GeoData/#hinge/geology): supplied Simonsen (2018) succession and GEUS Geoatlas geomorphology figures, plus the existing southwest–northeast cross sections.
 - [Soil composition](https://kks-au.github.io/GeoData/#hinge/composition): calcite profiles and a pore-water Mg/Na/K/Ca results table. Five supplied SEM images and the XRD patterns/mineralogy are included; additional chemical composition can be added later.
 - [State and Index properties](https://kks-au.github.io/GeoData/#hinge/state): water content/Atterberg limits, unit weight, Casagrande chart and adopted pore-pressure/vertical-stress profiles.
 - [Engineering properties](https://kks-au.github.io/GeoData/#hinge/engineering): remaining profiles and effective-strength plots, including the CPT soil-behaviour chart split into Clay till / Fill and Eocene / Søvind Marl.
