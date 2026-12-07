@@ -20,17 +20,18 @@ const SectionModel=(()=>{
   for(const p of points){const d2=(p.x-x)**2+(p.y-y)**2;if(d2<1e-12)return {x,y,terrain:p.ground_level_m,boundary:p.ground_level_m-p.pick};const w=1/d2;total+=w;terrain+=w*p.ground_level_m;depth+=w*p.pick;}
   return {x,y,terrain:terrain/total,boundary:(terrain-depth)/total};
  }
- function build(rows,polygon){
+ function build(rows,polygon,extend=false){
   const points=rows.filter(p=>Number.isFinite(p.pick)&&p.pick>=0&&Number.isFinite(p.ground_level_m)),coverage=hull(points),cells=[];
   if(coverage.length<3)return {points,cells,coverage};
-  const xmin=Math.min(...points.map(p=>p.x)),xmax=Math.max(...points.map(p=>p.x)),ymin=Math.min(...points.map(p=>p.y)),ymax=Math.max(...points.map(p=>p.y));
+  const bounds=extend?(typeof polygon[0][0]==='number'?polygon:polygon.flat()).map(([x,y])=>({x,y})):points;
+  const xmin=Math.min(...bounds.map(p=>p.x)),xmax=Math.max(...bounds.map(p=>p.x)),ymin=Math.min(...bounds.map(p=>p.y)),ymax=Math.max(...bounds.map(p=>p.y));
   const terrainPoints=rows.filter(p=>Number.isFinite(p.ground_level_m)).map(p=>({...p,pick:0}));
   const sample=(x,y)=>{const v=interpolate(points,x,y),terrain=interpolate(terrainPoints,x,y).terrain;return {...v,terrain,boundary:terrain-(v.terrain-v.boundary)};};
-  const polygons=(typeof polygon[0][0]==='number'?[polygon]:polygon).map(poly=>poly.map(([x,y])=>({x,y}))),n=28,grid=Array.from({length:n+1},(_,i)=>Array.from({length:n+1},(_,j)=>{const x=xmin+(xmax-xmin)*i/n,y=ymin+(ymax-ymin)*j/n;return inside({x,y},coverage)&&polygons.some(poly=>inside({x,y},poly))?sample(x,y):null;}));
+  const polygons=(typeof polygon[0][0]==='number'?[polygon]:polygon).map(poly=>poly.map(([x,y])=>({x,y}))),n=extend?64:28,grid=Array.from({length:n+1},(_,i)=>Array.from({length:n+1},(_,j)=>{const x=xmin+(xmax-xmin)*i/n,y=ymin+(ymax-ymin)*j/n;return extend||inside({x,y},coverage)&&polygons.some(poly=>inside({x,y},poly))?{...sample(x,y),extrapolated:!inside({x,y},coverage)}:null;}));
   for(let i=0;i<n;i++)for(let j=0;j<n;j++){const corners=[grid[i][j],grid[i+1][j],grid[i+1][j+1],grid[i][j+1]];if(corners.every(Boolean))cells.push(corners);}
   return {points,cells,coverage};
  }
- function color(value,min,max){const t=Math.max(0,Math.min(1,(value-min)/(max-min||1)));return `rgb(${Math.round(42+185*t)},${Math.round(94+88*t)},${Math.round(154-91*t)})`;}
+ function color(value,min,max){const stops=[[68,1,84],[59,82,139],[33,145,140],[94,201,98],[253,231,37]],t=Math.max(0,Math.min(1,(value-min)/(max-min||1)))*4,i=Math.min(3,Math.floor(t)),f=t-i;return `rgb(${stops[i].map((v,j)=>Math.round(v+(stops[i+1][j]-v)*f)).join(',')})`;}
  return {hull,inside,interpolate,build,color};
 })();
 if(typeof module!=='undefined')module.exports=SectionModel;
@@ -39,8 +40,20 @@ function sectionBoundaryRange(){
  const values=sectionLocations.map(p=>{const pick=sectionPick(p);return Number.isFinite(pick)?p.ground_level_m-pick:null;}).filter(Number.isFinite);
  return values.length?[Math.floor(Math.min(...values)),Math.ceil(Math.max(...values))]:[0,1];
 }
+function drawEoceneContours(host,cells,xy,min,max){
+ for(let level=Math.ceil(min*2)/2;level<=max;level+=.5){
+  let d='',label=null;
+  for(const cell of cells)for(const triangle of [[cell[0],cell[1],cell[2]],[cell[0],cell[2],cell[3]]]){
+   const hits=[];
+   for(let i=0;i<3;i++){const a=triangle[i],b=triangle[(i+1)%3];if((a.boundary<level)!==(b.boundary<level)){const f=(level-a.boundary)/(b.boundary-a.boundary);hits.push(xy(a.x+(b.x-a.x)*f,a.y+(b.y-a.y)*f));}}
+   if(hits.length===2){d+=`M${hits[0].join(',')}L${hits[1].join(',')}`;if(!label&&hits[0][0]>100&&hits[0][0]<420&&hits[0][1]>100&&hits[0][1]<370)label=hits[0];}
+  }
+  if(d){host.append(el('path',{d,fill:'none',stroke:'#183547','stroke-width':.8,'data-contour':level}));if(label)host.append(el('text',{x:label[0],y:label[1],'font-size':10,fill:'#163b50',stroke:'white','stroke-width':3,'paint-order':'stroke'},level.toFixed(1)));}
+ }
+}
 function sectionBoundaryLegend(svg,min,max){
  for(let i=0;i<50;i++)svg.append(el('rect',{x:270+i*4,y:452,width:4.2,height:12,fill:SectionModel.color(min+(max-min)*i/49,min,max)}));
+ for(let i=1;i<4;i++){const x=270+i*50;svg.append(el('line',{x1:x,y1:464,x2:x,y2:468,stroke:'#163b50'}),el('text',{x,y:481,'font-size':11,'text-anchor':'middle'},(min+(max-min)*i/4).toFixed(1)));}
  svg.append(el('text',{x:270,y:442,'font-size':12},'Top of Eocene clay · m DVR90'),el('text',{x:270,y:481,'font-size':12},min.toFixed(1)),el('text',{x:470,y:481,'font-size':12,'text-anchor':'end'},max.toFixed(1)));
 }
 function drawSectionModel(){

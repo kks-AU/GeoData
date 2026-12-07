@@ -9,6 +9,10 @@ for(const cell of model.build(varying,polygon).cells)for(const p of cell)assert(
 assert.equal(model.build(points.slice(0,2),polygon).cells.length,0);
 assert.equal(model.build(points.map(p=>({...p,pick:null})),polygon).cells.length,0);
 assert(!model.inside({x:12,y:5},model.hull(points)));
+const extended=model.build(points,[[-5,-5],[15,-5],[15,15],[-5,15],[-5,-5]],true);
+assert(extended.cells.some(cell=>cell.some(p=>p.extrapolated)));
+assert.equal(Math.min(...extended.cells.flat().map(p=>p.x)),-5);
+assert.equal(Math.max(...extended.cells.flat().map(p=>p.x)),15);
 assert(model.build(points,[polygon,polygon.map(([x,y])=>[x+20,y])]).cells.length>0);
 
 // Render both views with real site data, and exercise filter/zone/selection state.
@@ -29,8 +33,11 @@ vm.runInContext(template.slice(template.indexOf('function sectionMembers()'),tem
 vm.runInContext(template.slice(template.indexOf('function drawSectionMap()'),template.indexOf('function drawSection(){')),context);
 const run=s=>vm.runInContext(s,context),snapshot=()=>JSON.stringify(get('#section-model'));
 run('drawSectionMap()');const original=snapshot(),count=run('sectionRows().length');assert.equal(count,18);
+const surfaceSnapshot=()=>JSON.stringify(get('#section-map').children.find(n=>n.attrs['clip-path']==='url(#eocene-site-clip)'));
+const fullSiteSurface=surfaceSnapshot();assert(fullSiteSurface.includes('data-contour'));
 get('#section-offset-enabled').checked=true;get('#section-offset-max').value='2';run('drawSectionMap()');assert(run('sectionRows().length')<count);assert.equal(snapshot(),original);
 get('#section-zone').value='B';run('drawSectionMap()');assert.equal(snapshot(),original);
+assert.equal(surfaceSnapshot(),fullSiteSurface,'Full-site contours must not change with zone or offset filter');
 run('sectionEnabled.clear();drawSectionMap()');assert.equal(run('sectionRows().length'),0);assert.equal(snapshot(),original);
 run("sectionEdits.set('TFCPT8',2);drawSectionModel()");assert.notEqual(snapshot(),original);
 get('#model-rotation').value='80';run('drawSectionModel()');assert.notEqual(snapshot(),original);
