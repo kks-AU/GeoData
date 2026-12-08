@@ -9,6 +9,9 @@ const EQ=(()=>{
 function equationCatalogue(){
  const {r,n,o,t,id,roman:R,v,f,p,br,sq,fn,log,eq,sqrt}=EQ,sv=v('σ','v0'),se=v('σ','v0',true),qt=v('q','t'),qc=v('q','c'),fs=v('f','s'),u0=v('u','0'),u2=v('u','2'),pa=v('p','a'),kd=v('K','D'),oc=R('OCR'),k0=v('K','0'),phi=v('φ','',true),gam=v('γ'),rho=v('ρ'),vs=v('V','s'),z=v('z'),plus=o('+'),minus=o('−'),times=o('×'),net=r(qt,minus,sv),qtn=v('Q','tn'),fr=v('F','r'),ic=v('I','c'),rf=v('R','f'),sprime=v('s','',true),svf=v('σ','v',true),shf=v('σ','h',true),pp=v('p','',true),J=a=>r(id('J'),br(a)),I=a=>r(id('I'),br(a)),x=id('x');
  const C={
+  oedometer_void_ratio:eq(v('e'),r(v('e','0'),minus,br(r(n(1),plus,v('e','0'))),f(v('ε','100'),n(100)))),
+  response_pressure:eq(r(o('Δ'),v('u')),r(v('u'),minus,v('u','start'))),
+  response_strain:eq(v('ε','a'),r(n(100),f(r(v('H','start'),minus,v('H')),v('H','start')))),
   stress_total:eq(sv,r(n(19),fn('min',z,n('3.2')),plus,n('16.6'),fn('max',r(z,minus,n('3.2')),n(0)))),
   stress_water:eq(u0,r(n('9.81'),fn('max',r(z,minus,n('0.8')),n(0)))),
   stress_effective:eq(se,r(sv,minus,u0)),
@@ -67,7 +70,7 @@ function equationMath(body,display=false){return '<math xmlns="http://www.w3.org
 function equationRows(keys){const C=equationCatalogue();return keys.map(key=>{if(!C[key])throw new Error('Unknown presentation equation: '+key);return '<div class="equation-row" data-equation="'+key+'"><div class="equation-body">'+equationMath(C[key],true)+'</div><span class="equation-number" aria-hidden="true"></span></div>';}).join('');}
 function numberEquations(host){host.querySelectorAll('.equation-number').forEach((n,i)=>n.textContent='('+(i+1)+')');}
 function equationProse(value,extra={}){
- const {v,roman}=EQ,vars={'σv0':v('σ','v0'),'σ′v0':v('σ','v0',true),'σ′v':v('σ','v',true),'σ′h':v('σ','h',true),'p′swelling':v('p','sw',true),'φ′':v('φ','',true),'u₀':v('u','0'),u0:v('u','0'),u2:v('u','2'),qt:v('q','t'),qc:v('q','c'),fs:v('f','s'),p0:v('p','0'),p1:v('p','1'),'ΔA':EQ.r(EQ.o('Δ'),v('A')),'ΔB':EQ.r(EQ.o('Δ'),v('B')),Qtn:v('Q','tn'),Qt:v('Q','t'),Fr:v('F','r'),Rf:v('R','f'),Bq:v('B','q'),Ic:v('I','c'),SBTn:v('SBT','n'),KD:v('K','D'),ED:v('E','D'),ID:v('I','D'),K0:v('K','0'),G0:v('G','0'),Vs:v('V','s'),su:v('s','u'),cfv:v('c','fv'),cfvr:v('c','fvr'),crv:v('c','fvr'),St:v('S','t'),wL:v('w','L'),wP:v('w','P'),IP:v('I','P'),Nkt:v('N','kt'),pa:v('p','a'),Zm:v('Z','m'),OCR:roman('OCR'),'σ′y':v('σ','y',true),'σ′n':v('σ','n',true),'p′':v('p','',true),'s′':v('s','',true),τ:v('τ'),γ:v('γ'),ρ:v('ρ'),z:v('z'),n:v('n'),q:v('q'),t:v('t'),s:v('s'),f:v('f'),x:v('x'),...extra};
+ const {v,roman}=EQ,vars={'ε100':v('ε','100'),e0:v('e','0'),e:v('e'),cv:v('c','v'),k:v('k'),'εa':v('ε','a'),'Δu':EQ.r(EQ.o('Δ'),v('u')),'σv0':v('σ','v0'),'σ′v0':v('σ','v0',true),'σ′v':v('σ','v',true),'σ′h':v('σ','h',true),'p′swelling':v('p','sw',true),'φ′':v('φ','',true),'u₀':v('u','0'),u0:v('u','0'),u2:v('u','2'),qt:v('q','t'),qc:v('q','c'),fs:v('f','s'),p0:v('p','0'),p1:v('p','1'),'ΔA':EQ.r(EQ.o('Δ'),v('A')),'ΔB':EQ.r(EQ.o('Δ'),v('B')),Qtn:v('Q','tn'),Qt:v('Q','t'),Fr:v('F','r'),Rf:v('R','f'),Bq:v('B','q'),Ic:v('I','c'),SBTn:v('SBT','n'),KD:v('K','D'),ED:v('E','D'),ID:v('I','D'),K0:v('K','0'),G0:v('G','0'),Vs:v('V','s'),su:v('s','u'),cfv:v('c','fv'),cfvr:v('c','fvr'),crv:v('c','fvr'),St:v('S','t'),wL:v('w','L'),wP:v('w','P'),IP:v('I','P'),Nkt:v('N','kt'),pa:v('p','a'),Zm:v('Z','m'),OCR:roman('OCR'),'σ′y':v('σ','y',true),'σ′n':v('σ','n',true),'p′':v('p','',true),'s′':v('s','',true),τ:v('τ'),γ:v('γ'),ρ:v('ρ'),z:v('z'),n:v('n'),q:v('q'),t:v('t'),s:v('s'),f:v('f'),x:v('x'),...extra};
  let pattern=new RegExp('(?<![\\p{L}\\p{N}_])('+Object.keys(vars).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}_])','gu');
  return EQ.x(value??'').replace(pattern,s=>equationMath(vars[s]));
 }

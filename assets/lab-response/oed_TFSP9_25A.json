@@ -1,0 +1,1 @@
+{"columns":["source_row","stage","sigma_v_eff_kPa","vertical_strain_100_percent","void_ratio_from_strain_100","vertical_strain_final_percent","source_stage_qualifier"],"rows":[[1,1,100.0,1.08,1.3444040000000002,1.08,""],[2,2,200.0,1.28,1.3396640000000002,1.24,""],[3,3,300.0,1.4,1.3368200000000001,1.41,""],[4,4,500.0,2.7,1.3060100000000001,2.8,""],[5,5,750.0,4.9,1.25387,5.27,""]]}

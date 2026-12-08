@@ -202,6 +202,8 @@ def main():
  apply_page_layers(base)
  from mineralogy import apply_mineralogy
  apply_mineralogy(base,site,OUT)
+ from lab_response import apply_lab_responses
+ apply_lab_responses(base,site,OUT)
  from overview_catalogue import apply_parameter_overview
  apply_parameter_overview(base)
  base["literature"]=json.loads((OUT/"literature.json").read_text())
