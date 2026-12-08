@@ -206,3 +206,10 @@ The presentation follows the axis, typography and accessibility principles in th
 Methods and assumptions use native MathML with the bundled **STIX Two Math** font: stacked fractions, roots, powers, primes and indexed variables. Variables use mathematical italic letters; function names, descriptive indices and units remain upright. Equations are numbered within each methods panel. The same notation is used in parameter headings, specimen-table headings and plot labels. XRD normalization equations remain in the existing methods dropdown; the two mineralogy interpretations have their own calculation dropdown.
 
 The equation renderer transcribes the existing CPT, DMT, geostatic-stress, swell, triaxial/Mohr, plasticity and XRD relationships; it does not calculate plotted values. All 48 existing data/reduction checks pass. The original STIX font and SIL Open Font License are retained in `assets/fonts/`. SVG downloads embed the font to preserve mathematical glyphs when transferred to another computer.
+
+
+### Field-vane sensitivity
+
+Engineering properties includes **Sensitivity · field vane**, calculated as peak vane strength divided by residual/remoulded vane strength for the same source row in `A070212_Vingeforsøg.xlsx` (`Vingeforsøg`, columns H/K). The 60 valid pairs cover TSH.B1-A, TSH.B2-A and TSH.B3-A, all in Zone A, at depths 0.3–10.7 m. The stone-qualified 0.7 m record at TSH.B2-A has no residual value and is excluded; the coverage dropdown identifies it. Qualified, missing, non-positive and non-finite strengths cannot produce a plotted ratio.
+
+The plot uses dimensionless sensitivity, open location-coloured symbols and the existing area, location and depth filters. CSV and SVG export and the expanded figure view are supported. CSV records retain both strengths, the recalculated ratio, reported sensitivity and original source cells. The source `Crv` field is labelled as residual strength (c_fvr); its original field name and value are preserved.
