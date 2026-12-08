@@ -55,3 +55,14 @@ function figureTypeset(svg){
   if(start<value.length)text.append(document.createTextNode(value.slice(start)));
  }
 }
+
+const EOCENE_REFERENCE_DEPTH_M=3.2;
+function figureDepthBoundary(svg,{min,max,left=85,right=710,top=65,bottom=610}){
+ const depth=EOCENE_REFERENCE_DEPTH_M;if(!Number.isFinite(min)||!Number.isFinite(max)||max<=min||depth<min||depth>max)return false;
+ let y=top+(depth-min)/(max-min)*(bottom-top),line=el('line',{x1:left,x2:right,y1:y,y2:y,stroke:'#303030','stroke-width':1.35,'stroke-dasharray':'7 4','data-depth-reference':'eocene-clay','data-depth-m':depth,'pointer-events':'none'});
+ line.append(el('title',{},'Top of Eocene clay · 3.2 m below ground'));svg.append(line);return true;
+}
+function appendDepthBoundaryLegend(svg){
+ if(!svg.querySelector('[data-depth-reference="eocene-clay"]'))return;
+ let item=document.createElement('span'),icon=el('svg',{viewBox:'0 0 30 20','aria-hidden':'true'});icon.append(el('line',{x1:1,x2:29,y1:10,y2:10,stroke:'#303030','stroke-width':1.35,'stroke-dasharray':'7 4'}));item.append(icon,document.createTextNode('Top of Eocene clay · 3.2 m'));item.setAttribute('data-depth-reference-legend','eocene-clay');$('#unified-legend').append(item);
+}
