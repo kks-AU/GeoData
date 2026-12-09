@@ -7,6 +7,13 @@ function figureCanvas(svg){
 function figureAxes(svg,{left=85,right=710,top=65,bottom=610,xTicks=[],yTicks=[],xLabels=true,yLabels=true,fontSize=16,grid=false,zeroY=null}){
  figureCanvas(svg);let g=el('g',{'data-figure-axes':'','font-size':fontSize,fill:'#222222'});
  if(grid)for(let t of yTicks)if(t.position>top+.1&&t.position<bottom-.1)g.append(el('line',{x1:left,x2:right,y1:t.position,y2:t.position,stroke:'#dedede','stroke-width':.65}));
+ if(grid)for(let t of xTicks)if(t.position>left+.1&&t.position<right-.1)g.append(el('line',{x1:t.position,x2:t.position,y1:top,y2:bottom,stroke:'#dedede','stroke-width':.65}));
+ // Four unlabelled minor ticks between consecutive major ticks, on both sides.
+ for(let [ticks,horizontal] of [[xTicks,true],[yTicks,false]])for(let i=1;i<ticks.length;i++)for(let j=1;j<5;j++){
+  let position=ticks[i-1].position+(ticks[i].position-ticks[i-1].position)*j/5;
+  if(position<(horizontal?left:top)||position>(horizontal?right:bottom))continue;
+  g.append(el('path',{d:horizontal?`M${position} ${bottom}v-3 M${position} ${top}v3`:`M${left} ${position}h3 M${right} ${position}h-3`,stroke:'#222222','stroke-width':.7,fill:'none','data-minor-tick':''}));
+ }
  if(zeroY!==null&&zeroY>top&&zeroY<bottom)g.append(el('line',{x1:left,x2:right,y1:zeroY,y2:zeroY,stroke:'#777','stroke-width':.8,'stroke-dasharray':'4 3'}));
  g.append(el('rect',{x:left,y:top,width:right-left,height:bottom-top,fill:'none',stroke:'#222222','stroke-width':1}));
  for(let t of xTicks){let x=t.position;if(x<left-.1||x>right+.1)continue;g.append(el('path',{d:`M${x} ${bottom}v-6 M${x} ${top}v6`,stroke:'#222222','stroke-width':1,fill:'none'}));if(xLabels)g.append(el('text',{x,y:bottom+25,'text-anchor':'middle','font-size':fontSize},t.label));}
