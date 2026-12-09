@@ -206,3 +206,23 @@ The presentation follows the axis, typography and accessibility principles in th
 Methods and assumptions use native MathML with the bundled **STIX Two Math** font: stacked fractions, roots, powers, primes and indexed variables. Variables use mathematical italic letters; function names, descriptive indices and units remain upright. Equations are numbered within each methods panel. The same notation is used in parameter headings, specimen-table headings and plot labels. XRD normalization equations remain in the existing methods dropdown; the two mineralogy interpretations have their own calculation dropdown.
 
 The equation renderer transcribes the existing CPT, DMT, geostatic-stress, swell, triaxial/Mohr, plasticity and XRD relationships; it does not calculate plotted values. All 48 existing data/reduction checks pass. The original STIX font and SIL Open Font License are retained in `assets/fonts/`. SVG downloads embed the font to preserve mathematical glyphs when transferred to another computer.
+
+
+### Field-vane sensitivity
+
+Engineering properties includes **Sensitivity · field vane**, calculated as peak vane strength divided by residual/remoulded vane strength for the same source row in `A070212_Vingeforsøg.xlsx` (`Vingeforsøg`, columns H/K). The 60 valid pairs cover TSH.B1-A, TSH.B2-A and TSH.B3-A, all in Zone A, at depths 0.3–10.7 m. The stone-qualified 0.7 m record at TSH.B2-A has no residual value and is excluded; the coverage dropdown identifies it. Qualified, missing, non-positive and non-finite strengths cannot produce a plotted ratio.
+
+The plot uses dimensionless sensitivity, open location-coloured symbols and the existing area, location and depth filters. CSV and SVG export and the expanded figure view are supported. CSV records retain both strengths, the recalculated ratio, reported sensitivity and original source cells. The source `Crv` field is labelled as residual strength (c_fvr); its original field name and value are preserved.
+
+
+Parameter–depth plots include a dashed horizontal reference for the **top of Eocene clay at 3.2 m below ground**. Each CPT/DMT depth panel has the same reference; the legend identifies it below the graph. The line appears when 3.2 m is within the displayed depth interval and is retained in expanded views and SVG exports. It is a display reference and adds no source or CSV measurements.
+
+### Oedometer and triaxial response curves
+
+Engineering properties includes first-reported-stage `cv` and `k` depth profiles (11 tests), oedometer compression curves (`ε100` or derived void ratio against effective vertical stress), and numerical triaxial p′–q, s′–t, stress–strain and pore-pressure-change curves (25 specimens; 563,388 numerical records). Study, location, specimen and state selections share one plot. Stress paths can use a common signed axial-strain colour scale; CSV and SVG export and the expanded figure retain the selected view. Compression stress axes can be logarithmic or linear.
+
+`lab_response.py` reads original sources without modifying them. Oedometer coefficients come from the first PDF stage reporting both coefficients; preceding blank/uninterpretable stages are retained in provenance. Compression points use reported stage tables, with 21A/21B compression stages from the original workbooks. Void ratio is derived from the same specimen’s initial void ratio and reported ε100; 25B has no valid initial void ratio, so only its strain curve is available. The TFSP6/TFSP9 conflict in specimen 25D’s PDF header is flagged; filename and overview row 32 establish its TFSP9 association. Laboratory stress and temperature are not in-situ values.
+
+Triaxial curves come exclusively from numerical `.xlsx`/`.xlsm` data files: GEO–COWI (2023), Mark/Anders (2018 folder), Camilla Gillibrand (2019), and Astrid/Victor (2022). GEO’s source-defined shear row limits and height-corrected strain are retained. The other series use their recorded shear sheets / documented shear-sequence stages, including source pauses, rate steps and load reversals. No smoothing or downsampling. Raw source strain signs and pore-pressure changes are preserved; for drained CID, pressure change is not assumed to be excess above back pressure. Remoulded laboratory identifiers without confirmed coordinates remain unlocated. Each downloadable curve record identifies its source worksheet and row.
+
+Curve assets load on demand from `assets/lab-response/`, keeping them out of the initial page payload. Rebuild these additions using `python3 lab_response.py`; the full importer also calls this extraction before the parameter overview. Original reports and workbooks remain available only through the companion local server.

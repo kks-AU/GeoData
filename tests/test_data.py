@@ -11,7 +11,7 @@ class HingeData(unittest.TestCase):
   cls.data=json.loads((ROOT/'data.json').read_text());cls.locations={p['name']:p for p in cls.data['points']+cls.data['unlocated']};cls.site=resolve_site()
  def all_rows(self,key):return [r for p in self.locations.values() for r in p['rows'].get(key,[])]
  def test_no_fabricated_coordinates(self):
-  self.assertEqual(len(self.data['points']),61);self.assertEqual({p['name'] for p in self.data['unlocated']},{'DMT1a','Test pile area','TFRP1 + TFVWP1FG','Pore-water samples · A1/A2 (2017)','SCPT0'})
+  self.assertEqual(len(self.data['points']),61);self.assertEqual({p['name'] for p in self.data['unlocated']},{'DMT1a','Test pile area','TFRP1 + TFVWP1FG','Pore-water samples · A1/A2 (2017)','SCPT0','Camilla 2019 · B1_Rmld (remoulded)','Camilla 2019 · B2.1 (remoulded)','Camilla 2019 · B2.2_Rmld (remoulded)','Camilla 2019 · B3_Rmld (remoulded)'})
   self.assertTrue(all(p['x'] is None and p['y'] is None for p in self.data['unlocated']))
  def test_ags_record_counts_and_values(self):
   path=self.site/'Site investigation/Geotekniske boringer/2017 Geo - Thomas Rye Phd/91011_gg2020_export_v12.ags';g=parse_ags(path)

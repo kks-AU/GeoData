@@ -9,6 +9,9 @@ const EQ=(()=>{
 function equationCatalogue(){
  const {r,n,o,t,id,roman:R,v,f,p,br,sq,fn,log,eq,sqrt}=EQ,sv=v('σ','v0'),se=v('σ','v0',true),qt=v('q','t'),qc=v('q','c'),fs=v('f','s'),u0=v('u','0'),u2=v('u','2'),pa=v('p','a'),kd=v('K','D'),oc=R('OCR'),k0=v('K','0'),phi=v('φ','',true),gam=v('γ'),rho=v('ρ'),vs=v('V','s'),z=v('z'),plus=o('+'),minus=o('−'),times=o('×'),net=r(qt,minus,sv),qtn=v('Q','tn'),fr=v('F','r'),ic=v('I','c'),rf=v('R','f'),sprime=v('s','',true),svf=v('σ','v',true),shf=v('σ','h',true),pp=v('p','',true),J=a=>r(id('J'),br(a)),I=a=>r(id('I'),br(a)),x=id('x');
  const C={
+  oedometer_void_ratio:eq(v('e'),r(v('e','0'),minus,br(r(n(1),plus,v('e','0'))),f(v('ε','100'),n(100)))),
+  response_pressure:eq(r(o('Δ'),v('u')),r(v('u'),minus,v('u','start'))),
+  response_strain:eq(v('ε','a'),r(n(100),f(r(v('H','start'),minus,v('H')),v('H','start')))),
   stress_total:eq(sv,r(n(19),fn('min',z,n('3.2')),plus,n('16.6'),fn('max',r(z,minus,n('3.2')),n(0)))),
   stress_water:eq(u0,r(n('9.81'),fn('max',r(z,minus,n('0.8')),n(0)))),
   stress_effective:eq(se,r(sv,minus,u0)),
@@ -30,6 +33,7 @@ function equationCatalogue(){
   dmt_ocr:eq(oc,p(br(r(n('0.5'),kd)),n('1.56'))),
   dmt_k0:eq(k0,r(p(br(f(kd,n('1.5'))),n('0.47')),minus,n('0.6'))),
   dmt_strength:eq(v('s','u'),r(n('0.22'),se,p(br(r(n('0.5'),kd)),n('1.25')))),
+  vane_sensitivity:eq(v('S','t'),f(v('c','fv'),v('c','fvr'))),
   cpt_strength:eq(v('s','u'),f(net,v('N','kt'))),
   nkt:eq(v('N','kt'),n(D.analysis.Nkt.toFixed(6))),
   swell_k0:eq(k0,r(f(n(1),n(2)),br(r(f(r(n(3),v('p','sw',true)),se),minus,n(1))))),
@@ -66,7 +70,7 @@ function equationMath(body,display=false){return '<math xmlns="http://www.w3.org
 function equationRows(keys){const C=equationCatalogue();return keys.map(key=>{if(!C[key])throw new Error('Unknown presentation equation: '+key);return '<div class="equation-row" data-equation="'+key+'"><div class="equation-body">'+equationMath(C[key],true)+'</div><span class="equation-number" aria-hidden="true"></span></div>';}).join('');}
 function numberEquations(host){host.querySelectorAll('.equation-number').forEach((n,i)=>n.textContent='('+(i+1)+')');}
 function equationProse(value,extra={}){
- const {v,roman}=EQ,vars={'σv0':v('σ','v0'),'σ′v0':v('σ','v0',true),'σ′v':v('σ','v',true),'σ′h':v('σ','h',true),'p′swelling':v('p','sw',true),'φ′':v('φ','',true),'u₀':v('u','0'),u0:v('u','0'),u2:v('u','2'),qt:v('q','t'),qc:v('q','c'),fs:v('f','s'),p0:v('p','0'),p1:v('p','1'),'ΔA':EQ.r(EQ.o('Δ'),v('A')),'ΔB':EQ.r(EQ.o('Δ'),v('B')),Qtn:v('Q','tn'),Qt:v('Q','t'),Fr:v('F','r'),Rf:v('R','f'),Bq:v('B','q'),Ic:v('I','c'),SBTn:v('SBT','n'),KD:v('K','D'),ED:v('E','D'),ID:v('I','D'),K0:v('K','0'),G0:v('G','0'),Vs:v('V','s'),su:v('s','u'),cfv:v('c','fv'),wL:v('w','L'),wP:v('w','P'),IP:v('I','P'),Nkt:v('N','kt'),pa:v('p','a'),Zm:v('Z','m'),OCR:roman('OCR'),'σ′y':v('σ','y',true),'σ′n':v('σ','n',true),'p′':v('p','',true),'s′':v('s','',true),τ:v('τ'),γ:v('γ'),ρ:v('ρ'),z:v('z'),n:v('n'),q:v('q'),t:v('t'),s:v('s'),f:v('f'),x:v('x'),...extra};
+ const {v,roman}=EQ,vars={'ε100':v('ε','100'),e0:v('e','0'),e:v('e'),cv:v('c','v'),k:v('k'),'εa':v('ε','a'),'Δu':EQ.r(EQ.o('Δ'),v('u')),'σv0':v('σ','v0'),'σ′v0':v('σ','v0',true),'σ′v':v('σ','v',true),'σ′h':v('σ','h',true),'p′swelling':v('p','sw',true),'φ′':v('φ','',true),'u₀':v('u','0'),u0:v('u','0'),u2:v('u','2'),qt:v('q','t'),qc:v('q','c'),fs:v('f','s'),p0:v('p','0'),p1:v('p','1'),'ΔA':EQ.r(EQ.o('Δ'),v('A')),'ΔB':EQ.r(EQ.o('Δ'),v('B')),Qtn:v('Q','tn'),Qt:v('Q','t'),Fr:v('F','r'),Rf:v('R','f'),Bq:v('B','q'),Ic:v('I','c'),SBTn:v('SBT','n'),KD:v('K','D'),ED:v('E','D'),ID:v('I','D'),K0:v('K','0'),G0:v('G','0'),Vs:v('V','s'),su:v('s','u'),cfv:v('c','fv'),cfvr:v('c','fvr'),crv:v('c','fvr'),St:v('S','t'),wL:v('w','L'),wP:v('w','P'),IP:v('I','P'),Nkt:v('N','kt'),pa:v('p','a'),Zm:v('Z','m'),OCR:roman('OCR'),'σ′y':v('σ','y',true),'σ′n':v('σ','n',true),'p′':v('p','',true),'s′':v('s','',true),τ:v('τ'),γ:v('γ'),ρ:v('ρ'),z:v('z'),n:v('n'),q:v('q'),t:v('t'),s:v('s'),f:v('f'),x:v('x'),...extra};
  let pattern=new RegExp('(?<![\\p{L}\\p{N}_])('+Object.keys(vars).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}_])','gu');
  return EQ.x(value??'').replace(pattern,s=>equationMath(vars[s]));
 }
@@ -97,6 +101,7 @@ function methodEquationsHTML(which,methods){
   if(which==='K0'&&(methods.has('swell_1d')||methods.has('swell_triax')))block('Swell-test interpretation','p′swelling is the swelling mean effective stress; σ′v0 is the overview’s effective vertical stress in column O. Plot values are the workbook formula results. 1D swell: BF33–BF36 (four values); triaxial swelling stages: AN50–AN57 (eight values), on “Lab test data”. Range/upper-limit entries BF47–BF49 are not plotted as exact values. These are interpretations, not direct in-situ horizontal stress measurements.',['swell_k0']);
   if(which==='OCR'&&methods.has('oedometer'))block('Oedometer interpretation','σ′y denotes the recorded yield stress; σ′v0 is the adopted effective vertical stress at sample depth. Only intact laboratory results are used. Imposed triaxial consolidation pressure is not substituted for natural yield stress.',['oedometer_ocr']);
  }
+ if(which==='sensitivity')block('Field-vane sensitivity','St is dimensionless. cfv is peak vane strength and cfvr is residual/remoulded vane strength, both in kPa from the same source row. Source: A070212_Vingeforsøg.xlsx, sheet Vingeforsøg; peak strength in column H, residual strength (source Crv) in K, and reported sensitivity in L. The plot recalculates the ratio from H and K; the source-reported sensitivity remains in the selected-record table and CSV. Small differences from reported sensitivity can reflect rounding. Missing, zero, negative or qualified strengths are excluded rather than plotted as exact ratios. No vane correction is applied.',['vane_sensitivity']);
  if(which==='strength'){
   if(methods.has('cpt_strength')){block('CPT strength',`Nkt is fitted to ${D.analysis.calibration_pairs} local vane pairs. Net resistance and stresses are in kPa; su is in kPa. Positive net resistance and depth ≥ 3.2 m are required. ${D.analysis.CPT_note}`,['cpt_strength','nkt']);model();}
   if(methods.has('dmt_strength')){dmt();block('DMT strength','su and σ′v0 are in kPa; KD is dimensionless.',['dmt_strength']);}
