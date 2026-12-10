@@ -1,0 +1,481 @@
+GDR 17.0-005
+January 2011
+
+Boring Campaign
+
+
+Lillebælt
+FUGRO ENGINEERS B.V.
+
+
+
+             GEOTECHNICAL DATA REPORT
+
+                INVESTIGATION DATA
+        CORRELATION BORING AT LILLEBÆLT
+         FIXED LINK ACROSS FEHMARN BELT
+              GERMANY AND DENMARK
+
+           Client Reference No. GDR 17.0-005
+               Fugro Report No. N5075/04
+                        ISSUE 7
+
+                       Femern A/S
+FUGRO ENGINEERS B.V.
+
+
+
+                                                                                                                                                                GEOTECHNICAL                                                                  DATA REPORT
+                                                                                                                                                                                       INVESTIGATION                                                              DATA
+                                                                                                                                               CORRELATION                                                            BORING AT L1LLEBJELT
+                                                                                                                                                    FIXED LINK ACROSS FEHMARN BELT
+                                                                                                                                                                            GERMANY AND DENMARK
+
+           Client                                                                                                          Femern A/S
+           Client Address                                                                                                  Vester S0gade 10, 2
+                                                                                                                           DK-1601 Copenhagen
+                                                                                                                            Denmark
+                                                                                                                           GDR 17.0-005
+            Fugro Report No.                                                                                                N5075/04 (7)
+           Volume                                                                                                           1 of 1
+                                                                                                                           Fugro can only be held responsible                                                                                                                           for hand-signed                                                                              paper copies                                             of this
+                                                                                                                           document.
+            Confidentiality                                                                                                 Report distribution is restricted to project participants approved by the Client
+           Abstract
+            This report presents geotechnical information for two offshore test locations, boreholes 10.A-B.801 and
+            10.A-B.802. These locations are situated near the old LillebCElt Bridge, Denmark. The information has
+            been acquired as part of a geotechnical investigation to support the design of a fixed link between
+            Puttgarden (Germany) and R0dby (Denmark). The purpose of this investigation is to evaluate the influence
+            of the old LillebCElt Bridge on the ground conditions. This evaluation can be used as input in the design of
+            the fixed link.
+
+            The presented geotechnical information includes:
+            -     Geotechnical logs for two borehole locations.
+            -     Results of Cone Penetration Tests (CPTs) performed at two borehole locations.
+            -     Results of on-site laboratory testing (water content and unit weight measurement) and sample
+                  logging and photography.
+            -     Results of off-site laboratory testing to determine particle density, particle size distribution, Atterberg
+                  limits and organic content for a selection of samples.
+
+            Fieldwork operation were carried out using the jack-up platform "Deep Diver" between 28 August and
+            31 August 2010.
+
+               Report
+               Issue
+                No .
+           ....
+             !                                            14-Dec-2010                                                       Final, Revision 2;J~~                                                                                                                                                                                                                                                                                  .....j~~
+           __?.. ...Q6=g~l?=?9.!Q. Final, Revision 1~~Q                                                                                                                                                                                                                                                                                                                                                                             ...~ K~...
+           -_ 5                                     26-Nov-2010
+                                           - -_.......................................
+                                                                                                                            Final                       ..--_ ..•_......                                                                                                                                       _ _ _._
+                                                                                                                                                                                                                                                                                                        ...• ..••....
+                                                                                                                                                                                                                                                                                                                                                                                               JMO
+                                                                                                                                                                                                                                                                                                                                                                                                 __ ._                                  MKL
+                                                                                                                                                                                                                                                                                                                                                                                                                                     _ ---_             .
+
+           __ 4 __.. ..~~=Ql?~=?Q10 Fugro Approved Dr~~                                                                                                                                                                                                      __ ...                                                                                       .                               .~~9______~KL                                             _
+           .__ 3 _.~.1=Qg~=?9.~.Q. __. Location .Bepo~=.1Q:~=§:~Q).                                                                                                                                                                                                                                  __                                                                                  _~S~.                                     ...~~.Q ..
+                              2 ...........................................................................................................•.••.••
+                                                                         13-0ct-2010                                                              Location
+                                                                                                                                                       _.....................
+                                                                                                                                                                              Report-.••••••••.••.••.•....•.........................................................
+                                                                                                                                                                                             10.A-B.802                                                              _   -
+                                                                                                                                                                                                                                                                                                                                                                                          FSA
+                                                                                                                                                                                                                                                                             - ............................................................................................•......................................•••••.••••••••
+                                                                                                                                                                                                                                                                                                                                                                                                                                         JMO
+                              2                                        14-Sep-2010
+           .......................................................................................................................
+                                                                                                                                                  Preliminary                   field   data                    -10.A-B.801                                                                                                                                                               ASA                                            JMO
+                          11~=§E:lp=?g)9.                                                                                   Preliminary field data - 10.A-B.802                                                                                                                                                                                                                                 ASA                                      JMO
+                          1                               10-Sep-201 0                                                      Preliminary field data - 10.A-B.801                                                                                                                                                                                                                                 ASA                                      JMO
+
+
+
+Veurse Achterweg 10. P.O. Box 250, 2260 AG Leidschendam, The Netherlands
+Phone: 31-70-3111444, Fax: 31-70-3203640 Trade Register Nr.27114149 / VAT Nr. 005621409B07
+FUGRO ENGINEERS B.V.
+
+
+Veurse Achterweg 10
+P.O. Box 250
+2260 AG Leidschendam                                                  Femern A/S
+The Netherlands                                                       Vester S0gade 10, 2
+Phone: 31-70-3111444                                                  DK-1601 COPENHAGEN
+Fax: 31-70-3203640                                                    Denmark
+E-Mail: febvinfo@fugro.nl
+
+
+
+
+                                  GEOTECHNICAL            DATA REPORT -INVESTIGATION         DATA
+                                              CORRELATION           BORING AT L1LLEBJELT
+                            FIXED LINK ACROSS FEHMARN BELT - GERMANY AND DENMARK
+
+
+    This report presents data from a geotechnical investigation near the old Lillebaelt Bridge (Denmark). The
+    report was prepared in accordance with the Contract "Geotechnical Boring Campaign 2009-2010"
+    17.0 Boring Campaign Contract, dated 8 April 2009 and subsequent communication. This contract is
+    between Femern A/S and Fugro Engineers BV
+
+    The principal team members for report preparation were Ms F. Saulus and Mr E.R. Beringen (Geotechnical
+    Engineers). Mr M. Klein acted as project reviewer. Furthermore, we acknowledge the valuable assistance
+    of Mr R. Hammami and Mr C. Merrylees, who acted as Client contacts for this project.
+
+    Thank you for the opportunity            to be of service. Please do not hesitate to contact us if you require any
+    additional information.
+
+
+
+
+                                                                              fi\v,,"\~
+                                                                           ~(L.J. 'PeliChen
+                                                                           , Manager of Engineering
+
+
+
+
+Fugro Engineers B.V., Trade Register Nr: 27114149 / VAT Nr: 005621409B07
+A member of the Fugro group of companies with offices throughout the world
+                                                                                         CONTENTS
+                                                                                                                                                                                 Page
+
+
+                    REPORT STRUCTURE                                                                                                                                                 (i)
+                    REPORT ISSUE CONTROL                                                                                                                                            (ii)
+                    QUALITY ASSURANCE RECORD                                                                                                                                      (iii)
+
+                    MAIN TEXT:
+                    1.            INTRODUCTION                                                                                                                                        1
+                                  1.1 PURPOSE OF REPORT                                                                                                                               1
+                                  1.2 SCOPE OF REPORT                                                                                                                                 1
+                                  1.3 PROJECT RESPONSIBILITIES AND USE OF REPORT                                                                                                      2
+                    2.            STUDY OVERVIEW                                                                                                                                      3
+                                  2.1 SOURCES OF INFORMATION                                                                                                                          3
+                                  2.2 INVESTIGATION PROGRAMME                                                                                                                         3
+                                  2.3 GEOTECHNICAL DATA INTERPRETATION                                                                                                                6
+                    3.            REFERENCES                                                                                                                                          7
+
+
+
+                    LIST OF PLATES FOLLOWING MAIN TEXT:                                                                                                                           Plate
+
+
+                    Vicinity Map .................................................................................................................................................... 1-1
+ISSUE 42
+
+
+
+
+                    Detailed Location Plan ................................................................................................................................... 1-2
+                    Geotechnical Project Responsibilities ............................................................................................................ 1-3
+                    Co-ordinates and Water Depth ...................................................................................................................... 2-1
+                    Depth and Date of Performance .................................................................................................................... 2-2
+FEBV/CDE/REP/001
+
+
+
+
+                    Summary Tables Soil Conditions, Laboratory Test Data and In-situ Tests .........................................3-1 to 3-4
+
+
+                    General Examples of Sample Disturbance ..................................................................................................... 4-1
+
+
+                    SECTION A: GEOTECHNICAL LOGS
+                    SECTION B: IN-SITU TEST RESULTS
+© Fugro 1998-2010
+
+
+
+
+                    SECTION C: GEOTECHNICAL LABORATORY TEST RESULTS
+
+                    APPENDIX 1: POSITIONING SURVEY AND WATER DEPTH DATA
+                    APPENDIX 2: DESCRIPTION OF METHODS AND PRACTICES
+                    APPENDIX 3: CLIENT SUPPLIED INFORMATION
+
+                    ENCLOSURES: GEOTECHNICAL LOGS
+
+
+
+
+                    Fugro Report No. N5075/04 (4)                                          Table of Contents                                                               Page 1of 1
+                                                                                                         GEOTECHNICAL REPORTING STRUCTURE
+                                                                                                FIXED LINK ACROSS FEHMARN BELT – GERMANY AND DENMARK
+
+
+         INVESTIGATION DATA                                       INVESTIGATION DATA                            INVESTIGATION DATA                                 INVESTIGATION DATA                                   INVESTIGATION DATA
+     SEAFLOOR CONE PENETRATION                               GEOTECHNICAL BORING CAMPAIGN                  GEOTECHNICAL BORING CAMPAIGN                       GEOTECHNICAL BORING CAMPAIGN                           ONSHORE CONE PENETRATION
+            TESTING 2009                                                  2009                                          2010                                           LILLEBÆLT                                           TESTING 2010
+
+Client Reference No.:17.0-002                             Client Reference No.:17.0-001                  Client Reference No.:17.0-003                     Client Reference No.:17.0-005                      Client Reference No: 17.0-004
+Fugro Report No. : N5075/01                               Fugro Report No.: N5075/02                     Fugro Report No.: N5075/03                        Fugro Report No.: N5075/04                         Fugro Report No.: N5075/05
+Date      : March 2010                                    Date      : December 2010                      Date      : November 2010                         Date      : December 2010                          Date      : December 2010
+Issue No. : 2                                             Issue No. : 9                                  Issue No. : 5                                     Issue No. : 7                                      Issue No. : 4
+Status    : FINAL                                         Status    : FINAL – Rev3                       Status    : APPROVED DRAFT                        Status    : FINAL – Rev2                           Status    : FINAL – Rev1
+
+
+CONTENTS SUMMARY:                                         CONTENTS SUMMARY:                              CONTENTS SUMMARY:                                 CONTENTS SUMMARY:                                  CONTENTS SUMMARY:
+INTRODUCTION                                              INTRODUCTION                                   INTRODUCTION                                      INTRODUCTION                                       INTRODUCTION
+x Purpose                                                 x Purpose                                      x Purpose                                         x Purpose                                          x Purpose
+x Scope of Work                                           x Scope of Work                                x Scope of Work                                   x Scope of Work                                    x Scope of Work
+x Project Responsibilities and Use of Report              x Project Responsibilities and Use of Report   x Project Responsibilities and Use of Report      x Project Responsibilities and Use of Report       x Project Responsibilities and Use of Report
+STUDY OVERVIEW                                            STUDY OVERVIEW                                 STUDY OVERVIEW                                    STUDY OVERVIEW                                     STUDY OVERVIEW
+x Sources of Information                                  x Sources of Information                       x Sources of Information                          x Sources of Information                           x Sources of Information
+x Investigation Programme                                 x Investigation Programme                      x Investigation Programme                         x Investigation Programme                          x Investigation Programme
+x Geotechnical Data Interpretation                        x Geotechnical Data Interpretation             x Geotechnical Data Interpretation                x Geotechnical Data Interpretation                 REFERENCES
+REFERENCES                                                REFERENCES                                     REFERENCES                                        REFERENCES                                         ILLUSTRATIONS
+ILLUSTRATIONS                                             ILLUSTRATIONS                                  ILLUSTRATIONS                                     ILLUSTRATIONS                                      x Location Plans
+x Location Plans                                          x Location Plans                               x Location Plans                                  x Location Plans                                   x Geotechnical Project Responsibilities
+x Geotechnical Project Responsibilities                   x Geotechnical Project Responsibilities        x Geotechnical Project Responsibilities           x Geotechnical Project Responsibilities            x Co-ordinates and Elevations
+x Co-ordinates and Water Depth                            x Co-ordinates and Water Depths                x Co-ordinates and Water Depths                   x Co-ordinates and Water Depths                    SECTIONS
+SECTIONS                                                  x Performance Summary                          x Performance Summary                             x Summary Tables of Soil Conditions,               B: In-situ Test Results
+                                                          x Summary Tables of Soil Conditions,           x Summary Tables of Soil Conditions,                  Laboratory Test Data In-situ Tests             x Logs of Onshore CPTs
+                                                                                                                                                           x General Examples of Sample Disturbance
+A: Geotechnical Logs
+x Logs of Interpreted Soil Profiles                           Laboratory Test Data In-situ Tests             Laboratory Test Data In-situ Tests                                                               APPENDICES
+B: In-situ Test Results                                   x General Examples of Sample Disturbance       x General Examples of Sample Disturbance          SECTIONS                                           1: Positioning and Water Depth Data(1)
+x Logs of Seafloor CPTs                                   SECTIONS                                       SECTIONS                                          A: Geotechnical Logs                               2: Descriptions of Methods and Practices(1)
+                                                          A: Geotechnical Logs                           A: Geotechnical Logs                              x Logs for Type A boreholes(1)
+                                                          x Logs for Type A boreholes(1)                 x Logs for Type A boreholes(1)
+APPENDICES
+1: Positioning and Water Depth Data(1)                                                                                                                     B: In-situ Test Results
+2: Descriptions of Methods and Practices(1)               x Standpipe Logs                               B: In-situ Test Results                           x Logs for Type B boreholes
+                                                          B: In-situ Test Results                        x Logs for Type B boreholes                       C: Geotechnical Laboratory Test Results
+                                                          x Logs for Type B boreholes                                                                      x Summary Laboratory Test Results
+                                                                                                                                                                                                   (1)
+                                                                                                         C: Geotechnical Laboratory Test Results
+                                                                                                         x Summary Laboratory Test Results                 x Particle Size Distribution Curves
+                                                                                                                                                 (1)                                           (1)
+                                                          C: Geotechnical Laboratory Test Results
+                                                          x Summary Laboratory Test Results              x Particle Size Distribution Curves               x Plasticity Charts(1)
+                                                                                                  (1)                                        (1)
+
+                                                          x Particle Size Distribution Curves            x Plasticity Charts(1)                            x Sample Photographs(1)
+                                                                                              (1)
+
+                                                          x Plasticity Charts(1)                         x Sample Photographs(1)                           APPENDICES
+                                                          x Sample Photographs(1)                        APPENDICES                                        1: Positioning and Water Depth Data(1)
+                                                          APPENDICES                                     1: Positioning and Water Depth Data(1)            2: Descriptions of Methods and Practices(1)
+                                                          1: Positioning and Water Depth Data(1)         2: Descriptions of Methods and Practices(1)       3: Client supplied information(1)
+                                                          2: Descriptions of Methods and Practices(1)    3: Client supplied information(1)                 ENCLOSURE
+                                                          3: Client supplied information(1)              ENCLOSURE                                         1: Logs for Type A boreholes
+                                                          ENCLOSURE                                      1: Logs for Type A boreholes
+                                                          1: Logs for Type A boreholes
+
+
+
+Notes:
+- Reports presented in Italic have not yet been issues. These are either planned or proposed.
+(1) Pages only available in digital versions of the report
+
+
+
+
+                                                                                                                                                    Fugro Report No. N5075/04 (7)                 Report Structure                                           Page i of iii
+                                                REPORT ISSUE CONTROL
+   Test               Report           Page       Plate No.        Issue                                Revision
+ Location             Section           No.                         No.
+     All                                                                        Preliminary field data – geotechnical log or CPT
+                           -              -             -             1
+                                                                                log
+                                                                                Preliminary field data – geotechnical log updated
+10.A-B.801                 -              -             -             2
+                                                                                and CPT log
+10.A-B.801                 A              -            All            3         Location report – incl. laboratory test data
+10.A-B.802                 A              -            All            2         Location report – incl. laboratory test data
+10.A-B.801                 B              -            All            3         Location report – updated CPT log
+10.A-B.802                 B              -            All            2         Location report – updated CPT log
+10.A-B.801                 C              -            All            3         Location report – incl. laboratory test data
+10.A-B.802                 C              -            All            2         Location report – incl. laboratory test data
+           (3,4)                                                          (5)
+ GDR4                     All            All           All            4         Update
+                       Report                                                   Update with Client reference number, removal of
+                                          i             -             5
+                      Structure                                                 Fehmarnsund and removal of note 1 Section B
+                     Main Text           All            -             5         Editorial update
+                    Illustrations         -       3-1 to 3-4          5         Update of DVR90
+
+ GDR4      (3,4)                       A1 to
+                     Section A                          -             5         Editorial update
+                                        A3
+                                       A4 to
+                     Section A                          -             5         Update of A.5 Borehole Stage Control
+                                        A6
+                     Section B           All            -             5         Editorial update
+                     Section C           All            -             5         Editorial update
+                    Illustrations         -       3-1 to 3-4          6         Update of DVR90
+ GDR4(3,4)
+                     Section A           A4             -             6         Editorial update
+                       Report
+                                          i             -             7         Editorial update
+                      Structure
+           (3,4)
+ GDR4                Section B          ToC             -             7         Added location specific Table of Contents (ToC)
+                                                                                Appendix C (C1.2) observed Northing for CRP
+                    Appendix 1         App C            -             7
+                                                                                using Port Antenna XP solution updated
+
+Notes:
+
+1)            The report issue number is the same as the highest issue number of any individual page.
+2)            Pages of this report are Issue 4, expect those listed above.
+3)            The number at the bottom left-hand corner of each page shows the Fugro report number and page issue number. The
+              number in brackets indicates the issue number of the page.
+4)            GDR is Geotechnical Data Report.
+5)            No issue 3 is available for location 10.A-B.802.
+
+
+
+
+Fugro Report No. N5075/04 (7)                                Report Issue Control                                        Page ii of iii
+                                QUALITY ASSURANCE RECORD
+Section                                                                 Checked By   Approved By
+Main Text                                                                  JMO          MKL
+Plates following Main Text                                                 JMO          MKL
+A      Geotechnical Logs
+        Geotechnical Logs                                                 JMO          MKL
+B      In-situ Test Results
+        Cone Penetration Tests                                            JMO          MKL
+C      Geotechnical Laboratory Test Results
+        Summary Tables                                                    JMO          MKL
+        Particle Size Distribution Curves                                 JMO          MKL
+        Atterberg Charts                                                  JMO          MKL
+        Sample Photographs                                                JMO          MKL
+
+
+
+
+Fugro Report No. N5075/04 (5)                Quality Assurance Record                         Page iii of iii
+1          INTRODUCTION
+
+
+1.1        PURPOSE OF REPORT
+
+           Femern A/S is planning the development of a fixed link, combining a motorway and railway,
+           between Puttgarden (Germany) and Rødby (Denmark). The fixed link will cross the waterway
+           Fehmarn Belt that is approximately 19 km wide. In support of the development of the fixed link a
+           geotechnical site investigation for design and construction of the fixed link was commissioned.
+           The investigation includes both offshore and onshore locations and covers an investigation
+           corridor of approximately 27 km long and 2 km wide.
+
+
+           The investigation includes:
+                 Phase 1; offshore seafloor Cone Penetration Testing in 2009 (Fugro, 2010a).
+                 Phase 2; onshore and offshore borehole drilling in 2009 and 2010 (Fugro, 2010b).
+                 Phase 3; onshore and offshore borehole drilling in 2010 (Fugro, 2010c).
+                 Phase 4; offshore borehole drilling at the old Lillebælt Bridge in 2010.
+                 Phase 5; onshore Cone Penetration Testing in 2010 (Fugro, 2010d).
+
+
+           This report presents the results from the offshore boring close to the old Lillebælt Bridge
+           (Phase 4). The purpose of these test locations is to evaluate the influence of the old Lillebælt
+           Bridgeon the ground conditions. This evaluation can be used as input in the design of the fixed
+           link. The data were obtained using the jack-up platform “Deep Diver”. The offshore fieldwork took
+           place between 28 and 31 August 2010.
+
+
+           General and detailed location maps for the investigation area are provided on Plates 1-1 to 1-2.
+           The ground surface (seafloor) of the four locations varies from approximately -29 m to -34 m
+           relative to DVR90. The water depth at the test locations varies from approximately 29 m to 31 m.
+
+
+1.2        SCOPE OF REPORT
+
+           This report presents results from the geotechnical boreholes drilled near the old Lillebælt Bridge
+           as part of the 2010 site investigation phase for the Fehmarn Belt Fixed Link project.
+
+
+           The scope of this report includes:
+                 Results of the site investigation including two offshore test locations.
+                 Geotechnical logs for two boreholes from which (core) samples were retrieved.
+                 CPT logs of in-situ tests performed at two borehole locations.
+                 Results of the on-site and off-site geotechnical laboratory test results.
+
+
+           The soil profile presented for the individual test locations is based on the geotechnical information
+           available for that test location only. Correlation between the individual test locations is beyond the
+           scope of this factual data report.
+
+
+
+
+Fugro Report No. N5075/04 (5)                         Main Text                                             Page 1
+1.3        PROJECT RESPONSIBILITIES AND USE OF REPORT
+
+           The responsibilities of the Client and Fugro regarding preparation of this report are illustrated on
+           Plate 1-3 "Geotechnical Project Responsibilities“. This report must be read in conjunction with
+           document “Guide for Use of Report”, presented in Appendix 2.
+
+
+           Fugro understands that this report will be used for the purpose described in this “Introduction”
+           section. That purpose was a significant factor in determining the scope and level of the services.
+           Results must not be used if the purpose for which the report was prepared or the proposed
+           development or activity changes. Results may possibly suit alternative uses, however such
+           suitability must be verified.
+
+
+           On Client’s request, Plates A1 to A8, all Plates of Section C and Appendices 1 to 3 are only
+           presented in the digital version of this report. A single plate with a note referring to the digital
+           version replaces these pages.
+
+
+
+
+Fugro Report No. N5075/04 (5)                       Main Text                                             Page 2
+2          STUDY OVERVIEW
+
+
+2.1        SOURCES OF INFORMATION
+
+           The Client supplied data included the following:
+                 location details as reproduced on Plates 1-1 to 1-2
+                 results from a previous site investigation inside the base of a bridge pier of the old Lillebælt
+                  Bridge (GEO, 2010)
+                 guidelines for sample logging and geotechnical data presentation that is reproduced in
+                  Appendix 3 titled “Client Supplied Information”.
+
+
+           A survey of documents held in the Fugro database provided additional information as follows:
+                 information about the regional geology
+                 general geotechnical data.
+
+
+           This report uses and summarises selected information.
+
+
+
+2.2        INVESTIGATION PROGRAMME
+
+2.2.1      Test Locations
+           An investigation point consist of two types, these are:
+                 Type A borehole; geotechnical borehole location with downhole sampling and core drilling.
+                 Type B borehole; offshore geotechnical borehole location with downhole in-situ testing.
+
+
+           Borehole and in-situ test locations are named using the following syntax; “XX.A or B.XXX”. The
+           first two numbers detail the year the borehole was intended to be drilled or the in-situ test was to
+           be performed. The letters A or B refer to the type of location, the last three numbers differentiate
+           between the various test locations. The Lillebælt locations are numbered 801 and 802.
+
+
+2.2.2      Investigation Programme
+           The Client planned the site investigation programme. The borehole phase of the Lillebælt
+           programme included two offshore test locations. During the investigation, the Client’s programme
+           was adjusted to suit as-found conditions and operational constraints. The scope of the report
+           includes the results of the final programme.
+
+
+           Both test locations comprises a Type A and a Type B borehole. The geotechnical boring
+           campaign for Lillebælt included one test location to 75 m target depth adjacent to bridge pier 1
+           (10.A-B.801) and one test location to 40 m target depth adjacent to bridge pier 3 (10.A-B.802).
+
+
+           Sections A to C present the results of the site investigation.
+
+
+
+
+Fugro Report No. N5075/04 (5)                         Main Text                                              Page 3
+

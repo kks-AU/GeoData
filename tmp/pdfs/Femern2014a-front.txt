@@ -1,0 +1,457 @@
+GDR 09.0-701
+January 2014
+
+
+Soil Models – Palaeogene
+Clay
+January 2014
+GDR 09.0-701
+
+
+
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+
+
+Prepared by
+
+Rambøll Arup JV
+co
+Rambøll Danmark A/S
+Hannemanns Allé 53
+DK-2300 København S
+Danmark
+
+Phone +45 5161 0000
+Rambøll Arup JV
+Danish reg. no: CVR-NR 35128417 Member of FRI
+
+This report is based on the geological/geotechnical knowledge, gathered by Femern A/S until
+January 2014.
+
+
+
+
+Prepared      CH / NLSM       2014-01-31
+
+Checked       PRJM            2014-01-31
+
+Approved      JRF             2014-01-31
+Table of contents
+
+1       Introduction .......................................................................................................5
+1.1     General ..............................................................................................................5
+1.2     This report .........................................................................................................5
+
+2       Behaviour of Palaeogene clay ...........................................................................7
+2.1     Introduction .......................................................................................................7
+2.2     Relevant engineering parameters ......................................................................7
+2.3     Relevant soil models .........................................................................................8
+
+3       Summary of geotechnical properties of Palaeogene Clay ..............................10
+3.1     Findings Collected from GDR reports ............................................................10
+3.1.1   Test data ..........................................................................................................10
+3.1.2   Interpretation of test data for soil models .......................................................10
+
+4       Soil models applied and results obtained ........................................................14
+4.1     Introduction .....................................................................................................14
+4.2     Void ratio model .............................................................................................15
+4.3     Settlement model.............................................................................................17
+4.4     1D Heave model “NUMHEAVE” ..................................................................17
+4.5     BRICK-model .................................................................................................23
+4.5.1   1D BRICK Model - calibration .......................................................................23
+4.5.2   Back analysis of trial excavation ....................................................................26
+
+5       Discussion .......................................................................................................34
+5.1     Comparison of models ....................................................................................34
+5.2     Geometric effects ............................................................................................36
+5.3     Shear induced heave........................................................................................36
+5.4     Adding surcharge ............................................................................................36
+
+6       Overall concluding remarks ............................................................................40
+
+7       References .......................................................................................................42
+
+
+
+
+                                                            3
+4
+1 Introduction
+1.1 General
+Femern A/S (FB) has commissioned Rambøll Arup JV (RA) under contract signed 28th of
+April 2008 to undertake geotechnical services for the Fehmarnbelt Fixed Link project.
+
+The proposed project is an approximately 19 km long coast to coast link between Rødbyhavn
+in Denmark and Puttgarden in Germany. The proposed crossing will be a four-lane motorway
+and twin-track railway. The preferred option for the crossing is an immersed tube tunnel,
+alternative options exist. The geotechnical services commission is a framework agreement
+which extends over 4 years to 2012 with a 2 year extension to 2014.
+
+The location of the proposed link is shown in Figure 1-1.
+
+
+   N                                         DENMARK
+
+
+
+
+                                                   SITE LOCATION
+
+
+
+
+              GERMANY
+
+
+
+Figure 1-1   Plan location for the crossing and the “Site location” for the large scale trial excavation
+
+1.2 This report
+The purpose of this report is to present the findings of work undertaken to develop soil
+models that model the behaviour of Palaeogene clay observed in laboratory and field tests.
+Palaeogene Clay is mainly found at shallow depth towards the south end of the project
+alignment near the coast of Fehmarn, and elsewhere across the alignment at greater depth.
+
+The report is split between the main summary report and the four technical appendices. The
+main report includes the following sections:
+
+
+
+
+                                                   5
+   Section 2, summarises the range of the soil models that may be used to predict the
+    behaviour of an over-consolidated clay. Particular attention is paid to heave and
+    settlement behaviour.
+   Section 3 presents the background data against which the soil models, which are presen-
+    ted in Section 4, have been developed and calibrated. In particular, reference to the
+    advanced laboratory testing and the instrumented offshore trial excavation is made.
+   Section 4 presents the soil models which have been developed to model the behaviour of
+    the Palaeogene Clay. In total 4 soil models are presented:
+            o A 1D heave and settlement soil model based on voids ratio. The model is re-
+                ferred to as the “voids ratio model”; The CPTU net cone resistance has been
+                further correlated to the in-situ void ratio allowing for the void ratio model to
+                be used when CPTU data are available; called the “CPTU method”.
+            o A 1D heave model based on the swelling parameter Qun. The model is referred
+                to as the “Qun method”; and
+            o A 2D/3D constitutive soil model using the “Brick” model. This model
+                considers strength and stiffness.
+   Section 5 presents a comparison of the heave and pore water pressure monitoring data
+    from the instrumented offshore trial excavation with the 1D heave and 2D/3D soil models
+    presented in Section 4.
+   The final section, Section 6, presents a short list of the findings and conclusions; it is
+    followed by a list of references.
+
+There are four supporting technical appendices, these are:
+ Appendix A: presents the results of the instrumented trial excavation carried out by Per
+   Aarsleff with instrumentation provided by the Norwegian Geotechnical Institute (NGI)
+   and reported in /2/. The location of the trial excavation is shown in Figure 1-1 just
+   offshore of the Fehmarn coastline nearby to Puttgarden.
+ Appendix B: presents the background and formulation of the 1D heave and settlement
+   “voids ratio model” and also the “CPTU method” for heave / settlement prediction.
+ Appendix C: presents the 1D “Qun method” model for heave prediction.
+ Appendix D: presents the 2D/3D “Brick” model for heave and settlement prediction.
+   Strength is also addressed in this model.
+
+
+
+
+                                                6
+2 Behaviour of Palaeogene clay
+2.1 Introduction
+This GDR has been prepared to describe the behaviour of Palaeogene Clay. In developing the
+soil models in Section 4 below, close attention has been paid to stress changes in Palaeogene
+Clay which may occur at relatively shallow depths. The document has not been prepared with
+the aim of being a design document, rather it is used to illustrate how the Palaeogene Clay
+behaves and how this behaviour can be captured by models of varying complexity.
+
+The following presents examples of geotechnical constructions which are addressed in the 1D
+soil models:
+     Time dependent settlement resulting from an increase in vertical stress on the
+       Palaeogene Clay as would occur when filling on the surface of the Palaeogene Clay:
+       Embankment and reclaimed land loading resulting in settlement.
+     Time dependent heave resulting from a reduction in effective stress in the Palaeogene
+       Clay. Example constructions include excavations into the surface of the Palaeogene
+       Clay or removal of surcharge pressures above the Palaeogene Clay. The trial
+       excavation /2/ has been used to provide data allowing calibration of the soil models
+       being presented.
+
+While not an explicit limitation of the soil models, close attention has been paid to stress
+changes in the order of -100/+200 kPa which is in keeping with the above construction
+situations and specifically the case of the trial excavation /2/.
+
+The 2D/3D soil model presented in Section 4 builds on the 1D models. The 2D/3D model
+includes strength and stiffness considerations as opposed to being limited to heave and
+settlement considerations applicable to the 1D soil models.
+
+2.2 Relevant engineering parameters
+This sub-section briefly lists the modes of soil behaviour which should be considered when
+modelling the Palaeogene clay encountered at the site. The parameters and modes of
+behaviour are seen in the light of the laboratory tests /1/ and trial excavation back-analysis /2/
+and Appendix A. Presentation of parameters is made in Section 3 below and also in more
+detail in each of the soil model appendices (Appendices B, C and D) as appropriate. The
+following traits are seen to be important when choosing a soil model for the Palaeogene Clay
+encountered at the site:
+     The Palaeogene clay has very high plasticity, this condition dominates the behaviour
+         of the clay resulting in relatively high compressibility (high compression and swelling
+         potential) and relatively low strength.
+     When the clay is unloaded in the presence of water, it starts to expand/swell leading to
+         an increase in void ratio, while the stiffness and the undrained shear strength of the
+         clay is seen to decrease as swelling continues. Hence, in order to predict strains
+         (heave and settlement movements) correctly the soil model should be able to link
+         stiffness to stress level and not rely on a single value of stiffness.
+     Secondary consolidation/heave, while having a smaller effect on total strains than
+         primary consolidation/heave, is significant and should be considered in assessment of
+         long-term movements.
+     The permeability of the Palaeogene Clay is seen to vary with the void ratio. However
+         in establishing the coefficient of consolidation which controls the rate of pore water
+
+
+
+                                                7
+         pressure dissipation and thus the rate of heave (or settlement), the change in
+         volumetric stiffness with stress level (or void ratio) is seen to be of greater importance
+         than the change of the coefficient of permeability. Hence, in order to achieve a
+         reasonable prediction of the rate of heave, the coefficient of consolidation must be
+         related to the stiffness relevant to the current state of the soil. As with stiffness, the
+         coefficient of consolidation will not be a constant. With respect to permeability,
+         laboratory testing revealed that the vertical and the lateral coefficients of permeability
+         were more or less equal. The field value of the coefficient of permeability was
+         assessed to be up to 100 times higher than the value measured in the laboratory in the
+         upper part of the trial excavation which had experienced swelling.
+        The strength of the Palaeogene Clay was found to be dominated by pre-existing shear
+         planes within the fabric of the clay resulting from its geological history (especially
+         glacial actions). In addition to the pre-existing shear planes, the undrained shear
+         strength was also found to be significantly influenced by the effect of unloading as the
+         shear strength decreases rapidly as a result of the increased void ratio.
+
+2.3 Relevant soil models
+The following is a list of soil models which are considered relevant when modelling of soil is
+required. It should be noted that by definition all models are wrong, but some are useful /9/
+and the following list should be considered within this context.
+
+Table 2-1        Soil Models
+
+ Model Name / Family           Generalised observations related to modelling of Palaeogene clay heave behaviour
+                                                 Pros                                   Cons / observations
+ Tresca (cu )                Simple input.                                  Stiffness not related to strain level.
+ Von Mises (cu )             (Can be used for foundation and slope          Stiffness not related to stress level
+ Drucker Prager (c’, φ ')    stability etc design calculation)              (combined normal and shear stress)
+ Mohr-Coulomb (c’, φ ')                                                     Definition of strength parameters (c’, ' and
+                                                                            cu) requires pre-determined understanding
+                                                                            of stress levels.
+ Capped models (as above)    Simple input.                                  Stiffness not related to strain level but bi-
+                              (Can be used for foundation and slope         linearly related to stress level
+                             stability etc design calculation and           Definition of strength parameters (c’, ' and
+                             preliminary movement assessment of             cu) requires pre-determined understanding
+                             foundations)                                   of stress levels.
+ Hardening models            Models which account for increased             Typically do not allow for strain softening
+ (Often present in FE/FD     stiffness at small strain                      (post peak behaviour) or the full effects of
+ codes)                      (Strength generally in Mohr-Coulomb            stress path rotation on stiffness / strain
+                             parameters.)
+ Constitutive Soil models    Generally use stiffness linked to stress       Strain related stiffness not included.
+ – 1970-80’s:                within and on the yield locus, some models
+ - Cam Clay                  use Young’s Modulus (E) within yield
+                             locus.
+ - Modified Cam Clay
+     (MCC)                   Allows strength to be a function of stress
+                             level and stress history.
+ (Often present in FE / FD
+ codes)                      (Relevant for initial design. Results should
+                             be calibrated against more sophisticated
+                             models or physical data)
+
+
+
+
+                                                            8
+ Model Name / Family                                            Generalised observations
+                                                   Pros                                   Cons / observations
+ Constitutive soil models –   Similar to earlier constitutive soil models      Small strain measurements required (as
+ 1990’s                       but allow for recent stress history (stiffness   obtained with internal strain measurement).
+ - “3-SKH” and “M3-           “s-curve” etc).                                  Creep not typically included.
+     SKH”                     A reasonable starting place for detailed
+ - “Brick”                    design, can be modified to include features
+                              in “Constitutive Soil model – 2000’s”
+ (have been programmed        below?
+ into FE/FD codes)
+                              Relevant for detailed design.
+ Constitutive Soil models     Added complexity includes “viscous”              Small strain measurements required (as
+ – 2000’s                     effects to allow for rate of shearing and        obtained with internal strain measurement).
+                              creep behaviour.                                 Requires very high quality (research level)
+                              Full soil model capable of modelling con-        test data to populate model.
+                              tinuum behaviour of clay, could have strain
+                              softening (towards residual strength
+                              incorporated?)
+ One-off models.              Models set up for specific load cases that       Not for use in general design.
+                              are not general constitutive models.
+                              Can be used as models to check behaviour
+                              of specific modes of behaviour.
+
+
+Based on the types of soil models presented in Table 2-1 above it is considered that when
+modelling the Palaeogene clay with focus on displacements, the non-linearity in stiffness of
+the soil behaviour must be incorporated in the models applied. As such use of “Constitutive
+soil models – 1990’s” or more sophisticate soil models is considered to be warranted for
+general design. One-off models (often empirical correlations) are also of use for assessing
+specific aspects of behaviour. Where a chosen soil model does not include a full description
+of the clay’s behaviour then results will need to be modified to account for missing
+behaviour, e.g. creep behaviour would need to be added to the heave calculated by a soil
+model which does not include creep.
+
+
+
+
+                                                              9
+3 Summary of geotechnical properties of Palaeogene Clay
+3.1 Findings Collected from GDR reports
+3.1.1 Test data
+Extensive investigations in the behaviour of the Palaeogene Clay have been carried out
+through ground investigation borings, in-situ testing, advanced laboratory testing and large
+scale field testing as per /1/ and /2/.
+
+The advanced laboratory testing of specimens of Palaeogene clay has been undertaken to:
+ determine deformation properties during loading and unloading from the in-situ stress
+   state;
+ determine the undrained shear strength after consolidation to defined stress states; and
+ determine effective stress shear strength parameters.
+
+Advanced laboratory testing /4/ has been carried out on soil samples recovered during the
+2009 and 2010 boring campaigns (/10/,/11/ and /12/) and on specimens obtained from block
+samples recovered as part of the large scale field test programme as reported in /4/ and /13/.
+
+The large scale field testing includes an instrumented offshore trial excavation with base area
+30 m by 70 m and 10 m depth. The instrumentation includes piezometers and extensometers
+at 3, 9 and 25 m depth below the excavation base.
+
+3.1.2 Interpretation of test data for soil models
+The following has been taken from the GDR /1/ and relates to stiffness, permeability and
+strength of the Palaeogene Clay.
+
+Pre-consolidation pressure:
+The pre-consolidation pressure for the Røsnæs Floe material (clays of Palaeogene origin) has
+been addressed in detail in the advanced laboratory testing /1/. Traditional clays tend to show
+a rather distinct breakdown of the soil structure when the pre-consolidation pressure is
+exceeded in the oedometer cell. Such a breakdown is less distinct for the Palaeogene clays
+when the samples are flooded. Deriving the pre-consolidation pressure may lead to deviating
+results when different methods are compared and this is mainly due to the virgin curve that
+keeps curving for axial stresses in excess of 4,000 kPa. Undrained triaxial compression tests
+show a normalised shear strength, cuC/'v0 in the range of 0.3 to 0.8, indicating that the over-
+consolidation ratio is rather modest. The method of Janbu is not influenced by the curving
+virgin line, and when the Janbu pre-consolidation pressure is correlated with the normalised
+shear strength through the SHANSEP-relation, the SHANSEP parameters will be in line with
+the experience from traditional clays. The pre-consolidation pressure from Janbu is, however,
+significantly lower than the geologically assessed values; this behaviour with a reduced
+memory of the Palaeogene clay was also observed in the oedometer cells. These
+inconsistencies result in the need to assess the pre-consolidation pressure critically if it is
+important to modelling.
+
+
+
+
+                                              10
+Stiffness:
+When considering ground movements resulting from constructions which cause a change in
+stress in the range of -100/+200 kPa (e.g. for a soil at a depth of 12 m below sea bed level
+with a current vertical effective stress of σv´ = 100 kPa the resulting stress could be in the
+range of 0 to 300 kPa) it is necessary to consider the variation of stiffness with stress level.
+This is especially the case in unloading due to the non-linear relationship between stress and
+stiffness as follows:
+
+   The relationships between stress and stiffness as obtained in oedometer testing shows that
+    the constrained modulus decreases with decreasing effective stress during an unloading
+    stress path (see Figure 4-5 of Appendix C).
+   Change of stiffness during unloading (and loading) can be incorporated into design by
+    relating stiffness to the log change in stress using such values as Q (compression ratio in
+    virgin loading relating axial strain, εa, to log σv´) and Qun (swelling ratio on unload /
+    reload loops relating axial strain, εa, to log σv´) or their equivalents in natural log space
+    (λ* and κ*). Such models do not however cover small strain stiffness effects.
+   Considering the parameters Q and Qun, the mean value of Qun for Røsnæs clay is reported
+    in Table 5-2 of /1/ to be 5.1 %. Corresponding values of Q reported in Table 5-4 of /1/ are
+    16.1 % for Røsnæs Floe material and 16.9 % for folded Røsnæs.
+   The case for sophistic models for calculating strains during loading is less dramatic than
+    for unloading. It is possible to use constant values of stiffness that are appropriate to the
+    stress range being considered for initial considerations; this is in keeping with more
+    conventional engineering practice. Correlation of stiffness to stress level in loading will,
+    however, provide more accurate results and is especially important in the case of uneven
+    loading or where there is a transition between loaded areas and unloaded areas.
+
+Depending on the sophistication of soil model being considered, the non-linearity of stiffness
+with strain may also be important. The non-linearity of stiffness with strain was assessed in
+/1/ with the resulting relationship being shown in Figure 3-1 (after Figure 7-8 of Appendix D
+of /1/).
+
+
+
+
+Figure 3-1    Normalised shear stiffness (tangential) with shear strain “S-curve”. (After Figure 7-8 of
+              Appendix D of /1/.)
+
+
+
+
+                                                  11
+This degradation of stiffness can be incorporated into soil models to increase the stiffness
+during reversal of stress paths as would occur when moving from a state of swelling to a state
+of loading (e.g. for embankment construction on the eroded surface of the Palaeogene Clay).
+
+The shear stiffness also controls the “immediate” rebound movements which occur when
+patch loading (or unloading) is applied to the surface of the Palaeogene Clay. Such
+movement has no volumetric component (i.e. undrained movement); the heave (or
+settlement) close to the location of the loaded area being offset by settlement (or heave)
+occurring beyond the extent of the loaded area. Hence, in the case of a trial excavation, the
+shear stiffness (and variation with depth) would control immediate heave within the footprint
+of the excavation and settlement beyond this area.
+
+The above discussion addresses strains which are related to changes in stress (effective and
+total). However, due to the nature of the Palaeogene Clay, creep (strain at constant effective
+stress) is also important in prediction of long-term displacements/heave. Measurements of
+creep are reported in /1/ for the Palaeogene Clay based on laboratory tests results. The rate of
+creep is seen to be related to the direction of stress change (i.e. loading or unloading) and to
+the magnitude of stress change relative to the equilibrium stress (i.e. σ´ / σ0´ where σ0´ is the
+equilibrium stress at which the soil has been present for a considerable time). Parameters are
+presented in Appendix C. The rate of secondary swell is approximately 2-3 times higher than
+the rate of secondary consolidation.
+
+Permeability:
+Permeability has been measured under laboratory conditions on small samples. The reported
+values of permeability on soil elements were in the order of 510-12 m/s. There was no clear
+difference between the permeability in horizontal and vertical directions. The investigation of
+mass permeability will be part of the back analysis of the large scale trial excavation.
+
+Strength:
+The strength of the Palaeogene clay has been assessed from advanced laboratory testing in
+drained and undrained conditions and in triaxial compression, triaxial extension and direct
+simple shear. The undrained strength measurements have been compared to in-situ
+measurement of resistance from CPTU and large scale plate load tests which have provided
+correlation factors for CPTU resistances and the assessment of scale effects. The following
+have been found:
+ The clay can be divided by “unit” and by the level of disturbance. Within the zone of
+    influence of most engineering structures the clay, at the site, will have been disturbed by
+    glacial processes. In the disturbed state the clay is seen to have a lower strength than the
+    underlying undisturbed clay /1/. The folded (disturbed) Røsnæs Clay has been the subject
+    of the large scale trial excavation and plate load tests and has provided a significant
+    proportion of the total test data presented in the GIR /1/ for the Palaeogene Clay.
+ The structure of the Palaeogene clay is seen to include many pre-existing shear planes.
+    These shear planes are seen to influence the strength of the clay.
+ There is a wide scatter of results; the correlation presented for strength values below is
+    the best estimate. It was found that cu measured in CAUc, CAUe and DSS provided
+    similar values of cu for the same effective stress state.
+ Using the CPTU based correlations the undrained strength is found to be equal to: cu =
+    qnet / Nkt where Nkt = 25.5. Parameter: qnet is the CPTU net cone resistance and Nkt is the
+    cone factor.
+
+
+
+
+                                               12
+

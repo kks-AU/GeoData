@@ -1,0 +1,542 @@
+GDR 08.0-001
+November 2010
+
+Advanced Laboratory Testing
+
+
+Methodology
+Advanced Laboratory Testing - Methodology
+
+
+
+December 2010
+GDR 08.0-001
+
+
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+
+
+Prepared by
+
+Rambøll Danmark A/S Arup Joint Venture
+c/o
+Rambøll Danmark A/S
+Bredevej 2
+DK-2830 Virum
+Danmark
+
+Phone +45 4598 6000
+Rambøll Arup Joint Venture
+Danish reg. no: CVR-NR 35128417 Member of FRI
+
+
+
+
+Prepared      CH, NLSM
+
+Checked       PM
+
+Approved      JRF
+Table of contents
+
+1.      Introduction....................................................................................................... 4
+1.1     Objectives, Advanced Laboratory Testing ....................................................... 4
+1.2     Expected soil conditions for Fehmarn Fixed Link ........................................... 5
+1.3     Interface with boring campaign ........................................................................ 5
+
+2.      Laboratory tests to be performed ...................................................................... 6
+
+3.      General strategy for planning of advanced laboratory testing .......................... 8
+3.1     General strategy ................................................................................................ 8
+3.2     Strategy, different soil units ............................................................................ 10
+3.3     Pilot tests, qualification tests and production tests ......................................... 12
+3.3.1   Pilot tests......................................................................................................... 12
+3.3.2   Qualification tests ........................................................................................... 12
+3.3.3   Production tests............................................................................................... 12
+3.3.4   Principal Outcomes of Pilot Testing ............................................................... 12
+
+4.      Testing of samples .......................................................................................... 14
+4.1     Classification testing....................................................................................... 14
+4.2     Oedometer tests .............................................................................................. 15
+4.3     Triaxial tests.................................................................................................... 15
+4.4     DSS tests ......................................................................................................... 17
+4.5     Resonant column tests .................................................................................... 17
+4.6     Unconfined compression tests ........................................................................ 17
+4.7     Brazil tests ...................................................................................................... 17
+
+
+
+
+                                                         3
+1.        Introduction
+This document outlines details of advanced laboratory testing that is currently in progress
+to support the future detailed design of the Fehmarn Belt Fixed Link and supersedes GDR
+08.0-001 April 2009. GDR 08.0-001 April 2009 was issued before a laboratory test con-
+sultant had been appointed and detailed test procedures finalised. This document includes
+modifications to the procedures proposed in GDR 08.0-001 April 2009 following com-
+pletion of Pilot Testing.
+
+The concept applied for the fixed link has not yet been decided and advanced laboratory
+testing is being undertaken assuming the fixed link will be either a large span bridge over
+the main shipping channel combined with associated approach bridges or an immersed
+tunnel. The favoured option for the main bridge is a cable stayed bridge, but a suspension
+bridge has not been ruled out and is an option being carried forward.
+
+The geotechnical investigations for the Fehmarn Belt Fixed Link comprise:
+
+        Boring campaign covering the proposed (2 km wide) alignment corridor. The
+         boring campaign includes the drilling of boreholes with recovery of high quality
+         undisturbed samples, in-situ CPT testing, down-hole geophysical logging and
+         laboratory testing considering index properties. The boring campaign is being
+         undertaken by Fugro Engineers B.V. and extends over two seasons; 2009 and
+         2010.
+        Advanced laboratory testing on samples recovered by the boring campaign.
+        Large scale field testing, including plate load tests and pile tests.
+
+It is intended that the data and test results from the various geotechnical investigations
+will enable an integrated approach to the interpretation of ground conditions and deriva-
+tion of geotechnical properties covering the specified concepts for the fixed link.
+
+Focus in the present document is given to the advanced laboratory testing. Advanced la-
+boratory testing is being undertaken by GEO with Deltares and NGI acting as sub-
+consultants for specific tests. The test programme, commenced in 2009, is scheduled for
+completion in March 2011.
+
+
+1.1       Objectives, Advanced Laboratory Testing
+The objectives of this document are:
+
+        Identify the type of laboratory tests needed to provide data from which soil para-
+         meters can be derived. Identify the approximate number of tests within each test
+         type
+        Present the background for assumptions applied in identifying both the laboratory
+         test type and the number of laboratory tests for each test type
+
+The final output from the laboratory consultant will be one Geotechnical Data Report
+(GDR) per detected soil unit, covering derived values as found in the laboratory.
+
+
+
+
+                                             4
+1.2     Expected soil conditions for Fehmarn Fixed Link
+The expected soil conditions have been based on:
+
+      Preliminary investigations consisting of Geophysical and Geotechnical Surveys of
+       the route corridor between Rødbyhavn and Puttgarden carried out in 1995-1996.
+      A detailed Marine Geophysical investigation carried out in 2008 and supplemen-
+       ted in year 2010.
+      Data obtained from the 2009-2010 boring campaign.
+
+The attached Figure 1 shows the conceptual geological profile along a centre line in the
+investigated area derived from interpretation of the 2008 investigation and data from the
+2009-2010 boring campaign. The expected soil conditions comprise the following geolo-
+gical units:
+
+      Post and late glacial deposits (peat, gyttja, sand, silt and clay)
+      Glacial deposits (clay tills and locally with melt water sand and silt)
+      Clays of Palaeogene origin (very high plasticity clays)
+      Cretaceous chalk (slightly indurated, white chalk)
+
+Some of the deposits exhibit a domal structure as a result of deep seated salt pillow for-
+mation. The geological unit “Clays of Palaeogene origin” comprises intact clay, folded
+clay and floes, where the floes usually are interbedded in the Glacial deposits. From a la-
+boratory testing perspective these floes have been tested using procedures applied for the
+folded Palaeogene clay.
+
+
+1.3     Interface with boring campaign
+The boring campaign for the Fehmarn Belt Fixed Link commenced in Q2 2009 and was
+completed Q4 2010. The boring campaign contractor handed over soil samples for advan-
+ced laboratory testing in a container placed at Rødbyhavn, Denmark. The consultant for
+advanced laboratory testing collected the container with samples from this location.
+
+Boreholes and CPTU’s were mainly performed offshore within the alignment corridor; a
+number of additional boreholes and CPTU’s were also carried out onshore in Fehmarn
+and Lolland. As an integrated part of the large scale field testing, correlation boreholes
+and CPTU’s have also been performed at each of the following locations:
+
+      Offshore and close to the oldest of the two existing bridge crossings for Lillebælt
+       (road and train connection between Jutland and Funen), and
+      Onshore and close to the existing Fehmarnsund Bridge
+
+The reason for including these two locations is to obtain high-quality samples on which
+laboratory testing can be performed, so allowing back-analysis of historical foundation
+performance data to be performed.
+
+
+
+
+                                             5
+2.         Laboratory tests to be performed
+Table 2.1 below summarises the test type and the number of tests to be performed. Sec-
+tion 3 following describes the general strategy by which the laboratory programme has
+been defined. Section 4 following contains a more detailed description of the test types
+described in Table 2.1 below.
+
+                                       Fehmarn  Fehmarn  Lillebaelt   Fehmarn-     Total
+                                         belt -   and     - Marine      Sund
+                                        Marine   Lolland              - Marine
+                                    CLASSIFICATION TESTING
+X-ray photograph                          150      42        10           10        212
+Density of solid grains                   130      40        10           10        190
+Particle size distribution (sieve
+                                          25         7        0            0         33
+only)
+Particle size distribution (sieve and
+                                          70         20       5            5        100
+hydrometer)
+Atterberg limits                         150         42       10          10        212
+Calcium carbonate content                125         35       2           2         165
+Loss of ignition                          10          5       0           0          15
+Max min density                            5          0       0           0          5
+X-ray diffraction analysis (XRD)          75         25       10          10        120
+Microfossil Geological dating             70         20       5           5         100
+Pore water chemistry                      15          5       2           0          22
+pH and sulphate of soil                                                             160
+pH and sulphate of pore water                                                        20
+                                     OEDOMETER TESTING
+Incremental loading with unload /
+                                            85   30         5              0        120
+reload loop (IL)
+Incremental loading with measure-
+                                            15    4         1              0         20
+ment of horizontal stress (IL-K0)(a)
+Constant rate of strain (CRS) with
+                                            15   10         0              0         25
+unload / reload loop
+Constant pore pressure ratio (CPR)
+                                            15    5         2              3         25
+tests(a)
+Swelling test                               10    5         5              5         25
+a: New tests. See discussion in Section 4.2
+ TRIAXIAL TESTING, monotonic tests (compression and extension) cyclic tests (compression)
+CK0U (1:1 D:H) with pwp
+                                             0    5         0              0          5
+measurements(b)
+CAU (1:1 D:H) with pwp
+                                           120   29         1              0        150
+measurements
+CAUcy (1:2 D:H) with pwp                    12    0         0              0         12
+CAD (1:1 D:H)                               20   10         0              0         30
+Permeability                                 4    1         0              0          5
+Small strain measurement                     0    0         0              0          0
+Bender element for measurement
+                                            20    5         0              0         25
+of shear wave velocity
+b: See discussion in Section 4.3
+
+
+
+
+                                                 6
+                                      Fehmarn     Fehmarn  Lillebaelt Fehmarn-   Total
+                                        belt -      and    - Marine     Sund
+                                       Marine      Lolland            - Marine
+                  DIRECT SIMPLE SHEAR (DSS) TESTING, constant volume
+DSS, consolidated, monotonic
+                                         55          10         0         0       65
+loading
+DSS, consolidated, cyclic loading        20           0         0         0       20
+                                     RESONANT COLUMN
+Test at one consolidation pressure
+                                          6           0         0         0       6
+(1:2 D:H)
+Measurement at additional consoli-
+                                          4           0         0         0       4
+dation pressure
+                               TESTING ON CRETACEOUS CHALK
+Incremental loading oedometer
+                                         20           0         0         0       20
+with unload/reload loop
+Unconfined Compression Test and
+Determination of Young's Modulus         20           0         0         0       20
+and Poisson's Ratio
+Brazil Test                              20           0         0         0       20
+CK0U (1:1 D:H) with pwp
+                                          0           0         0         0       0
+measurements
+CAU (1:2 D:H) with pwp
+                                         45           0         0         0       45
+measurements
+CAD (1:2 D:H)                            10           0         0         0       10
+DS, direct shear, consolidated mo-
+                                          0           0         0         0       0
+notonic loading test(c)
+DScy , cyclic direct shear test(c)        0           0         0         0       0
+DSS, direct simple shear, consoli-
+dated, constant volume, monotonic         0           0         0         0       0
+loading(c)
+DSScy, direct simple shear, consoli-
+dated, constant volume, cyclic            0           0         0         0       0
+loading(c)
+c: Tests omitted.
+Table 2.1        Summary of planned tests by location
+
+The process adopted for estimating the number of tests is as follows:
+
+      Carry out full suite of relevant tests for each soil layer on representative soil
+       samples/core (or set of consecutive samples/cores if necessary) at estimated in-
+       situ stress conditions to provide reference set of measurements. The suite of tests
+       will be dependent on the nature of the soil being tested (predominantly clay or
+       sand) and the position of the sample depth relative to potential foundations.
+      Additional selective testing will be carried out to explore the variability (lateral
+       and with depth) within the soil layers and to determine the effects of stress chang-
+       es beneath the completed structure on soil properties.
+      No specific tests will be carried out to determine specialist parameters for particu-
+       lar soil models. Advanced soil models attempt to model the variation of soil stiff-
+       ness with strain and direction of strain, and sufficient data would be determined to
+       define G/Go curves that could be used for current advanced numerical analysis if
+       required.
+      Selective determination of deformation properties will be needed for the upper 10
+       to 15 m below seabed (of e.g. peat).
+
+
+
+
+                                             7
+3.       General strategy for planning of advanced
+         laboratory testing
+3.1      General strategy
+The general strategy for the planning of the advanced laboratory testing programme is to
+obtain sets of measured values for each soil/rock stratum from which derived properties
+will be established. The derived values will be correlated with CPTU-results where possi-
+ble.
+
+In combination with the borehole logs (including the detailed geological description) and
+index laboratory test data obtained by Fugro as part of the boring campaign, the CPTU
+data and the x-ray results will be used to identify representative samples for different
+types of laboratory testing to ensure that within any stratum sufficient testing is under-
+taken to quantify the likely range of the tested parameter. Stratum specific correlations
+can then be used with the continuous CPTU records to identify likely variations (both
+laterally and vertically) within the stratum. The CPTU data will also be used for correla-
+tions with the advanced laboratory strength measurements.
+
+Advanced laboratory test results will also be used in the interpretation of large scale field
+tests (e.g. plate load and pile load tests).
+
+For the Fehmarn Link the design options and the corresponding geotechnical parameters
+include:
+
+
+
+
+                                             8
+Immersed Tunnel Option
+
+Design Considerations                                         Geotechnical Parameters Required
+
+Approach cuttings
+Where the excavation of cuttings is in plastic clay,          Undrained shear strength profile for
+such as the Palaeogene clays, then slope stability            short-term and temporary works sta-
+will require careful consideration. In the short term         bility along with assessment of fissure
+design will need to take heed that any near-surface           strength and orientation.
+Palaeogene Clay could be highly fissured, with                Effective stress strength parameters
+slickensides (also, where Palaeogene origin clay is           (peak, critical state and, for high PI
+included in glacial floes). In the long term the design       soils, residual), permeability and com-
+will need to consider long-term stability as the clay         pressibility (to give coefficient of con-
+drains (swells) and then degrades (progressive fai-           solidation) for long term stability.
+lure).                                                        Pre-consolidation pressure, unload / re-
+At Rødbyhavn, the possible approach cuttings                  load compressibility/stiffness, coeffici-
+would be constructed in the glacial deposits. These           ent of consolidation, creep parameters
+materials are of low plasticity and conventional              for short-term and long-term settle-
+slope stability analysis is considered appropriate.           ment.
+Possible near shore filling
+Filling on seabed soils will result in settlement even        Undrained shear strength profile for
+after removal of very soft layers.                            short-term and temporary works stabili-
+In the case of the post and late glacial deposits this        ty, assessment of fissures.
+may result in normal consolidation and correspon-             Effective stress strength parameters
+ding large movements. Secondary consolidation                 (peak, critical state and, for high PI
+(creep) movements will also need to be assessed.              soils, residual), permeability and com-
+For the glacial deposits and the Palaeogene clays,            pressibility (to give coefficient of con-
+strains will be smaller than for the normally consoli-        solidation) for long term stability.
+dated soils but will need to be assessed nevertheless.        Pre-consolidation pressure, unload / re-
+                                                              load compressibility/stiffness, coeffici-
+                                                              ent of consolidation, creep parameters
+                                                              for short term and long term settlement.
+Tunnel in cutting
+Seabed strata thicknesses are such that tunnel                Undrained shear strength profile for
+cuttings will mainly be in post, late glacial and gla-        short-term stability, assessment of
+cial deposits. Careful assessment of stability and            fissures.
+stiffness of these layers will be critical.                   Effective stress strength parameters
+                                                              (peak, critical state and, for high PI
+                                                              soils, residual), permeability and com-
+                                                              pressibility (to give coefficient of con-
+                                                              solidation) for long term stability.
+                                                              Pre-consolidation pressure, unload / re-
+                                                              load compressibility/stiffness, coeffi-
+                                                              cient of consolidation, creep parameters
+                                                              for short term and long term settlement.
+
+
+
+
+                                                          9
+Bridge Option
+
+Design Considerations                                    Geotechnical Parameters Required
+On-shore approach embankments / viaducts
+Where filling is carried out to form approach em-        Undrained shear strength profile for
+bankments assessment of construction and post            short-term stability and pile design in
+construction related settlement (undrained, primary      clays.
+and secondary consolidation) will need to be carri-      Effective stress strength parameters,
+ed out in terms of magnitude of movements and            permeability and compressibility (to
+rate of movements. It may also be appropriate to         give coefficient of consolidation) for
+assess (at a later date) the performance of local ma-    long term stability. In-situ coefficient of
+terials for use in earthwork construction (compac-       earth pressure at rest.
+tion testing etc). Stability of embankments and em-      Pre-consolidation pressure, unload / re-
+bankment foundations (formation soils) will also be      load compressibility/stiffness, coeffici-
+required.                                                ent of consolidation, creep parameters
+In place of approach embankments approach via-           for long term settlement.
+ducts are a viable, possibly desirable, option. De-
+sign considerations include soil strata strength and
+stiffness for each soil strata.
+Nearshore filling
+Not likely to be related to bridge support.
+Approach bridges
+Foundation loading on ground strata. Considera-          Undrained shear strength profile for
+tion will need to be given to the strength and stiff-    short-term stability and pile design me-
+ness of the ground and how these are related to          thods.
+different foundation structures (spread or piled         Effective stress strength parameters,
+foundations or a combination of the two). Settle-        permeability and compressibility for
+ment reducing piles also to be considered. It is         long term stability.
+assumed that short-term strength will be critical for    Pre-consolidation pressure, unload / re-
+ULS and long-term movements will control SLS             load compressibility/stiffness, coeffici-
+considerations. Strength, primary consolidation, se-     ent of consolidation, creep parameters
+condary consolidation and soil structure interaction     for short term and long term settlement.
+will need to be examined.                                Swelling pressures.
+Stability of dredged cuts needed.                        Rate effects for ship impact.
+Ship impact.
+Large span bridges
+Similar to Approach bridges but with larger loads        Undrained shear strength profile for
+and foundations.                                         short-term stability.
+Ship impact considerations                               Effective stress strength parameters,
+                                                         permeability and compressibility for
+                                                         long term stability.
+                                                         Pre-consolidation pressure, unload / re-
+                                                         load compressibility/stiffness, coeffici-
+                                                         ent of consolidation, creep parameters
+                                                         for short-term and long-term settlement.
+
+
+
+3.2       Strategy, different soil units
+The advanced laboratory tests are summarised in the tables below with one table per soil
+unit encountered. Following each table a short explanation is provided justifying the test
+type selected. The individual test types are given a more detailed explanation in Section
+4.
+
+
+
+
+                                                        10
+Post and late glacial deposits
+                     Soil Property                      Laboratory Test
+                cuC, cuDSS, cuE, c'tr, φ'tr CAUc, CAUe, CADc, DSS
+                'pc, Cc, Eoed and ck       Oedometer (IL)
+Table 3.1 Summary of tests in the Post and late glacial deposits.
+
+Glacial deposits
+                 Soil Property                                Laboratory Test
+          cuC, cuDSS, cuE, c'tr, φ'tr, K0 CAUc, CAUe, DSS, CADc, DSScy, IL-K0
+           'pc, Cc, Eoed, ck, Cα, sw    Oedometer (IL and CRS)
+                G0, G versus γa           Bender element, RC, CAUcy with small strain measurement
+       a
+         : Shear strain
+Table 3.2         Summary of tests in glacial deposits (floes of highly plastic clay excluded).
+
+       Drained and undrained shear strength properties must be known
+       IL-K0-oedometer tests have been included to assess a realistic value of the in-situ
+        stress state
+       The volume constant, static DSS tests are included to measure the undrained shear
+        strength on a lateral (or vertical) plane, provided that the pins in the pressure
+        heads can penetrate into the specimen
+       The volume constant, cyclic DSS tests are included to measure the combined
+        effect of strain rate and strength degradation using a 5 seconds loading period.
+       Analysing displacements of a bridge pier during a ship impact will imply that the
+        stiffness properties are known
+
+Clays of Palaeogene origin
+                 Soil Property                               Laboratory Test
+           cuC, cuDSS, cuE, K0, φ'tr, c' CAUc, CAUe, CAD, DSS, DSScy, IL-K0
+           ’pc, Cc, Eoed, ck, Cα, sw Oedometer (IL, CRS and CPR)
+           G0, G versus γa               Bender element, RC, CAUcy with small strain measurement
+       a
+         : Shear strain
+Table 3.3         Summary of tests in Palaeogene clays (floes of highly plastic clay included).
+
+       To reduce test times constant pore pressure ratio (CPR) tests are used where the
+        test objective is the determination of pre-consolidation pressure.
+
+Cretaceous chalk
+             Soil Property                                Laboratory Test
+     cuC, cuE, c'tr, φ'tr         CAUc, CAUe, CADc
+     ’pc, Cc, Cs, ck, Cα         Oedometer (IL)
+     t, c, E´ and ν´            Brazil test and Unconfined compressive test (Classification tests)
+       a
+         : Shear strain
+Table 3.4        Summary of tests in Cretaceous chalk.
+
+       Triaxial testing on samples of Cretaceous chalk must be performed with D:H 1:2
+        and rough pressure heads except for specimens of unlithified chalk, which will be
+        performed with D:H 1:1.
+
+
+
+
+                                                    11
+3.3      Pilot tests, qualification tests and production tests
+3.3.1    Pilot tests
+A pilot test is a test type where relevant test procedures are varied in order to define an
+appropriate procedure for initiating production testing. As an example, the strain rate for
+a CRS test on the Palaeogene clay must be settled before production tests are started. Pi-
+lot testing has been carried out for CRS, CPR and triaxial tests.
+
+The output from a series of pilot tests is a well-defined test procedure that is subsequently
+used for production testing.
+
+3.3.2    Qualification tests
+The qualification test is, as best case, the first production test performed using one of the
+apparatuses (oedometer, direct simple shear, triaxial or resonant column).
+
+For the first time during the project where an apparatus used (e.g. an oedometer), the
+Client’s representative will be present in the selected laboratory discussing with the labo-
+ratory consultant on all relevant issues for that test type.
+
+Where pilot tests are to be performed these tests may also serve as qualification tests.
+
+The qualification tests shall verify that the combination of equipment, procedures, per-
+sonnel and operational conditions leads to the specified result.
+
+
+3.3.3    Production tests
+When the outcome of the qualification tests has been accepted by both the laboratory
+consultant and Client´s representative the ordinary production testing can be initiated.
+
+
+3.3.4    Principal Outcomes of Pilot Testing
+At the time of writing this revision, Pilot testing has been completed and the principal
+findings of the pilot testing that have an impact on production tests are as follows:
+
+CK0U Triaxial Tests
+CK0U triaxial tests were planned to provide a reliable estimate of the in-situ stress state
+within the soil specimen. Due to the test set-up with greased membranes between the test
+specimen and the top and bottom platens it has not been possible to control axial and vo-
+lumetric strains to the accuracy required for the successful completion of K0 consolida-
+tion. For this reason CK0U triaxial tests were abandoned in favour of CAU tests.
+
+
+
+
+                                             12
+

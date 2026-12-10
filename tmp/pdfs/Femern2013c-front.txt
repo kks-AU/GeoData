@@ -1,0 +1,404 @@
+GDR 19.0-101
+December 2013
+
+Large Scale Testing
+
+Trial Excavation,
+Instrumentation & Surveys
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                      Trial excavation, instrumentation and surveys
+Document number                                                                      GDR-19.0-101
+
+
+
+
+                         FEHMARNBELT FIXED LINK
+               GEOTECHNICAL LARGE SCALE TESTING
+
+
+
+
+    TRIAL EXCAVATION, INSTRUMENTATION AND SURVEYS
+
+
+                  GEOTECHNICAL DATA REPORT (GDR)
+                           Doc nr.: GDR-19.0-101
+
+
+
+
+ Issue date   Revision             Description           Prepared      Reviewed     Approved
+ 05.01.2011       0                2010 works               SJC           KER          JAH
+ 09.28.2011       1       Updated with 2011 works           JGF           KER          DJE
+ 27.03.2012       2          Minor corrections              JGF           KER          JAH
+ 18.03.2013       3       Updated with 2012 works           JGF           JKR          DJE
+ 19.07.2013       4       Updated with 2013 works           JGF           DJE          JAH
+ 13.12.2013       5          Minor corrections              JGF           DJE          JAH
+
+
+Author                             Date                                 Rev                    Page
+SJC/JGF                            13.12.2013                            5                     1/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                                                    Trial excavation, instrumentation and surveys
+Document number                                                                                                    GDR-19.0-101
+
+
+Table of contents
+1.        Introduction ................................................................................................................. 4
+1.1         Project ...................................................................................................................... 4
+1.2         Scope and purpose .................................................................................................. 4
+2.        Trial excavation works ................................................................................................. 5
+3.        Instrumentation for trial excavation works .................................................................... 7
+4.        Multi-beam surveys ..................................................................................................... 8
+
+
+
+
+Author                                               Date                                                       Rev                            Page
+SJC/JGF                                              13.12.2013                                                  5                             2/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                                Trial excavation, instrumentation and surveys
+Document number                                                                                GDR-19.0-101
+
+Appendix
+No.            Subject                                                                       Date
+
+App. 01 :     Completion report trial excavation works 2010, data report                     2011-12-05
+App. 02 :     Instrumentation for Trial Excavation works 2010, data report                   2011-11-04
+App. 03 :     FFL Scope of work Multi-beam survey no 1/2010, results                         2011-05-01
+App. 04 :     FFL Scope of work Multi-beam survey no 2/2010, results                         2011-05-01
+App. 05 :     FFL Scope of work Multi-beam survey no 3/2010, results                         2011-05-01
+App. 06 :     FFL Scope of work Multi-beam survey no 4/2010, results                         2010-10-26
+App. 07 :     FFL Scope of work Multi-beam survey no 5/2010, results                         2011-05-01
+App. 08 :     Completion report trial excavation works 2011, data report                     2011-03-26
+App. 09 :     Instrumentation for Trial Excavation works 2011, data report                   2011-11-04
+App. 10 :     FFL Scope of work Multi-beam survey no 1/2011, results                         2011-11-07
+App. 11 :     FFL Scope of work Multi-beam survey no 2/2011, results                         2011-11-07
+App. 12 :     FFL Scope of work Multi-beam survey no 3/2011, results                         2011-11-07
+App. 13 :     FFL Scope of work Multi-beam survey no 4/2011, results                         2011-11-07
+App. 14 :     FFL Scope of work Multi-beam survey no 5/2011, results                         2011-11-07
+App. 15 :     FFL Scope of work Multi-beam survey no 1/2012, results                         2012-08-28
+App. 16 :     FFL Scope of work Multi-beam survey no 2/2012, results                         2012-11-28
+App. 17 :     FFL Scope of work Multi-beam survey no 1/2013, results                         2013-12-10
+App. 18 :     FFL Scope of work Multi-beam survey no 2/2013, results                         2013-12-10
+App. 19 :     Completion report Reinstatement of test area, data report                      2013-11-19
+App. 20 :     FFL Scope of work Multi-beam survey no 3/2013, results                         2013-12-10
+
+
+A line in the left side of the document indicates changes from the last revision.
+
+
+
+
+Author                                  Date                                        Rev                 Page
+SJC/JGF                                 13.12.2013                                  5                     3/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                               Trial excavation, instrumentation and surveys
+Document number                                                                               GDR-19.0-101
+
+
+      1. Introduction
+
+1.1       Project
+Per Aarsleff A/S (PAA) has been awarded the contract for the execution of the Geotechnical Large Scale
+Testing (GLST) which is part of the geotechnical investigation works for the Fehmarnbelt Fixed Link.
+
+The works will take place during 2010, 2011, 2012 and 2013.
+
+The main objective of the GLST is investigation of in situ behaviour of Palaeogene Clay.
+
+The test location in 10 m deep water is located approximately 1 km east of the entrance to
+Puttgarden harbour.
+
+1.2       Scope and purpose
+This Geotechnical Data Report (GDR) contains the documentation and observations done in connection
+with the activities concerning the Trial excavation works, which include:
+
+      •   Trial excavation works
+
+      •   Instrumentation works
+
+      •   Multibeam surveys
+
+This GDR contains brief summaries of the individual activities. The full documentation has been enclosed in
+the form of separate appendices to this report.
+
+Each appendix / report can be read as a stand alone document.
+
+
+
+
+Author                                 Date                                       Rev                    Page
+SJC/JGF                                13.12.2013                                  5                     4/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                              Trial excavation, instrumentation and surveys
+Document number                                                                              GDR-19.0-101
+
+    2. Trial excavation works
+Appendix 01 contains the ‘Completion report trial excavation works 2010’. The report describes the
+performance, the observations and the results of the Trial excavation works 2010. The Trial excavation
+works were performed in two phases by Aarsleff subcontractor Boskalis Sweden AB and took place
+between August and October 2010.
+
+Phase 1 consisted of the excavation of a 8x30 m2 surface base in level -20. In the Phase 1 excavation
+instruments in the form of 9 nos. of extenso-piezometers were installed.
+
+The Phase 2 excavation took place after instrumentation and consisted of an extension of Phase 1
+excavation from 8x30 m2 to 30x30 m². Slopes were excavated with inclination 1:2 in both Phase 1 and 2.
+
+During and after the excavation works a layer of sediments was observed in the bottom of the excavation.
+The sedimentation was observed by divers working on extenso- piezometer instruments and was also
+observed on the daily production surveys carried out during excavation.
+
+The excavated material has been dumped according to the permissions from the German authorities. The
+dumping operations have been planned with a base area of 300x300 m2 area centred at the coordinate in
+the German permits.
+
+Appendix 8 contains the ‘Completion report trial excavation works 2011’ covering the following works
+performed in 2011.
+
+In 2011 the trial excavation phase 3 was performed by Aarsleff subcontractor Boskalis Sweden AB and took
+place in May 2011.
+
+The phase 3 excavation consisted of an extension of the phase 2 excavation from 30x30 m2 to 30x70 m2.
+Slopes were excavated with inclination 1:2.
+
+A trench was excavated within the phase 3 excavation base for a trench box used for the passive plate load
+test.
+
+The excavated material has been dumped next to the 2010 dumps within the above mentioned 300x300 m2
+dump area.
+
+Sediment removal of the phase 2 excavation base was performed by Aarsleff and took place between May
+2011 and June 2011.
+
+Incremental filling stage 1 was performed by Aarsleff subcontractor NCC Roads A/S Denmark and took
+place in August 2011.
+
+Appendix 19 contains the ‘Completion report Reinstatement of test area’ covering the works performed in
+2013.
+
+
+
+Author                                 Date                                       Rev                    Page
+SJC/JGF                                13.12.2013                                  5                     5/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                             Trial excavation, instrumentation and surveys
+Document number                                                                             GDR-19.0-101
+
+Reinstatement of pile test area was performed by Aarsleff and took place in May 2013.
+
+Stage 2 Backfilling was performed by Aarsleff subcontractor Rohde Nielsen and took place in June 2013.
+
+
+
+
+Author                                Date                                      Rev                      Page
+SJC/JGF                               13.12.2013                                 5                       6/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                               Trial excavation, instrumentation and surveys
+Document number                                                                               GDR-19.0-101
+
+    3. Instrumentation for trial excavation works
+GEO has been subcontracted by Aarsleff (PAA) to perform the installation of the instrumentation for the
+trial excavation works within the scope of Geotechnical Large Scale Testing for the Fehmarnbelt Fixed Link.
+
+The instrumentation included 9 extenso-piezometers with top-assemblies, 12 surface targets, the fifth
+multi-beam benchmark and the deployment of the logging station. The instrumentation of the trial
+excavation pit has been carried out during September and November 2010.
+
+The installation of the extenso-piezometer strings has been performed by GEO from the jack-up platform
+Jack VI. The installation of the extenso-piezometer top assemblies, surface-targets and the multi-beam
+benchmark no 5, and the deployment of the logging station have been performed from the vessel Mira A
+with diver assistance.
+
+The location and datum of the installed items are reported in the appendix 02 of this report, together with
+the progress of installation works and the activity logs (daily progress reports).
+
+In 2011, the instrumentation was completed by placing the 12th surface target (SB04), mounting
+elongations on top of the 8 surface targets in the phase II excavation, and finally mounting the protection
+covers over the 9 extenso-piezometer top assemblies in the phase I excavation.
+
+Please se Appendix 9 “Instrumentation for Trial Excavation works 2011, data report”.
+
+
+
+
+Author                                 Date                                       Rev                     Page
+SJC/JGF                                13.12.2013                                  5                      7/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                              Trial excavation, instrumentation and surveys
+Document number                                                                              GDR-19.0-101
+
+    4. Multi-beam surveys
+GEO has been subcontracted by Aarsleff (PAA) to perform multi-beam surveys for the trial excavation
+works within the scope of Geotechnical Large Scale Testing for the Fehmarnbelt Fixed Link.
+
+In general terms, the multi-beam surveys have the following three purposes:
+
+•   To provide a measure of quality assurance of the Contractor’s excavation profile and progress
+    during the work. This will document the appropriate sequence of excavation and will also be
+    used as a check on actual volumes excavation.
+•   To provide an assessment of the accumulation of sea-bed debris and siltation in the base of the
+    excavation during the winter months.
+•   Monitoring of excavation side slope profiles to provide indication of slope instability and failure.
+
+
+In order to facilitate an accurate and unambiguous reference for the subsequent multi-beam surveys and
+indeed for the Fehmarnbelt Fixed Link Geotechnical Large Scale Testing project, an initial multi-beam
+survey was performed in August 2010. Subsequently, on 06 September 2010 a second multi-beam survey
+and on 29 September a third survey was performed. The fourth multi-beam survey was omitted, and finally
+the fifth multi-beam survey was performed 13-14 October.
+
+The multi-beam surveys 2010 were carried out as follows:
+
+    1. Following establishment of benchmark location prior to the commencement of Phase 1 Excavation
+
+    2. On completion of Phase 1 Excavation prior to installation of extenso-piezometers
+
+    3. On completion of Phase 1 Excavation after installation of extenso-piezometers
+
+    4. Omitted (Following excavation to -19m DVR90 in Phase 2 excavation)
+
+    5. Following completion of Phase 2 excavation
+
+The multi-beam survey reports are enclosed as appendices nos. 3 to 7.
+
+In 2011, 5 more multi-beam surveys were performed (MbS 6 – 10).
+
+The multi-beam surveys 2011 were carried out as follows:
+
+    1. Prior to the commencement of works at trial excavation area (MbS 1/2011 performed 2011-05-04)
+
+    2. Following removal of any sediment build up at the base of the trial excavation phases I and II areas
+       (MbS 2/2011 performed 2011-05-29)
+
+    3. Following completion of phase III excavation (MbS 3/2011 performed 2011-06-08)
+
+
+
+Author                                 Date                                      Rev                    Page
+SJC/JGF                                13.12.2013                                 5                      8/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                             Trial excavation, instrumentation and surveys
+Document number                                                                             GDR-19.0-101
+
+    4. Following Plate Load Testing and removal of Plate Load equipment (MbS 4/2011 performed 2011-
+       08-20)
+
+    5. Following stage 1 backfilling of excavation (MbS 5/2011 performed 2011-09-01)
+
+The multi-beam survey reports of 2011 are appended in appendices app. 10 – 14.
+
+In 2012, 2 more multi-beam surveys were performed (MbS 11 and 12).
+
+The multi-beam surveys 2012 were carried out as follows:
+
+    1. Prior to the commencement of works at trial excavation area (MbS 1/2012 performed 2012-06-20)
+
+    2. Following completion of all works at trial excavation area scheduled for 2012
+       (MbS 2/2012 performed 2012-11-14)
+
+The multi-beam survey reports of 2012 are appended in appendices app. 15 and 16.
+
+In 2013, 3 more multi-beam surveys were performed (MbS 13, 14 and 15). The surveys were performed by
+Dansurvey.
+
+The multi-beam surveys 2013 were carried out as follows:
+
+    1. Prior to the commencement of works at trial excavation area (MbS 1/2013 performed 2013-05-01)
+
+    2. Following stage 2 backfilling of excavation (MbS 2/2013 performed 2011-06-18)
+
+    3. Following completion of all works at trial excavation area. (MbS 3/2013 performed 2012-10-16)
+
+The multi-beam survey reports of 2013 are appended in appendices app. 17, 18 and 20.
+
+
+
+
+Author                                Date                                       Rev                   Page
+SJC/JGF                               13.12.2013                                 5                     9/9
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title               Trial excavation, including instrumentation and multibeam surveys etc.
+Document number                                                                      GDR-19.0-101
+
+
+
+
+                        FEHMARNBELT FIXED LINK
+               GEOTECHNICAL LARGE SCALE TESTING
+
+
+         TRIAL EXCAVATION, INCLUDING INSTRUMENTATION
+                    AND MULTIBEAM SURVEYS ETC.
+
+
+                  GEOTECHNICAL DATA REPORT (GDR)
+                           Doc nr.: GDR-19.0-101
+
+
+
+
+                                       APPENDIX 1
+                           COMPLETION REPORT
+                   TRIAL EXCAVATION WORKS 2010
+
+
+
+
+Author                             Date                                  Rev
+SJC                                05.12.2011                             2
+FEHMARNBELT FIXED LINK
+GEOTECHNICAL LARGE SCALE TESTING
+
+Document title                                  COMPLETION REPORT TRIAL EXCAVATION WORKS 2010
+Document number                                                                2010-SoW_7-PAA
+
+
+
+
+                         FEHMARNBELT FIXED LINK
+               GEOTECHNICAL LARGE SCALE TESTING
+
+
+                           COMPLETION REPORT
+                      TRIAL EXCAVATION WORKS 2010
+
+
+                         Doc nr.: 2010-SoW_7-PAA
+
+
+
+
+ Issue date   Revision             Description              Prepared   Reviewed   Approved
+ 06.12.2010       0                   Draft                   AJJ         SJC        JAH
+ 16.03.2011       1      Comments from RA included            SJC        KER         JAH
+ 05.12.2011       2       Illustration texts corrected        SJC        KER         JAH
+
+
+
+
+Author                             Date                                 Rev                  Page
+SJC                                05.12.2011                            2                 1 / 21
+

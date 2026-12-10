@@ -1,0 +1,470 @@
+Appendix GDR 00.1-001-D
+January 2014
+
+
+
+
+Geotechnical Properties
+for Clays of Palaeogene
+Origin
+Geotechnical Properties for Clays of Palaeogene
+Origin
+
+
+
+January 2014
+Appendix GDR 00.1-001-D
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+Prepared by
+
+Rambøll Arup Joint Venture
+c/o
+Rambøll Danmark A/S
+Hannemanns Allé 53
+DK-2300 Copenhagen S
+Danmark
+
+Phone +45 51611000
+Rambøll Arup Joint Venture
+Danish reg. no: CVR-NR 31749077
+Member of FRI
+
+This report appendix is based on the geological/geotechnical knowledge gathered and
+evaluated by Femern A/S until January 2014.
+
+
+
+
+              NLSM, CH,
+Prepared                    2014-01-31
+              GLH, KSK
+Checked       CH, NLSM      2014-01-31
+Approved      JRF           2014-01-31
+
+
+
+
+                                           2
+Table of Contents
+
+
+1       Introduction....................................................................................................... 7
+
+2       Classification Properties ................................................................................... 9
+2.1     General .............................................................................................................. 9
+2.2     Water Content and Unit Weight ....................................................................... 9
+2.3     Specific Gravity of Solids and Void Ratio ....................................................... 9
+2.4     Consistency Limits ......................................................................................... 10
+2.5     Grain Size Analyses ........................................................................................ 11
+2.6     Content of CaCO3 and Organic Matter ........................................................... 11
+2.7     Conclusions .................................................................................................... 11
+
+3       CPTU .............................................................................................................. 14
+3.1     Introduction..................................................................................................... 14
+3.2     Cone Resistance .............................................................................................. 14
+3.2.1   Introduction..................................................................................................... 14
+3.2.2   CPTUs for In-situ Conditions ......................................................................... 14
+3.2.3   CPTUs within the Trial Excavation ................................................................ 17
+3.3     Conclusions .................................................................................................... 18
+
+4       Stress and Stress History ................................................................................ 19
+4.1     General ............................................................................................................ 19
+4.2     In-situ Vertical Effective Stress, σ'v0 .............................................................. 19
+4.3     Pre-consolidation Pressure, σ'pc ...................................................................... 19
+4.3.1   Introduction..................................................................................................... 19
+4.3.2   Principal Evaluation of the Methods Requested ............................................. 20
+4.4     Over-consolidation Ratio, OCR ..................................................................... 22
+4.4.1   Røsnæs Clay ................................................................................................... 22
+4.4.2   Ølst Clay, Holmehus Clay and Floes of the Same ......................................... 24
+4.4.3   Lack of Memory ............................................................................................. 24
+4.5     Sample Disturbance ........................................................................................ 27
+4.5.1   Introduction..................................................................................................... 27
+4.5.2   Homogeneous Soil .......................................................................................... 28
+4.6     Earth Pressure at Rest, K0 ............................................................................... 29
+4.7     Conclusions .................................................................................................... 30
+
+5       Consolidation Properties................................................................................. 32
+5.1     General ............................................................................................................ 32
+5.2     Measurements Performed ............................................................................... 33
+5.2.1   Constrained Oedometer Modulus (loading) ................................................... 33
+5.2.2   Constrained Oedometer Modulus (unloading) ............................................... 34
+5.2.3   Coefficient of Consolidation (loading/unloading) .......................................... 36
+5.2.4   Compression Ratio (loading) .......................................................................... 37
+5.2.5   Creep Properties (loading) .............................................................................. 38
+5.2.6   Secondary Swell Properties (unloading) ........................................................ 42
+5.2.7   Permeability .................................................................................................... 42
+
+
+
+                                                         3
+5.3     Conclusions .................................................................................................... 42
+
+6       Static Shear Strength....................................................................................... 44
+6.1     Introduction..................................................................................................... 44
+6.2     Undrained Shear Strength, In-situ Stress ........................................................ 44
+6.2.1   Introduction..................................................................................................... 44
+6.2.2   CAUc .............................................................................................................. 45
+6.2.3   DSSst ............................................................................................................... 46
+6.2.4   UU................................................................................................................... 46
+6.3     Undrained Shear Strength, SHANSEP ........................................................... 47
+6.4     Undrained Shear Strength, Stresses Lower than In-situ ................................. 48
+6.5     Effective Shear Strength, In-situ..................................................................... 49
+6.6     Anisotropy Factors.......................................................................................... 52
+6.7     Rate Effect ...................................................................................................... 53
+6.8     Conclusions .................................................................................................... 54
+
+7       Small Strain Stiffness and Damping ............................................................... 57
+7.1     Introduction..................................................................................................... 57
+7.2     Small Strain Stiffness ..................................................................................... 57
+7.3     Damping Ratios .............................................................................................. 62
+7.4     Conclusions .................................................................................................... 62
+
+8       Cyclic undrained Shear Strength .................................................................... 63
+8.1     Introduction..................................................................................................... 63
+8.2     Cyclic Undrained DSS Shear Strength, ’v < ’v0 ......................................... 63
+8.3     Cyclic Undrained DSS Shear Strength, ’v = ’v0 ......................................... 64
+8.3.1   Introduction..................................................................................................... 64
+8.3.2   Røsnæs Clay, Folded ...................................................................................... 64
+8.3.3   Ølst Clay, Folded ............................................................................................ 65
+8.3.4   Holmehus Clay, Folded/Intact ........................................................................ 66
+8.4     Conclusions .................................................................................................... 67
+
+9       References....................................................................................................... 69
+
+
+
+
+                                                         4
+List of Enclosures
+D-2.01   w versus depth for unclassified, floe of, folded and intact Palaeogene Røsnæs
+         clay
+D-2.02   w, wP, wL and IP versus depth for unclassified Palaeogene Røsnæs clay
+D-2.03   w, wP, wL and IP versus depth for floe of Palaeogene Røsnæs clay
+D-2.04   w, wP, wL and IP versus depth for folded Palaeogene Røsnæs clay
+D-2.05   w, wP, wL and IP versus depth for intact Palaeogene Røsnæs clay
+D-2.06   IL versus depth for unclassified, floe of, folded and intact Palaeogene Røsnæs
+         clay
+D-2.07    versus depth for unclassified, floe of, folded and intact Palaeogene Røsnæs
+         clay
+D-2.08   e versus depth for unclassified, floe of, folded and intact Palaeogene Røsnæs
+         clay
+D-2.09   Clay content versus depth for unclassified, floe of, folded and intact Palaeo-
+         gene Røsnæs clay
+D-2.10   w versus depth for unclassified, folded and intact Palaeogene Ølst clay
+D-2.11   w, wP, wL and IP versus depth for unclassified, folded and intact Palaeogene
+         Ølst clay
+D-2.12   IL versus depth for unclassified, folded and intact Palaeogene Ølst clay
+D-2.13    versus depth for unclassified, folded and intact Palaeogene Ølst clay
+D-2.14   e versus depth for unclassified, folded and intact Palaeogene Ølst clay
+D-2.15   Clay content versus depth for unclassified, folded and intact Palaeogene Ølst
+         clay
+D-2.16   w versus depth for unclassified, folded and intact Palaeogene Holmehus clay
+D-2.17   w, wP, wL and IP versus depth for unclassified, folded and intact Palaeogene
+         Holmehus clay
+D-2.18   IL versus depth for unclassified, folded and intact Palaeogene Holmehus clay
+D-2.19    versus depth for unclassified, folded and intact Palaeogene Holmehus clay
+D-2.20   e versus depth for unclassified, folded and intact Palaeogene Holmehus clay
+D-2.21   Clay content versus depth for unclassified, folded and intact Palaeogene Hol-
+         mehus clay
+D-2.22   Ip versus Clay T with clay activities for clay of Palaeogene origin
+
+D-4.01   Summary table of Oedometer tests applied for identifying the pre-consolida-
+         tion pressure
+
+D-5.01   Summary table of Oedometer tests applied for identifying the compression ra-
+         tio in unloading
+D-5.02   Summary table of Oedometer tests applied for identifying the coefficient of
+         consolidation
+
+
+
+
+                                         5
+D-6.01   Summary table of CAUc tests consolidated for an estimated in-situ stress
+         state
+D-6.02   Summary table of static DSS-tests targeted for identifying Nkt
+D-6.03   Summary table of UU-tests performed
+D-6.04   Summary table of CAUc tests consolidated in line with a SHANSEP ap-
+         proach
+D-6.05   Summary table of static DSS-tests targeted for modelling the effect of unload-
+         ing
+D-6.06   Summary table of static CAD-tests targeted for estimating effective shear
+         strength properties
+D-6.07   Summary table of CAUe tests consolidated for an estimated in-situ stress
+         state
+D-6.08   Summary table of static DSS-tests targeted for identifying rate effects
+
+D-7.01   Summary of small strain stiffness values (Gmax) determined by bender ele-
+         ment and resonant column testing
+D-7.02   Gmax and Gmax/qnet by borehole and Palaeogene unit using Gmax derived from
+         bender element and resonant column testing
+D-7.03   G0 and G0/qnet by borehole and Palaeogene unit using G0 derived from down-
+         hole vsp logging derived from
+
+
+
+
+                                         6
+1       Introduction
+The clays of Palaeogene origin have been divided into:
+ The Røsnæs Clay Formation, identified as an intact deposit, a folded deposit and as
+   floes.
+ The Ølst Clay Formation, identified as intact and folded deposits.
+ The Holmehus Formation, identified as an intact deposit and a deposit in borehole
+   10.A.058, where the Holmehus clay is classified as folded/intact.
+
+Additionally a few samples of Palaeogene Lillebælt Clay and Æbelø Clay have been in-
+vestigated.
+
+The geotechnical properties of these deposits have been investigated through:
+ Classification testing by Fugro of samples extracted from the A-boreholes (/1/ and
+   /2/).
+ In-situ testing (CPTU) by Fugro in the B-boreholes (/1/ and /2/).
+ Classification testing by GEO of selected samples extracted from the A-boreholes for
+   advanced laboratory testing (/3/).
+ Advanced geotechnical laboratory testing by GEO of selected samples extracted from
+   the A-boreholes (/3/).
+ Large Scale Testing offshore in folded Røsnæs Clay as presented in /18/ and summa-
+   rised in Appendix G:
+       o A 10 m deep offshore excavation from the original seabed at approximately
+           10 m water depth. The footprint area of the base of the excavation covers an
+           area of 30 m by 70 m.
+       o Plate load testing, block sampling and CPTUs within the excavation. CPTUs
+           were performed at different stages of the work within the trial excavation to
+           follow the soil response as a consequence of unloading.
+       o Selected laboratory testing on soil specimens extracted from block samples.
+       o Monitoring of heave and excess pore pressures below the base of the excava-
+           tion.
+       o Pile load and anchor load testing from original undisturbed seabed but close to
+           the location of the test excavation.
+
+Additionally geophysical borehole logging has been performed by Rambøll Arup JV
+(RA).
+
+During the laboratory testing programme the stress states applied has been defined by
+RA. The laboratory testing programme was carried out to cover a loading and an
+unloading scenario:
+ If the clays of Palaeogene origin are loaded, the mean effective stress will increase
+   but due to a slowly draining process, the increase of the effective stresses may only be
+   marginal at the time for a possible design load. The undrained shear strength, as
+   found in-situ, has therefore been identified.
+
+
+
+
+                                            7
+   If the clay is unloaded, the effective stresses decrease with time, but the effective
+    stress state in the soil may be fully developed within the lifetime of the structure, and
+    the undrained shear strength, as found for effective stresses lower than the in-situ lev-
+    el, has therefore been studied.
+
+The undrained shear strength testing has been supplemented with testing to identify de-
+formation properties of the soil during loading and unloading and to clarify effective
+shear strength properties.
+
+The geotechnical background material and data are available within Femern's Geo In-
+formation System, /16/.
+
+For abbreviations and definitions not separately defined in the present appendix, refe-
+rence is made to Femern's Geo Nomenclature /17/.
+
+The geotechnical properties are elaborated in the succeeding sections. All depths speci-
+fied refer to top of borehole with depth increasing downwards.
+
+This appendix presents the overall derivation of laboratory data and field measurements.
+This overall derivation may deviate from the earlier evaluation of laboratory test results
+as presented in /3/. In case of conflict between the two different documents, the interpre-
+tation of this Appendix D precedes.
+
+The Palaeogene clays have previously been loaded by ice and younger deposits which
+later were removed by erosion so the expected behaviour of the soil should reflect a
+heavily over-consolidated soil with a pre-consolidation pressure of approximately 4 MPa.
+The laboratory and field measurements unambiguously show that the stress history can
+only be partly remembered, and the overall geotechnical behaviour of the clays of Palaeo-
+gene origin may be characterised by:
+     The content of smectite in the clays of Palaeogene origin implies that the soil ex-
+        pands when unloaded and is allowed to absorb water.
+     As the soil volume increases during unloading (caused by e.g. melting ice), the
+        void ratio increases and the apparent pre-consolidation pressure is reduced. This is
+        seen on reloading stress paths during oedometer testing where the apparent pre-
+        consolidation pressure ´pc is identified for an axial stress significantly smaller
+        than the maximum axial stress from a former load step within the same test.
+     The soil therefore has a moderate memory but repeated unloading-reloading loops
+        are more or less identical in a stress strain plot.
+     Following these tendencies, the in-situ state of the Palaeogene clay reflects an
+        unloaded soil, that, when reloaded, behaves as a moderately over-consolidated
+        clay with an apparent over-consolidation ratio of approximately two to five. When
+        the soil is unloaded in 1D from the in-situ state, it will reach a new state when
+        fully swelled. The fully swelled state reflects the in-situ state of a similar sample
+        having the same effective overburden pressure as the unloaded sample.
+
+
+
+
+                                              8
+2        Classification Properties
+2.1      General
+Selected classification parameters of the Palaeogene deposits are outlined in the subsec-
+tions below. Plots of the classification parameters for clays from each formation can be
+seen in the Enclosures D-2.01 through D-2.22. For the deposits from each formation en-
+countered, the mean value, the standard deviation and the number of data available are
+summarised in Section 2.7.
+
+A limited number of classification tests have been performed on specimens obtained from
+block samples (folded Røsnæs Clay) as reported in /3/ together with supplementary oedo-
+meter tests for evaluating the swelling ratio on Ølst and Holmehus Formations. The cor-
+responding test results have not been included in this section as they do not deviate from
+the main trend identified in all the previous measurements.
+
+After the completion of the main Boring Campaign, a total of 20 A-boreholes for the in-
+tended production site, /20/ and /21/, were initiated together with 8 B-boreholes along the
+alignment (Lolland-Fehmarn), /22/. Approximately 20 m of samples of the Palaeogene
+clay was extracted within these boreholes. Classification properties from these 20 m have
+not been included in this Section.
+
+2.2      Water Content and Unit Weight
+The average value of the water content of the clay from all the Palaeogene formations is
+in the range of 30-45 %, see Enclosures D-2.01, D-2.10 and D-2.16. The intact clays from
+the Røsnæs and Holmehus formations are found to be in the lower end, whereas the Ølst
+clay is found to be in the upper end. For the same formations, the average water content is
+approximately 5 % higher for the folded part and for the floes than for the intact part. The
+water content for the intact Røsnæs clay appears to be constant with depth, whereas it de-
+creases slightly with depth for the folded part of the Røsnæs formation; especially in the
+upper 15-20 m as seen from Enclosure D-2.01. In the transition zone between intact and
+folded/floes, the water content appears to be located on the same trend line.
+
+The colour-code shown on Enclosure D-2.01 reflects four units: Intact, folded, floes and
+unclassified. The unit “unclassified” refers to deposits that have not been grouped with
+one of the first three units.
+
+The saturated total unit weight for the deposits from all formations is in the range 18-20
+kN/m3 with the lowest values for the Ølst clay and the highest values for the intact
+Holmehus clay, see Enclosures D-2.07, D-2.13 and D-2.19.
+
+2.3      Specific Gravity of Solids and Void Ratio
+The specific gravity of solids ranges between 2.7 and 2.8 for the Røsnæs clay, the Ølst
+clay and the Holmehus clay. Differences between the folded and the intact part of the for-
+mations have not been identified.
+
+The average void ratio for the Palaeogene clays is in the range 0.87-1.20, see Enclosures
+D-2.08, D-2.14 and D-2.20. The lowest value is found for the intact Røsnæs clay whereas
+
+
+
+                                             9
+the folded part and the floes have a higher void ratio. For Ølst clay it is the opposite. For
+boreholes with clays of Palaeogene origin from the top of the borehole, the void ratio de-
+creases from seabed level to approximately 15 m depth. Values up to 1.5 and even higher
+have been found in this surficial part.
+
+2.4      Consistency Limits
+Figure 2-1 shows that the majority of the clays of Palaeogene origin are characterised as
+very high plasticity clay. The plasticity index is approximately 80-120 % except for
+Æbelø clay and Lillebælt clay, where values of 35 % and 60 % have been found, respec-
+tively. For the intact Røsnæs/Holmehus clays, the plasticity index is surprisingly approxi-
+mately 20 % lower than for the folded part or the floes. Such a difference is not seen for
+the Ølst clay. Using borehole 09.A.002 as a reference, the plasticity index starts to de-
+crease approximately 10 m below the boundary between folded and intact clay. This ob-
+servation is unexpected, and no explanation has been found for this behaviour.
+
+The distribution of data in Figure 2-1 is not parallel with the A-line. As seen from the
+summary table in Section 2.7, the variation in the plastic limit is small, whereas the liquid
+limit carries a significant scatter. A straight line through the data therefore intersects the
+x-axis at a value being the average plastic limit and has an inclination reflecting the varia-
+tion in the liquid limit.
+
+
+
+
+Figure 2-1    Plasticity chart for the clays of Palaeogene origin
+
+Consistency limits are shown on Enclosures D-2.02 through D-2.05, D-2.11 and D-2.17.
+
+
+
+
+                                                 10
+2.5      Grain Size Analyses
+The clay content for the Palaeogene formations are in the range 30-85 % with the lowest
+value for the Æbelø clay and the highest values for the Røsnæs clay, where the mean va-
+lue for the intact deposit is slightly lower than for the folded deposit.
+
+2.6      Content of CaCO3 and Organic Matter
+As indicated by Figure 2-2, there seems to be no clear correlation between the plasticity
+index and the carbonate content. Such a correlation may exist, but apparently not for the
+reasonably low values of CaCO3, generally not exceeding 5 %. Plotting of the contents of
+Smectite versus plasticity index is included in /3/.
+
+Measurements of the loss of ignition have not been included in /3/. Following the stand-
+ard for this test type strictly may imply that crystalline bound water may evaporate indi-
+cating a higher organic content than believed to be representative for the clays of Palaeo-
+gene origin. Reference /1/, Section C, contain results of the organic content measured by
+different methods. It appears that the organic content is between 0.5 and 1.5 % but this is
+based on a very limited number of tests. A higher organic content should be expected in
+the Ølst clay than in the other Palaeogene clays.
+
+
+
+
+Figure 2-2   Plasticity versus carbonate content
+
+2.7      Conclusions
+An overview of the classification properties for the important Palaeogene deposits,
+Røsnæs, Ølst and Holmehus clay can be seen in Tables 2-1 and 2-2.
+
+
+
+                                               11
+Table 2-1       Classification properties for the intact clay units. Mean value, standard deviation and
+                number of data specified
+
+                                                    Røsnæs            Ølst        Holmehus
+
+                                                   32.5 %          41.6 %          32.5 %
+
+         Water content, w                           2.7 %           6.9 %           0.9 %
+
+                                           N           254            72               4
+
+                                                 18.9 kN/m3      18.2 kN/m3      19.7 kN/m3
+
+         Total saturated unit weight,           0.9 kN/m3       0.9 kN/m3       2.4 kN/m3
+
+                                           N           277            69               4
+
+                                                   31.7 %          40.6 %          30.5 %
+
+         Plastic limit, wP                          3.3 %           8.0 %           0.7 %
+
+                                           N           72             18               2
+
+                                                   114 %           154 %           117 %
+
+         Liquid limit, wL                          22.2 %          20.4 %           0.7 %
+
+                                           N           72             18               2
+
+                                                   82.0 %          113 %           86.0 %
+
+         Plasticity index, IP                      21.0 %          24.2 %           1.4 %
+
+                                           N           72             18               2
+   Arithmetical mean value
+    Standard deviation
+N:    Number of data
+
+
+
+
+                                                  12
+

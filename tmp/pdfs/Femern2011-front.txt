@@ -1,0 +1,500 @@
+GDR 18.0-002
+March 2011
+
+Advanced Laboratory Testing
+
+
+Laboratory Procedures
+Fehmarnbelt Fixed Link
+Advanced Laboratory Testing
+Laboratory Procedures
+
+
+GEO project no 32599
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31
+Prepared for                                            Prepared by
+Femern A/S                                              Helle Foged Christensen,
+Vester Søgade 10                                        +45 4520 4201, hfc@geo.dk
+DK-1601 Copenhagen V
+                                                        Checked by
+                                                        Mette Hesthaven, B.Sc
+
+
+                                                        Approved by
+                                                        Per Bjerregaard Hansen, M.Sc.
+
+
+
+
+Contents
+
+1   Introduction ........................................................................................... 4
+2   Collection, transport and storage of samples............................................... 5
+     2.1 Collection, transport and storage of cores and tube samples ................. 5
+3   Sample selection .................................................................................... 6
+     3.1 X-ray radiography........................................................................... 6
+     3.2 Opening, taking out samples and sealing ........................................... 6
+4   Classification and chemical testing ............................................................ 6
+     4.1 Classification and chemical testing .................................................... 6
+     4.2 Determination of pore water chemistry .............................................. 7
+     4.3 XRD analysis on clay samples ........................................................... 7
+5   Advanced laboratory tests........................................................................ 8
+     5.1 Specimen preparation, soil ............................................................... 8
+     5.2 Specimen preparation, chalk ............................................................ 8
+     5.3 Test set-ups and correction for self deflection ..................................... 8
+     5.4 Data files and data formats .............................................................. 8
+     5.5 Incremental loading (IL) oedometer and swell test .............................. 8
+     5.6 Constant rate of strain/constant pore pressure ratio oedometer test ...... 9
+     5.7 Incremental loading (IL K0) oedometer testing ................................... 9
+     5.8 Direct simple shear (DSS) testing, static ...........................................10
+     5.9 Direct simple shear (DSScy) testing, cyclic ........................................10
+     5.10 Unconsolidated Undrained (UU) triaxial tests .....................................11
+     5.11 Triaxial testing on soil, static ...........................................................11
+     5.12 Triaxial testing on soil, cyclic ...........................................................13
+     5.13 UCS and Brazil testing of chalk ........................................................13
+     5.14 Triaxial testing on chalk..................................................................13
+     5.15 Resonant column testing ................................................................13
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                                          2/14
+Enclosures
+GDR02-01       List of procedures
+GDR02-02       List of compliance documents
+
+
+Appendices
+GDR02-A        Procedures, GEO (on paper)
+GDR02-B        Procedures, Deltares (on paper)
+GDR02-C        Procedures, NGI (paper)
+GDR02-D        Stress states to be applied on soil specimens (on paper, by RA)
+GDR02-E        Technical note on DSS tests, Evaluation of trial tests (on paper, by NGI)
+GDR02-F        Data formats (on paper)
+GDR02-G        Compliance documents, GEO (on data DVD)
+GDR02-H        Compliance documents, Deltares (on data DVD)
+GDR02-I        Compliance documents, NGI (on data DVD)
+GDR02-J        Compliance documents, Fugro Houston (on data DVD)
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                     3/14
+1 Introduction
+
+The overall scope of the advanced laboratory testing shall yield the basis of assessing the
+derived geotechnical parameters (measured, corrected, correlated) for the design and
+construction of the Fehmarnbelt Fixed Link.
+
+
+This report is part of a series of 7 reports, concerning advanced laboratory testing.
+
+
+The details and results of the advanced laboratory work carried out for the Fehmarnbelt
+Fixed Link is documented in 7 Geotechnical Data Reports (GDR’s). These reports com-
+prise:
+        GDR 18.0-002, Advanced Laboratory Testing, Laboratory Procedures
+        GDR 18.0-003, Advanced Laboratory Testing, Postglacial and Lateglacial Deposits
+        GDR 18.0-004, Advanced Laboratory Testing, Glacial Deposits
+        GDR 18.0-005, Advanced Laboratory Testing, Clays of Palaeogene Origin
+        GDR 18.0-006, Advanced Laboratory Testing, Cretaceous Chalk
+        GDR 18.0-007, Advanced Laboratory Testing, Fehmarnsund and Lillebælt
+        GDR 18.0-008, Advanced Laboratory Testing, UCS-testing on cement stabilized
+         soil
+
+
+Each of the reports GDR 18.0-003 through GDR 18.0-008 details all laboratory tests car-
+ried out, including test results and radiographs.
+
+
+The advanced laboratory testing has been carried out at the following facilities, as stated
+in the individual test sheets, cf. ref. /2/:
+        GEO’s laboratory facilities at GEO’s main office, Maglebjergvej 1, DK-2800 Lyng-
+         by, Denmark;
+        Deltares’ laboratory facilities at Stieltjesweg, 2, 2628, Delft, Holland;
+        GEUS’s facilities at Øster Voldgade 10, DK-1350 Copenhagen, Denmark;
+        DTU’s facilities at Miljoevej, Building 113, DK-2800 Lyngby, Denmark;
+        NGI’s facilities at Ullevaal Hageby, N-0806 Oslo, Norway;
+        Fugro Consultants, Inc., 6100 Hillcroft, Houston, Texas 77081
+
+
+Table 1.1 provides an overview of which tests have been carried out at the various la-
+boratories.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                      4/14
+Table 1.1 Overview of testing carried out at various laboratory facilities
+
+Laboratory facility                    Test type carried out
+
+
+GEO                                    Classification tests
+Denmark                                Incremental loading oedometer tests
+                                       CRS oedometer tests
+                                       CPR oedometer tests
+                                       Static triaxial tests
+                                       Permeability tests
+                                       UU tests
+                                       Classification tests (chalk)
+                                       UCS tests
+                                       Brazil tests
+                                       Incremental loading tests (chalk)
+                                       Triaxial tests (chalk)
+                                       Cement stabilized UCS tests
+Deltares                               CRS oedometer tests
+Holland                                Static triaxial tests
+                                       Cyclic triaxial tests
+                                       DSS tests (static)
+                                       DSS tests (cyclic)
+GEUS                                   X-ray radiography
+Denmark                                Pore water chemistry
+Technical University of Den-           X-ray Diffraction
+mark (DTU)
+Denmark
+Fugro Consultants                      Cyclic triaxial tests
+USA                                    DSS tests (static)
+                                       DSS tests (cyclic)
+
+In the following, the laboratory procedures (cf. overview given in Enclosure GDR02-01)
+for the production testing are found. Prior to the production phase, a pilot phase was
+carried out, in order to clarify certain issues related to testing methods and equipment.
+
+
+
+2 Collection, transport and storage of samples
+2.1 Collection, transport and storage of cores and tube samples
+Collection, transport and storage of cores and tube sample are described in the proce-
+dure FEH-01-01-00 (GEO) and 300-P-X1-FB-02 (Deltares). The objective of this proce-
+dure is to give guidelines for collection, transport and storage of soil and rock (chalk)
+samples.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                     5/14
+The procedure describes how cores and tube samples are transported by cold store
+reefer from the drilling contractor to GEO’s laboratory, and how samples are transported
+from GEO to the subcontractors. The method described aims at preserving the right
+temperature (about 7 ˚C) during transport, and to make sure that samples are not sub-
+jected to shocks and vibrations during transport.
+
+
+
+3 Sample selection
+3.1 X-ray radiography
+X-ray radiography is described in the procedure FEH-02-01-00 (GEO). The objective of
+this procedure is to give guidelines for X-ray radiography of soil and chalk specimens
+prior to the actual tests. X-ray photography of samples, prior to extrusion from sample
+tube or removal of protective covering around core samples, is used to assist specimen
+selection. The overall procedure for carrying out X-ray radiography complies with ASTM
+D4452-06.
+
+
+The objective of the X-ray radiography is to confirm the suitability of the sample for the
+test assigned and avoid abortive testing of samples that contain natural variations and/or
+inclusions that would result in non-representative test results. This is particularly impor-
+tant when relatively small specimens are needed (e.g. for oedometer and DSS tests
+where specimen height of the order of 20 mm may be required) and the inclusion of vo-
+ids, organic material, shells, fissures and/or shear zones would have a significant impact
+on material behavior.
+
+
+3.2 Opening, taking out samples and sealing
+The procedure for opening, taking out samples and sealing is described in the procedure
+FEH-02-02-00 (GEO). The objective of this procedure is to give guidelines for opening,
+taking out samples for testing and repacking and sealing the cores.
+
+
+The objective of the procedure is to make sure that handling of the samples does not
+cause unnecessary sample disturbance. Further, it is described how to take out a sample
+without opening the entire core, how to divide a core in order to send samples to two
+different laboratories, and how samples and subsamples are registered in a purpose
+made database.
+
+
+
+4 Classification and chemical testing
+4.1 Classification and chemical testing
+Classification and chemical testing is described in procedure FEH-03-01-00 (GEO). The
+objective of this procedure is to give a list of standards, according to which the classifica-
+tion and chemical testing must be carried out.
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                     6/14
+4.2 Determination of pore water chemistry
+The determination of pore water chemistry is described in procedure FEH-03-02-00
+(GEO). The objective of this procedure is to give guidelines for extraction of pore water
+for chemical analysis from cores of sub seafloor deposits below the Fehmarnbelt. The
+extraction may be obtained either by squeezing or by leaching. Squeezing is the pre-
+ferred technique due to potential dissolution of the more soluble minerals during leach-
+ing. However, in case of low water content leaching may be the only way to obtain in-
+formation on the pore water chemistry.
+
+
+The objective of the determination of the pore water chemistry is to be able to prepare
+artificial pore water with approximately the same chemical composition as the pore water
+within the undisturbed sample. The artificial pore water is used in testing, for saturation
+of samples, filters etc. and for chamber fluid in the triaxial cell. Appropriate samples of
+pore water were provided by GEO to the sub-consultants.
+
+
+Table 4.1: Composition of water chemistry for advanced laboratory testing
+Designation         pH          Cl         SO4         Na           K         Mg        Ca
+                    [-]      [mg/l]      [mg/l]     [mg/l]      [mg/l]      [mg/l]     [mg/l]
+    PC01            8.0        7100        390        4287         33         139       183
+    PC02            7.4       13500        545        8030         82         235       405
+    PC03            8.1       20693        933       12010        119         445       740
+    Till01          7.5       14060        122        6420         65         447       1515
+    CH01            7.2       20300        460       10800         84         537       1100
+Fehmarnbelt         7.7       10020       1217        5224        205         700       258
+  sea water         7.7       10020       1450        6244        243         831       300
+
+
+The designated types of water chemistry in Table 4.1 have been used as follows:
+
+
+       PC01                  for testing clays of Palaeogene origin extracted from onshore
+                              borings;
+       PC02                  for testing clays of Palaeogene origin extracted from offshore
+                              borings;
+       PC03                  introduced at an early stage of the project, but not being
+                              used for advanced laboratory testing
+       Till01                for testing of Postglacial, Lateglacial and Glacial deposits
+       CH01                  for Cretaceous chalk
+
+
+
+4.3 XRD analysis on clay samples
+The x-ray diffraction (XRD) analysis is described in procedure FEH-03-03-00 (GEO). The
+objective of the XRD analysis is to identify clay minerals. The procedure details the re-
+quired steps for XRD analysis on clay samples, including sample preparation, mineral
+identification and semi-quantification of clay minerals.
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                        7/14
+5 Advanced laboratory tests
+5.1 Specimen preparation, soil
+Specimen preparation of soil samples is described in the procedures FEH-04-01-00
+(GEO) and 300-P-X1-FB-03 (Deltares). The latter also covers preparation of 1:2 diame-
+ter height ratio specimens for cyclic triaxial testing at Deltares. The preparation methods
+used in the two laboratories are similar, but some of the equipment and tools used are
+slightly different. The objective of this procedure is to give guidelines for soil specimen
+preparation. The sample preparation covers all advanced testing specimens. Soil types
+include clay, silt and clay till.
+
+
+Preparation of the specimens for Resonant Column testing follows a special procedure.
+This procedure is included in the procedure for Resonant Column testing, 20092008-00-
+4-TN (NGI).
+
+
+5.2 Specimen preparation, chalk
+Specimen preparation of chalk samples is described in procedure FEH-04-02-00 (GEO).
+The objective of this procedure is to provide guidelines for specimen preparation of chalk
+samples. These guidelines apply to all chalk indurations unless otherwise noted.
+
+
+5.3 Test set-ups and correction for self deflection
+Details on the various test set-ups are found in the relevant procedures, cf. overview in
+Enclosure GDR02-01, List of procedures. Before start of the test program, the actual
+self-deflection was measured for all test set-ups. The results of this investigation, to-
+gether with a detailed description of the set-up are found in the relevant compliance
+documents. A list showing an overview of these documents is found in Enclosure GDR02-
+02, List of compliance documents.
+
+
+Calculated data values found in the enclosed data files have been corrected for self def-
+lection, when relevant (as documented in the compliance documents).
+
+
+5.4 Data files and data formats
+During testing, raw data and calculated values (adjusted for self-deflection etc. when
+relevant) are stored in Excel format. The calculated, adjusted values are used for plotting
+the test results found on the final enclosures, provided in pdf-format. An overview of the
+file names used is given in Appendix GDR02-F. Further, a list of the various headers used
+in these files and an explanation of the content are given.
+
+
+5.5 Incremental loading (IL) oedometer and swell test
+Incremental loading oedometer and swell testing are described in procedure FEH-04-03-
+00 (GEO) and complies with ASTM D 2435-04 with exception of section 6.2.3. Section
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                     8/14
+6.2.3 states that the minimum Diameter-to-Height Ratio shall be 2.5. Due to the particle
+sizes in Clay till, GEO uses a Diameter-to-Height Ratio of 2.0, where H=30 mm and
+D=60 mm. For clays of Palaeogene origin GEO uses a Diameter-to-Height Ratio of 3.0,
+where H=20 mm and D=60 mm. The apparatus flexibility (self-deflection) is measured
+for the set-up used, and a correction is made in accordance with section 8 in the stan-
+dard.
+
+
+Incremental loading oedometer testing is carried out using a fixed ring set-up and artifi-
+cial pore water. Specimens from clays of Palaeogene origin are mounted on completely
+dry filters and are saturated at a stress level defined by the client, in order to avoid un-
+controlled swelling. Clay till and other soil type specimens are mounted on surface dry
+filters and are saturated after an initial load step.
+
+
+During the pilot test phase, several specimens of clays of Palaeogene origin exhibited
+swell pressure larger than the estimated effective, vertical in-situ stress. This was found
+to be due to the issue that the horizontal stresses may not have been reconsolidated to a
+level representative for the in-situ conditions, when registering the swell pressure. Thus,
+the specimen is loaded in dry state to a prescribed stress level before saturation.
+
+
+5.6 Constant rate of strain/constant pore pressure ratio oedo-
+    meter test
+Constant rate of strain testing is described in procedures FEH-04-07-01 (GEO) and 300-
+W-C9-FB-01 (Deltares). Testing principles are similar, but the test equipment (load
+frames etc.) are slightly different. The constant rate of strain oedometer test follows
+ASTM D 4186-06, however the oedometer cell has another layout than the example
+shown in the standard. The measured self-deflection is taken into account and sub-
+tracted, cf. section 7.5 in this standard.
+
+
+Similar to the incremental loading (IL) oedometer tests, specimens of clays of Palaeo-
+gene origin are mounted on completely dry filters and are saturated at a stress level
+defined by the client, in order to avoid uncontrolled swelling. For all other soil types, the
+specimen is mounted on surface dry filters and saturated after an initial load step.
+
+
+In addition to the traditional CRS test, a test with a constant pore pressure ratio (CPR) is
+performed. The pore pressure ratio is defined as the increase in pore pressure divided by
+the total axial stress. The CPR test is similar to the CRS test regarding test set-up, instal-
+lation, saturation and establishing of back pressure. CPR testing is only used for clays of
+Palaeogene origin.
+
+
+5.7 Incremental loading (IL K0) oedometer testing
+Incremental loading (IL K0) oedometer testing is described in the procedure 300-W-S1-
+FB-01 (Deltares). This procedure describes the standard procedure for incremental load-
+ing oedometer testing with measurement of the K0 value.
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                     9/14
+5.8 Direct simple shear (DSS) testing, static
+Direct simple shear testing (DSS), static is described in the procedure 300-W-S10-FB-01
+(Deltares).
+
+
+In the pilot phase, it was discussed whether stacked rings or wire reinforced membranes
+provide the best lateral confinement in the consolidation phase. A number of tests were
+carried out using a rubber specimen, in order to quantify this. Lateral confinement was
+supplied by stacked rings, wire reinforced membranes or a steel ring for comparison. NGI
+was asked to give a second opinion on the results, found in Appendix GDR02-E. The find-
+ings were that the stacked ring lateral support system seems to provide a similarly stiff
+lateral confinement as a steel ring.
+
+
+Deltares used the end plates consisting of a porous plate with small pins (cf. compliance
+document, Appendix GDR02-H). A specimen diameter of 63 mm and a height of 20 mm
+were used. At Deltares, testing was carried out using active height control. Further, dif-
+ferent sizes of stacked rings were used in the pilot phase. For production testing, a fixed
+ring size of 63.85 mm has been used.
+
+
+Fugro Houston used a top/bottom cap with a 2 mm “recessed skirt”, which has a skirt
+that extends 2 mm from the top and bottom cap. A specimen diameter of 66 mm and a
+height of 25 mm were used. Fugro Houston used passive height control, as the self-
+deflection of the very stiff system is measured to be limited. A correction for self-
+deflection is made only in the consolidation phase, when the axial displacement exceeds
+0.05% of the specimen height. A double set of latex membranes, with thickness 0.33
+mm each were used. The stacked rings had an inner diameter of 66.84 mm.
+
+
+An overview of the two set-ups used is given in Table 5.1.
+
+
+Table 5.1: Overview of test set-ups used for static DSS testing
+Laboratory        Specimen     Specimen      Membrane         Ring size      End cap type      Height
+                  height       diameter      thickness        Inner di-                        control
+                                                              am.
+Deltares          20 mm        63 mm         0.4 mm           63.85 mm       Porous plate      Active
+                                                                             w. small pins
+Fugro             25 mm        66 mm         2 x 0.33 mm      66.84 mm       Top cap with      Passive/stiff
+Consultants                                                                  2 mm skirt        system
+
+
+
+5.9 Direct simple shear (DSScy) testing, cyclic
+Cyclic direct simple shear testing (DSScy) is described in the procedure 300-W-S10-FB-
+01. For the cyclic tests, a fixed ring size of 63.85 mm was used, together with a 0.4 mm
+membrane. At Deltares, it was attempted to use the end plates with small pins, but
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                          10/14
+these were not able to fix the specimen during the cyclic load. Thus, V-shaped (rippled)
+end plates were used. A specimen diameter of 63 mm and a height of 20 mm were used
+(same dimensions as for the static DSS tests).
+
+
+The V-shaped or waffle caps require a pre-conditioning of the test specimen, as de-
+scribed in the procedure. This in turn seems to lead to more deformation between the
+specimen and the end cap. However, this cannot be accounted for in the compliance
+testing, as the deformation does not take place in the cap itself, but depends upon the
+pre-conditioning and the sample material.
+
+
+Fugro also used flat, waffle caps, very similar to the ones used at Deltares. A specimen
+diameter of 66 mm and a height of 18 mm were used, due to the caps. Fugro used pas-
+sive height control, but otherwise complies with the procedure 300-W-S10-FB-01. A
+double set of latex membranes, with thickness 0.28 mm each were used. The stacked
+rings had an inner diameter of 67.14-67.22 mm (the actual set used is indicated on the
+test enclosures).
+
+
+An overview of the two set-ups used is given in Table 5.2.
+
+
+Table 5.2: Overview of test set-ups used for cyclic DSS testing
+Laboratory      Specimen       Specimen       Membrane          Ring size      End cap type        Height
+                height         diameter       thickness         Inner di-                          control
+                                                                am.
+Deltares        20 mm          63 mm          0.4 mm            63.85 mm       V-shaped            Active
+                                                                               (rippled)
+Fugro           18.1-18.5      66.75 mm       2 x 0.28 mm       67.14 -        Waffle shaped       Passive/stiff
+Consultants     mm                                              67.22 mm       (rippled)           system
+
+
+
+5.10           Unconsolidated Undrained (UU) triaxial tests
+UU tests are carried out following CEN ISO/TS 17892-8. The test equipment used is de-
+scribed in the procedure FEH-04-04-00 (GEO).
+
+
+5.11           Triaxial testing on soil, static
+Triaxial testing of soil, static, is described in the procedures FEH-04-04-00 (GEO) and
+300-W-T1-FB-01 (Deltares). Testing principles are similar, but the test equipment (load
+frames etc.) are slightly different. Both procedures follow CEN ISO/TS 17892:9:2004,
+except for specimen dimensions. A Diameter-to-Height Ratio of 1:1 is used. Further, the
+procedure 300-W-T1-FB-01 (Deltares) also covers the use of bender elements. The Del-
+tares set-up has a facility for measuring local strain at the centre of the test specimen,
+however this facility has not been used in the project.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Laboratory procedures
+Geotechnical Data Report, GDR 18.0-002, 2011-03-31                                         11/14
+

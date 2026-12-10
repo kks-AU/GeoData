@@ -1,0 +1,1094 @@
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+Reported for                                        Reported by
+Fehmarnbelt Fixed Link Project                      Ahmed Awadalkarim
+                                                    +45 4525 1403,
+                                                    ahma@env.dtu.dk
+
+
+                                                    Approved by
+                                                    Ida L. Fabricius
+                                                    +45 4525 2162,
+                                                    ilfa@env.dtu.dk
+
+
+
+
+31 January 2011                        Project no.: 32599 Fehmarnbelt Fixed Link
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010               Page 1 of 7
+
+                                                                       Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+1. Introduction
+
+This report presents data of X-ray diffraction (XRD) analysis of soil samples from
+Fehmarnbelt project that was carried out in the period of 06 October 2009 to 31
+January 2011. A total of 116 soil samples in their natural condition were provided
+by GEO for this purpose. In addition to the lab ID that was provided by GEO, a
+serial number called sample ID was assigned to each soil sample in our lab. The
+analysis has been done according to procedure FEH-03-03-00, Procedure for XRD
+analysis on soil samples.
+
+
+
+
+2. Results
+
+The estimated percentages of the main non-clay and clay minerals are presented in
+tables 1 and 2. The X-ray diffractograms are presented in the appendix.
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010              Page 2 of 7
+
+                                                                   Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+Table 1. Percentages of minerals in each bulk sample
+
+
+Sample            Depth
+  ID   Boring     (mbsf)    Lab no. Qutz% Calc% Dolm% Felds% Sidrt% Smct% Illite% Kao/Chl% Total (%)
+   1   09.A.013   94       09-100196 26                  2           22      48       2    100
+   2   09.A.013   95.55    09-100310 30                  1           38      29       2    100
+   3   09.A.014   74.1     09-100128 14                  6           55      18       7    100
+   4   09.A.014   65.65    09-100099 22                  1           50      18       9    100
+   5   09.A.008   7.75     09-100415 48     21    1     24            1       3       2    100
+   6   09-A.003   13.8     09-101869 58     24    6      2           0.3      6       3    99.3
+   7   09.A.002   54.6     09-101479 25    0.4    2      2           12      38      21    100.4
+   8   09.A.002   85.05    09-101463 26      1    1      2           12      37      22    101
+   9   09.A.014   33.7     09-100104 32     43    2     17            1       3       2    100
+  10   09.A.002   48.8     09-101478 24      1    1      3           10      37      24    100
+  11   09.A.001   22.3     09-101215 28           2      3           29      27      11    100
+  12   09.A.602   49.55    09-101169 15      1    1      1           20      40      22    100
+  13   09.A.002   99.5     09-101456 17      8    1      2           17      36      19    100
+  14   09.A.014   61.2     09-100111 34     32          13            7      10       4    100
+  15   09.A.602   20.1     09-101191 30                  2           30      27      11    100
+  16   09.A.605   15.45    09-101985 45     33    3      5            1       8       5    100
+  17   09.A.001   10.15    09-101201 26    0.4           2           19      33      20    100.4
+  18   09.A.001   32       09-101205 29      1    1      2           22      29      16    100
+  19   09.A.001   17.4     09-101214 28      1    1      2           26      30      13    101
+  20   09.A.001   7.2      09-101240 26           1      2           22      33      16    100
+  21   09.A.002   32.95    09-101435 20           1      2           14      24      38    99
+  22   09.A.002   29.55    09-101437 17                  1           31      31      20    100
+  23   09.A.002   11.5     09-101439 22                  1           29      29      19    100
+  24   09.A.002   22.2     09-101477 20                  1           20      39      20    100
+  25   09.A.003   15.65    09-101855 79      9    2      4            1       3       2    100
+  26   09.A.003   23.35    09-101856 32      2    1      2           29      24      10    100
+  27   09.A.003   34.25    09-101858 29    0.3    1      3           31      25      11    100.3
+  28   09.A.003   16.5     09-101868 47     22    6     13            2       7       3    100
+  29   09.A.010   49.35    09-101082 26           1      3           15      34      20    99
+  30   09.A.010   39.05    09-101085 30      2    1      3           27      26      11    100
+  31   09.A.010   31.25    09-101096 22    0.1           3           51      20       4    100.1
+  32   09.A.010   5.1      09-101102 46     26    6      5            2       9       6    100
+  33   09.A.010   10.25    09-101103 42          0.3     2           35      18       2    99.3
+  34   09.A.010   14.25    09-101105 20    0.1           2           53      22       3    100.1
+  35   09.A.010   19.75    09-101108 19      1   0.2     4           46      25       4    99.2
+  36   09.A.001   25.85    09-101199 30      3    2      2           29      25       9    100
+  37   09.A.001   45.1     09-101232 32    0.3    2      2           23      28      13    100.3
+  38   09.A.002   44.75    09-101472 26           2      2           26      30      14    100
+  39   09.A.002   56.2     09-101494 29           2      3           27      27      12    100
+  40   09.A.003   41.8     09-101847 25    0.1    2      2           14      35      22    100.1
+  41   09.A.003   45.85    09-101850 22    0.6    1     0.7          33      30      13    100.3
+  42   09.A.010   40.05    09-101090 21      2    1      1           42      22      11    100
+  43   09.A.010   11.3     09-101104 38    0.2           3           41      16       2    100.2
+  44   09.A.010   17.2     09-101110 22    0.5   0.4     3           54      18       2    99.9
+  45   09.A.002   90.2     09-101462 28      1    2      2           26      28      13    100
+  46   09.A.002   67.6     09-101493 33      1    2      2           25      25      12    100
+  47   09.A.002   6        09-101509 19      1    2      1           33      29      14    99
+  48   09.A.001   15.7     09-101195 33      1    2      2           24      26      12    100
+  49   09.A.001   11.3     09-101211 22    0.1           2           28      32      16    100.1
+  50   09.A.002   14.5     09-101431 24    0.3    1      2           25      31      17    100.3
+  51   09.A.002   25.25    09-101436 27    0.1    1      2           33      25      12    100.1
+  52   09.A.002   18.45    09-101476 30    0.1    1      1           22      32      14    100.1
+  53   09.A.003   18.55    09-101873 30           1      3           31      25      10    100
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010                            Page 3 of 7
+
+                                                                                Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+Table 1. (Continued)
+
+
+Sample            Depth
+   ID  Boring     (mbsf)    Lab no. Qutz% Calc% Dolm% Felds% Sidrt% Smct% Illite% Kao/Chl% Total (%)
+   54  09.A.701   29.05    09-102950 25      1    1      2            18     34      19    100
+   55  09.A.701   37.5     09-102951 24      1    2      2            19     33      19    100
+   56  09.A.701   30.1     09-102973 29           2      3             8     35      23    100
+   57  09.A.001   17.4     09-101214 31                  3            29     26      11    100
+   58  09.A.001   45.1     09-101232 30           2      2            27     27      12    100
+   59  09.A.001   37.85    09-101235 32      1           5            27     25      10    100
+   60  09.A.002   14.5     09-101431 33    0.1    1      2            24     25      14    99.1
+   61  09.A.002   18.45    09-101476 27    0.1    1      2            21     29      20    100.1
+   62  10.A.051   24.85    10-105043 29           1      3            18     32      17    100
+   63  10.A.051   15.8     10-105072 21     12           1            13     30      23    100
+   64  10.A.051   36.75    10-105085 30           1      3            21     29      16    100
+   65  10.A.051   38.9     10-105091 32      1    1      2            27     24      13    100
+   66  10.A.051   42       10-105116 28    0.2    1      3            25     27      15    99.2
+   67  10.A.055   29.55    10-105202 25           2      3            24     30      16    100
+   68  10.A.055   36       10-105231 21    0.2    2      2            16     37      22    100.2
+   69  10.A.055   41.55    10-105248 28           2      4            24     27      15    100
+   70  10.A.051   8.15     10-105051 24      3    2      6            12     31      22    100
+   71  10.A.055   46.4     10-105224 27      1    2      3            27     27      13    100
+   72  10.A.055   35.45    10-105235 29    0.1    1      4            17     30      19    100.1
+   73  10.A.055   43       10-105272 34      2    1      2            29     21      11    100
+   74  10.A.054   40.85    10-105377 31      1    1      1            29     26      11    100
+   75  10.A.054   37.85    10-105430 34    0.2    2      2            20     28      14    100.2
+   76  09.A.001   7.2      09-101240  9    0.2   0.3     1     59     17      9       4    99.5
+   77  10.A.803   4.5      10-105027 13      6    1      1            56     11      12    100
+   78  10.A.055   27.25    10-105204 26      2    1      2            52     14       3    100
+   79  10.A.055   58.05    10-105236 28    0.1    2      2            34     23      11    100.1
+   80  10.A.054   32.95    10-105400 26    0.3    1      3            43     19       8    100.3
+   81  10.A.054   50.75    10-105425 25    0.3    1      4      9     32     19      10    100.3
+   82  10.A.058   30       10-105784 19    0.2           1            74      6            100.2
+   83  10.A.055   72.45    10-105201 18      9    2      2            19     31      19    100
+   84  09.A.007   20.75    09-100712 44     17   0.1     3            23     11       2    100.1
+   85  09.A.002   80.45    09-101467 37    0.2    2      3            16     27      15    100.2
+   86  09.A.002   71.35    09-101495 33    0.3    2      4            20     27      14    100.3
+   89  10.A.803   12.5     10-105031 22      2    1      2            28     21      24    100
+   90  10.A.051   55.4     10-105046 30    0.1    1      2            25     29      13    100.1
+   91  10.A.054   59.95    10-105442 26           1      2      5     13     33      20    100
+   92  10.A.057   38.55    10-105988 28           1      3            12     36      20    100
+   93  10.A.057   58.8     10-106007 11      1   0.3     7      4     60     14       3    100.3
+   94  10.A.056   58.55    10-106067 24    0.1    1      2            10     39      24    100.1
+   95  10.A.802   2.4      10-108030  6     66           2            14      5       7    100
+   96  10.A.802   13.8     10-108041 19      5    1      1            35     20      19    100
+  105  09.A.602   32.1     09-101186 27    0.1    1      2            27     28      15    100.1
+  106  10.A.051   14.15    10-105049 23      5    2      1            13     31      25    100
+  107  10.A.051   32.25    10-105078 28    0.4    1      2     0.5    18     33      17    99.9
+  108  10.A.055   30.15    10-105237 30    0.4    1      1            19     32      16    99.4
+  109  10.A.054   40.25    10-105376 23           1      1     14     14     31      16    100
+  110  10.A.054   30       10-105428 24      2    1      2            15     35      21    100
+  111  10.A.052   63.55    10-105514 29    0.1    3      2            13     33      20    100.1
+  112  10.A.052   19.25    10-105529 27    0.2    1      2            25     32      13    100.2
+  113  10.A.052   6.5      10-105537 28    0.1    1      1            25     30      15    100.1
+  129  10.A.058   36.55    10-105732 21     17   0.3    0.3           43     14       5    100.6
+  130  10.A.058   44.05    10-105733 29    0.1   0.4     2            43     15      10    99.5
+  131  10.A.058   56.85    10-105771 38    0.1           2      2     38     19       1    100.1
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010                             Page 4 of 7
+
+                                                                                 Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+Table 2. Percentages of clay minerals in clay fraction (< 2 µm)
+
+
+Sample            Depth
+  ID   Boring     (mbsf) Lab no. Smectite%   Illite%   Kaolinite% Chlorite% Total (%)
+   1   09.A.013   94    09-100196   30          67         3                100
+   2   09.A.013   95.55 09-100310   55          43                    2     100
+   3   09.A.014   74.1  09-100128   69          22         5          4     100
+   4   09.A.014   65.65 09-100099   65          24        10          1     100
+   5   09.A.008   7.75  09-100415   17          54        20          9     100
+   6   09-A.003   13.8  09-101869    3          62        30          5     100
+   7   09.A.002   54.6  09-101479   17          54        23          6     100
+   8   09.A.002   85.05 09-101463   16          53        27          4     100
+   9   09.A.014   33.7  09-100104   17          53        24          6     100
+  10   09.A.002   48.8  09-101478   14          53        28          5     100
+  11   09.A.001   22.3  09-101215   44          40        13          3     100
+  12   09.A.602   49.55 09-101169   24          49        21          6     100
+  13   09.A.002   99.5  09-101456   23          50        23          4     100
+  14   09.A.014   61.2  09-100111   33          46        16          5     100
+  15   09.A.602   20.1  09-101191   44          40        14          2     100
+  16   09.A.605   15.45 09-101985    5          61        14         20     100
+  17   09.A.001   10.15 09-101201   27          46        26          1     100
+  18   09.A.001   32    09-101205   33          43        23          1     100
+  19   09.A.001   17.4  09-101214   38          43        18          1     100
+  20   09.A.001   7.2   09-101240   31          47        21          1     100
+  21   09.A.002   32.95 09-101435   18          32        47          3     100
+  22   09.A.002   29.55 09-101437   37          38        23          2     100
+  23   09.A.002   11.5  09-101439   37          38        24          1     100
+  24   09.A.002   22.2  09-101477   25          49        22          4     100
+  25   09.A.003   15.65 09-101855   12          60        17         11     100
+  26   09.A.003   23.35 09-101856   46          38        14          2     100
+  27   09.A.003   34.25 09-101858   46          38        14          2     100
+  28   09.A.003   16.5  09-101868   18          54        19          9     100
+  29   09.A.010   49.35 09-101082   22          49        26          3     100
+  30   09.A.010   39.05 09-101085   42          40        15          3     100
+  31   09.A.010   31.25 09-101096   68          26         4          2     100
+  32   09.A.010   5.1   09-101102   11          55        23         11     100
+  33   09.A.010   10.25 09-101103   64          33         2          2     101
+  34   09.A.010   14.25 09-101105   68          29         2          1     100
+  35   09.A.010   19.75 09-101108   61          34         3          2     100
+  36   09.A.001   25.85 09-101199   45          40        13          2     100
+  37   09.A.001   45.1  09-101232   37          43        17          3     100
+  38   09.A.002   44.75 09-101472   37          43        18          2     100
+  39   09.A.002   56.2  09-101494   41          41        16          2     100
+  40   09.A.003   41.8  09-101847   19          50        28          3     100
+  41   09.A.003   45.85 09-101850   43          40        15          2     100
+  42   09.A.010   40.05 09-101090   56          30        14                100
+  43   09.A.010   11.3  09-101104   70          27         2          1     100
+  44   09.A.010   17.2  09-101110   73          25         1          1     100
+  45   09.A.002   90.2  09-101462   39          42        17          2     100
+  46   09.A.002   67.6  09-101493   41          40        17          2     100
+  47   09.A.002   6     09-101509   43          38        17          2     100
+  48   09.A.001   15.7  09-101195   38          42        18          2     100
+  49   09.A.001   11.3  09-101211   37          42        18          3     100
+  50   09.A.002   14.5  09-101431   34          42        21          3     100
+  51   09.A.002   25.25 09-101436   47          36        15          2     100
+  52   09.A.002   18.45 09-101476   32          48        17          3     100
+  53   09.A.003   18.55 09-101873   48          37        13          2     100
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010                             Page 5 of 7
+
+                                                                               Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+Table 2. (Continued)
+
+
+Sample            Depth
+   ID  Boring     (mbsf) Lab no. Smectite%   Illite%   Kaolinite% Chlorite% Total (%)
+   54  09.A.701   29.05 09-102950   25          48        24          3     100
+   55  09.A.701   37.5  09-102951   27          47        24          2     100
+   56  09.A.701   30.1  09-102973   12          53        31          4     100
+   57  09.A.001   17.4  09-101214   44          39        15          2     100
+   58  09.A.001   45.1  09-101232   41          41        17          1     100
+   59  09.A.001   37.85 09-101235   44          40        14          2     100
+   60  09.A.002   14.5  09-101431   38          39        20          3     100
+   61  09.A.002   18.45 09-101476   30          42        26          2     100
+   62  10.A.051   24.85 10-105043   28          47        22          3     100
+   63  10.A.051   15.8  10-105072   20          46        32          2     100
+   64  10.A.051   36.75 10-105085   32          44        21          3     100
+   65  10.A.051   38.9  10-105091   42          37        18          3     100
+   66  10.A.051   42    10-105116   36          41        21          2     100
+   67  10.A.055   29.55 10-105202   35          42        21          2     100
+   68  10.A.055   36    10-105231   22          49        26          3     100
+   69  10.A.055   41.55 10-105248   37          40        21          2     100
+   70  10.A.051   8.15  10-105051   19          47        31          3     100
+   71  10.A.055   46.4  10-105224   40          40        17          3     100
+   72  10.A.055   35.45 10-105235   26          46        26          2     100
+   73  10.A.055   43    10-105272   48          35        15          2     100
+   74  10.A.054   40.85 10-105377   44          39        15          2     100
+   75  10.A.054   37.85 10-105430   31          46        21          2     100
+   76  09.A.001   7.2   09-101240   57          31        11          1     100
+   77  10.A.803   4.5   10-105027   71          14        13          2     100
+   78  10.A.055   27.25 10-105204   75          20         3          2     100
+   79  10.A.055   58.05 10-105236   50          34        15          1     100
+   80  10.A.054   32.95 10-105400   62          27        10          1     100
+   81  10.A.054   50.75 10-105425   52          32        15          1     100
+   82  10.A.058   30    10-105784   93           7                          100
+   83  10.A.055   72.45 10-105201   27          46        25          2     100
+   84  09.A.007   20.75 09-100712   63          32         3          2     100
+   85  09.A.002   80.45 09-101467   28          46        23          3     100
+   86  09.A.002   71.35 09-101495   32          44        22          2     100
+   89  10.A.803   12.5  10-105031   38          29        31          2     100
+   90  10.A.051   55.4  10-105046   37          43        17          3     100
+   91  10.A.054   59.95 10-105442   19          50        29          2     100
+   92  10.A.057   38.55 10-105988   17          53        28          2     100
+   93  10.A.057   58.8  10-106007   78          19                    3     100
+   94  10.A.056   58.55 10-106067   14          54        29          3     100
+   95  10.A.802   2.4   10-108030   53          21        24          2     100
+   96  10.A.802   13.8  10-108041   48          27        23          2     100
+  105  09.A.602   32.1  09-101186   37          41        21          1     100
+  106  10.A.051   14.15 10-105049   19          45        34          2     100
+  107  10.A.051   32.25 10-105078   26          49        23          2     100
+  108  10.A.055   30.15 10-105237   28          48        22          2     100
+  109  10.A.054   40.25 10-105376   23          50        24          3     100
+  110  10.A.054   30    10-105428   21          49        27          3     100
+  111  10.A.052   63.55 10-105514   20          50        27          3     100
+  112  10.A.052   19.25 10-105529   36          45        17          2     100
+  113  10.A.052   6.5   10-105537   36          43        19          2     100
+  129  10.A.058   36.55 10-105732   70          22         8         0.4    100.4
+  130  10.A.058   44.05 10-105733   63          22        14          1     100
+  131  10.A.058   56.85 10-105771   66          32         1          1     100
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010                             Page 6 of 7
+
+                                                                               Approved by GEO
+XRD Analysis, Fehmarnbelt Fixed Link
+
+
+
+
+3. Appendix
+XRD diffractograms
+
+
+
+
+Project no.: 32599 Fehmarnbelt Fixed Link
+DTU, Department of Environmental Engineering, December 2010      Page 7 of 7
+
+                                                              Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+Approved by GEO
+

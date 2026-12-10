@@ -1,0 +1,439 @@
+Appendix GDR 00.1-001-F
+January 2014
+
+
+
+
+Geotechnical Properties
+for Clays of Palaeogene
+Origin at Lillebælt, Feh-
+marnsund and Puttgarden
+Harbour
+Geotechnical Properties for Clays of Palaeogene
+Origin at Lillebælt, Fehmarnsund and Puttgarden
+Harbour
+
+
+January 2014
+Appendix GDR 00.1-001-F
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+
+
+Prepared by
+
+Rambøll Arup Joint Venture
+c/o
+Rambøll Danmark A/S
+Hannemanns Allé 53
+DK-2300 Copenhagen S
+Danmark
+
+Phone +45 51611000
+Rambøll Arup Joint Venture
+Danish reg. no: CVR-NR 31749077
+Member of FRI
+
+This appendix is based on the geological/geotechnical knowledge, gathered and evaluated
+by Femern A/S until January 2014.
+
+
+
+
+Prepared      GLH, NLSM           2014-01-31
+
+Checked       KSK, JRF            2014-01-31
+Approved      JRF                 2014-01-31
+
+
+
+
+                                           2
+Table of Contents
+
+
+
+1       Introduction....................................................................................................... 7
+
+2       Classification Properties ................................................................................... 9
+2.1     General .............................................................................................................. 9
+2.2     Water Content and Unit Weight ....................................................................... 9
+2.3     Specific Gravity of solids and Void Ratio ........................................................ 9
+2.4     Consistency Limits ........................................................................................... 9
+2.5     Grain Size Analyses .......................................................................................... 9
+2.6     Content of CaCO3 and Organic Matter ........................................................... 10
+2.7     Conclusions .................................................................................................... 10
+
+3       CPTU .............................................................................................................. 12
+3.1     Introduction..................................................................................................... 12
+3.2     Cone Resistance .............................................................................................. 12
+3.3     Conclusions .................................................................................................... 12
+
+4       Stress and Stress History ................................................................................ 13
+4.1     General ............................................................................................................ 13
+4.2     In-situ Vertical Effective Stress, σ'v0 .............................................................. 13
+4.3     Pre-consolidation Pressure, σ'pc ...................................................................... 13
+4.3.1   Introduction..................................................................................................... 13
+4.3.2   Principal Evaluation of the Methods Requested ............................................. 14
+4.4     Over-consolidation Ratio, OCR ..................................................................... 15
+4.5     Earth Pressure at Rest, K0 ............................................................................... 15
+4.6     Conclusions .................................................................................................... 15
+
+5       Consolidation Properties................................................................................. 16
+5.1     General ............................................................................................................ 16
+5.2     Measurements Performed ............................................................................... 16
+5.2.1   Constrained Oedometer Modulus (reloading) ................................................ 16
+5.2.2   Constrained Oedometer Modulus (unloading) ............................................... 16
+5.2.3   Coefficient of Consolidation (loading/unloading) .......................................... 16
+5.2.4   Compression Ratio (loading) .......................................................................... 16
+5.2.5   Creep Properties (loading) .............................................................................. 17
+5.2.6   Swell Properties (unloading) .......................................................................... 17
+5.2.7   Permeability .................................................................................................... 17
+5.3     Conclusions .................................................................................................... 17
+
+6       Static Shear Strength....................................................................................... 18
+6.1     Introduction..................................................................................................... 18
+6.2     Undrained Shear Strength, In-situ Stress ........................................................ 18
+6.3     Undrained Shear Strength, Shansep ............................................................... 18
+6.4     Undrained Shear Strength, Stresses lower than In-situ .................................. 18
+6.5     Effective Shear Strength, In-situ..................................................................... 18
+
+
+
+
+                                                         3
+6.6    Anisotropy Factors.......................................................................................... 18
+6.7    Rate Effects ..................................................................................................... 18
+6.8    Conclusions .................................................................................................... 18
+
+7      Small Strain Stiffness and Damping ............................................................... 19
+7.1    Introduction..................................................................................................... 19
+7.2    Small Strain Stiffness ..................................................................................... 19
+7.3    Damping Ratios .............................................................................................. 19
+7.4    Conclusions .................................................................................................... 19
+
+8      Cyclic undrained Shear Strength .................................................................... 20
+8.1    Introduction..................................................................................................... 20
+8.2    Cyclic Undrained Direct Simple Shear strength ............................................. 20
+8.3    Conclusions .................................................................................................... 20
+
+9      Special Evaluations for the old Lillebælt Bridge ............................................ 21
+9.1    Objective of Correlation Borings ................................................................... 21
+9.2    Approach 1, Index Properties ......................................................................... 21
+9.3    Approach 2, Shear Strength Properties from In-situ tests .............................. 23
+9.4    Approach 3, Summarising the Advanced Laboratory Test Results ................ 25
+9.5    Piers 1 and 3, Simplified Settlement Evaluation ............................................ 26
+9.6    Conclusion ...................................................................................................... 28
+
+10     Special Evaluations for the Fehmarnsund Embankment ................................ 29
+10.1   Objective of Correlation Borings ................................................................... 29
+10.2   Approach 1, Index Properties ......................................................................... 30
+10.3   Approach 2, Shear Strength Properties ........................................................... 33
+10.4   Approach 3, Summarising Advanced Laboratory Test Results ..................... 35
+10.5   Simplified Settlement Evaluation ................................................................... 36
+10.6   Conclusion ...................................................................................................... 36
+
+11     Special Evaluations/Observations for the Puttgarden Harbour eastern
+       Breakwater ...................................................................................................... 37
+11.1   Objective ......................................................................................................... 37
+11.2   Measurements Performed ............................................................................... 37
+11.3   Simplified Settlement Evaluation ................................................................... 38
+11.4   Conclusions .................................................................................................... 39
+
+12     References....................................................................................................... 40
+
+
+
+
+                                                        4
+List of Enclosures
+Encl. F-01 w versus depth for solifluction soil, Palaeogene Lillebælt clay and Røsnæs
+clay at Lillebælt
+
+Encl. F-02 w, wP, wL and IP versus depth for solifluction soil, Palaeogene Lillebælt clay
+and Røsnæs clay at Lillebælt
+
+Encl. F-03  versus depth for solifluction soil, Palaeogene Lillebælt clay and Røsnæs clay
+at Lillebælt
+
+Encl. F-04 e versus depth for solifluction soil, Palaeogene Lillebælt clay and Røsnæs clay
+at Lillebælt
+
+Encl. F-05 w versus depth for floe of Palaeogene Røsnæs/Lillebælt clay at Fehmarnsund
+
+Encl. F-06 w, wP, wL and IP versus depth for floe of Palaeogene Røsnæs/Lillebælt clay at
+Fehmarnsund
+
+Encl. F-07  versus depth for floe of Palaeogene Røsnæs/Lillebælt clay at Fehmarnsund
+
+Encl. F-08 e versus depth for floe of Palaeogene Røsnæs/Lillebælt clay at Fehmarnsund
+
+Encl. F-09 Tri-plot of clay mineralogy (smectite content, illite content, kaolinite/chlorite
+content) for clays of Palaeogene origin
+
+Encl. F-10 Plasticity chart
+
+Encl. F-11 qnet from B-borings versus depth for solifluction soil, Palaeogene Lillebælt
+clay and Palaeogene Røsnæs clay at Lillebælt.
+
+Encl. F-12 Fehmarnbelt Fixed Link, The old Littlebelt Bridge, Geotechnical boring from
+inside the base of bridge Pier 3, GEO project no 33132, Report 1, 2010-07-06
+
+Encl. F-13 The geotechnical location plan and longitudinal profile along the old Lillebælt
+bridge prepared by Ostenfeld and Jønson/Geoteknisk Institut in 1963/1964 and the boring
+profiles for boring 301 through 303 prepared by Geoteknisk Institut in 1964 (all in Da-
+nish and not in scale).
+
+
+
+
+                                              5
+6
+1        Introduction
+The major part of the investigated clays of Palaeogene origin at Lillebælt and Fehmarn-
+sund consist of and has here been divided into:
+ Solifluction soil and Palaeogene Lillebælt clay in Lillebælt.
+ Palaeogene Røsnæs clay in Lillebælt.
+ Floes of Palaeogene Røsnæs/Lillebælt clay at Fehmarnsund.
+
+The geotechnical properties in these deposits have been investigated through:
+ Classification testing by Fugro of samples extracted from the type A borings in Lille-
+   bælt, cf. /1/.
+ In-situ testing (CPTU) by Fugro in the type B borings in Lillebælt, cf. /1/.
+ Classification testing and field vane testing by GEO in the type A boring below Pier 3
+   of the old Lillebælt bridge in Lillebælt, cf. Encl. F-12.
+ Classification testing by GEO of samples extracted from the type A boring at Feh-
+   marnsund, cf. /2/.
+ In-situ testing (CPTU) by GEO in the type B boring at Fehmarnsund, cf. /2/.
+ Classification testing by GEO of selected samples extracted from the type A borings
+   in Lillebælt and at Fehmarnsund for advanced laboratory testing, cf. /3/.
+ Advanced geotechnical testing by GEO of selected samples extracted from the type A
+   borings in Lillebælt and at Fehmarnsund, cf. /3/.
+
+The ground conditions at these two sites are comparable to the ground conditions in part
+of the Fehmarnbelt Fixed Link alignment. Hence the borings performed here serve as cor-
+relation boreholes for sites with similar ground conditions to part of Fehmarnbelt and do-
+cumented behaviour during full scale and long term loadings.
+
+Following correlation boreholes have been established around the old Lillebælt bridge:
+ Borehole 10.A.801 and 10.B.801 located next to Pier 1 and close to the old borehole
+    303 also performed outside Pier 1 but in 1963.
+ Borehole 10.A.802 and 10.B.802 located next to Pier 3.
+ Borehole 10.A.803 performed through the bottom slab of Pier 3 (with vane shear
+    strengths).
+
+Following correlation boreholes have been established in the northern embankment of the
+Fehmarnsund bridge:
+ Borehole 10.A.901 and 10.B.901
+
+More details about the fact finding for these two bridges can be found in /4/.
+
+The advanced laboratory testing programme in these deposits has been limited mainly to
+investigate the deformation properties of the soils below the settlement-affected Pier 3 of
+the old Lillebælt bridge in Lillebælt and below the settlement-affected northern embank-
+ment of the Fehmarnsund bridge at Fehmarnsund.
+
+For the Lillebælt samples a single triaxial test for identifying the undrained shear strength
+has been performed.
+
+
+
+
+                                              7
+The ground conditions at the location of Puttgarden Harbour have partly been covered by
+the investigations for the Fehmarnbelt Fixed Link in Fehmarnbelt. The existing break-
+water structures with full scale and long term loadings and documented behaviour may
+therefore serve as a reference or model for the behaviour of similar structures and
+loadings applied for the Fehmarnbelt Fixed Link project. For the eastern breakwater the
+most adjacent borings are 09.A.602, 09.B.602 (both onshore) and 10.A.051, 10.B.051,
+10.A.052, 10.B.052, 10.A.072, 10.B.072 (all offshore). Clays of Palaeogene origin at
+Fehmarnbelt are described in detail in Appendix GDR 00.1-001-D. Hence for information
+regarding classification properties, CPTU, stress and stress history, consolidation proper-
+ties, static shear strength, small strain stiffness and damping and cyclic undrained shear
+strength reference is made to this appendix.
+
+More details about the fact finding for the breakwater structures in Puttgarden Harbour
+can be found in /4/.
+
+The geotechnical background material and data is available within Femern's Geo Infor-
+mation System (/5/).
+
+For abbreviations and definitions not separately defined in the present appendix reference
+is made to Femern's Geo Nomenclature (/6/).
+
+During the laboratory testing programme the stress states applied have been defined by
+Rambøll Arup JV (RA).
+
+The geotechnical properties are elaborated in the succeeding sections.
+
+This appendix presents the overall derivation of laboratory data and field measurements
+as established by RA. This overall derivation may deviate from the evaluation of labora-
+tory results as presented in /3/. In case of conflict between the two different documents,
+the RA interpretation precedes.
+
+
+
+
+                                             8
+2        Classification Properties
+2.1      General
+The basic geotechnical classification properties (w, γ, e, wP, wL, IP) versus depth below
+seabed have been shown in Enclosures F-01 through F-08. A special legend has been
+used for the property for each borehole and a special colour used for the different soil
+strata.
+
+The arithmetic mean value, the standard deviation and the number of data considered are
+summarised in the Table 2.1 and Table 2.2 in Section 2.7.
+
+For four samples of Palaeogene Lillebælt clay in Lillebælt the mineralogical composition
+of the clay minerals have been determined cf. /3/ and is included in the tri-plot in Enclo-
+sure F-09 together with the similar results from the Palaeogene clays in Fehmarnbelt.
+
+2.2      Water Content and Unit Weight
+There is a trend of decreasing water content with depth. For the boring 10.A.801 in Lil-
+lebælt the average water content of the Palaeogene Røsnæs clay is lower than for the
+overlying solifluction soil and Palaeogene Lillebælt clay.
+
+There is especially for the Lillebælt borings a slight trend of increasing unit weight with
+depth.
+
+2.3      Specific Gravity of solids and Void Ratio
+The lowest values of the specific gravity of solids are measured in the Palaeogene Lille-
+bælt clay.
+
+As for the water content there is for the Lillebælt borings a trend of decreasing void ratio
+with depth with the lowest values in the Palaeogene Røsnæs clay.
+
+2.4      Consistency Limits
+The lowest liquid limits and plasticity indices are observed for the Palaeogene Røsnæs
+clay in Lillebælt.
+
+The variation in the plastic limit is small, whereas the liquid limit has a significant scatter.
+On the plasticity chart Enclosure F-10 the clays are all located above the A-line and ex-
+cept for one test within the CV field (clays of very high plasticity). A straight line through
+the data therefore intersects the x-axis at a value being the average plastic limit and has
+an inclination reflecting the variation in the liquid limit.
+
+2.5      Grain Size Analyses
+The clay content Clay T for clay samples of Palaeogene origin in Lillebælt and at Feh-
+marnsund has been determined to be up to 88 % and 82 %, respectively.
+
+
+
+
+                                               9
+2.6         Content of CaCO3 and Organic Matter
+The content of CaCO3 is high in the solifluction soil and uppermost part of the Lillebælt
+clay samples (up to 52 %). Below these deposits the content of CaCO3 is less than or
+equal to 9 %.
+
+The solifluction soil in Lillebælt has the highest measured organic content (up to10 %).
+
+It is important to be aware that the organic content generally has been assessed by the
+loss of ignition method at 440 °C and that material other than of organic origin may have
+ignited during the heating. It is well known that there in very high plasticity clays often is
+measured a loss of weight on 4-6 % during the ignition due to loss of crystallic bound wa-
+ter.
+
+2.7         Conclusions
+An overview of the geotechnical classification properties for the clays of Palaeogene
+origin at Lillebælt and Fehmarnsund appears from Table 2-1 and Table 2-2.
+
+Table 2-1      Basic geotechnical classification properties for clays of Palaeogene origin at Lillebælt
+               and Fehmarnsund
+Soil type                                   w                        wL          wP        IP
+Solifluction soil    Arithmetic mean      43.4 %    18.0 kN/m3      143.3 %     38.1 %    105.2 %
+and Palaeogene       Standard dev.         5.6 %     0.6 kN/m3       28.4 %      4.4 %     27.0 %
+Lillebælt clay at    Number of tests         182           126           39         39         39
+Lillebælt
+Palaeogene           Arithmetic mean      35.0 %    18.4 kN/m3      119.4 %     34.6 %      84.8 %
+Røsnæs clay in       Standard dev.         3.9 %     0.6 kN/m3       20.5 %      5.3 %      15.4 %
+Lillebælt            Number of tests          11            10            5          5           5
+
+Floe of              Arithmetic mean      41.0 %    18.3 kN/m3      153.3 %     33.7 %    119.6 %
+Palaeogene           Standard dev.         6.1 %     0.9 kN/m3       41.0 %      5.5 %     37.0 %
+Røsnæs/Lillebælt     Number of tests          61            23           19         19         19
+clay at
+Fehmarnsund
+
+ Additional geotechnical classification properties (ds, e, Clay T, CaCO3, gl) have been
+stated in Table 2-2.
+
+
+
+
+                                                   10
+Table 2-2      Additional geotechnical classification properties for clays of Palaeogene origin at
+               Lillebælt and Fehmarnsund
+
+Soil type                                     ds        e       Clay T      CaCO3         gl
+Solifluction soil     Arithmetic mean         2.69      1.17    72.6 %        9.0 %      4.1 %
+and Palaeogene        Standard dev.           0.05      0.20    10.3 %       14.0 %      0.2 %
+Lillebælt clay at     Number of tests            10       66         20          17          5
+Lillebælt
+Palaeogene            Arithmetic mean         2.73      0.90     77.0 %
+Røsnæs clay in        Standard dev.                     0.04
+Lillebælt             Number of tests            1         6           1
+
+Floe of Palaeogene    Arithmetic mean         2.78      1.13     69.3 %        2.0 %     4.1 %
+Røsnæs/Lillebælt      Standard dev.           0.02      0.14     11.1 %        1.0 %
+clay at               Number of tests            9        21         11            5          1
+Fehmarnsund
+
+When comparing the geotechnical classification properties of the clays of Palaeogene
+origin at Lillebælt and Fehmarnsund with the geotechnical classification properties for
+clays of Palaeogene origin at Fehmarnbelt as described in Appendix GDR 00.1-001-D it
+appears that these properties generally are comparable and lies within the same ranges.
+An exception is the higher content of CaCO3 in the solifluction soil and in the uppermost
+part of the Palaeogene Lillebælt clay in Lillebælt. The high arithmetical mean value of
+the CaCO3 content in the solifluction soil and Palaeogene Lillebælt clay is mainly driven
+by two high values (52 and 38 %) in the solifluction soil and uppermost part of the Lille-
+bælt clay. Below these deposits the content of CaCO3 is less than or equal to 9 %.
+
+
+
+
+                                                  11
+3        CPTU
+3.1      Introduction
+Type B-borings with CPTU have penetrated the solifluction soil, Palaeogene Lillebælt
+clay and Palaeogene Røsnæs clay in Lillebælt and the floes of Palaeogene Røsnæs / Lille-
+bælt clay at Fehmarnsund.
+
+The CPTU-measurements add valuable information to the results of laboratory tests on
+samples from the type A-borings. It must however be kept in mind that when comparing
+and correlating geotechnical properties from soil strata encountered in a type A-borings
+with the CPTU-values in the adjacent type B-boring there is a typical horizontal distance
+of 5 m between these two boring types. Even within this relatively short distance varia-
+tions may occur and actually do occur.
+
+3.2      Cone Resistance
+The net cone resistance qnet versus depth for solifluction soil, Palaeogene Lillebælt clay
+and Palaeogene Røsnæs clay in Lillebælt has been indicated on Enclosure F-11 from the
+B-borings. A special legend has been used for each borehole.
+
+From the B-boring at Fehmarnsund the cone resistance qc is available in /2/.
+
+3.3      Conclusions
+It appears that in Lillebælt qnet generally varies:
+ Between 0.6 and 2.6 MPa for the solifluction soil.
+ Between 1.4 and 12 MPa for the Palaeogene Lillebælt clay (increasing trend with
+    depth).
+ Between 10 and 15 MPa for the Palaeogene Røsnæs clay.
+
+In the boring at Fehmarnsund qc generally varies between 1 and 5 MPa for the floes of
+Palaeogene Røsnæs/Lillebælt clay (increasing trend with depth).
+
+
+
+
+                                            12
+

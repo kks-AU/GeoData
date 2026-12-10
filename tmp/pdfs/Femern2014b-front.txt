@@ -1,0 +1,434 @@
+GDR 00.1-001
+January 2014
+
+
+
+
+Ground Investigation
+Report
+Ground Investigation Report
+
+
+January 2014
+GDR 00.1-001
+
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+
+
+Prepared by
+
+Rambøll Arup Joint Venture
+c/o
+Rambøll Danmark A/S
+Hannemanns Allé 53
+DK-2300 Copenhagen S
+Danmark
+
+Phone +45 51611000
+Rambøll Arup Joint Venture
+Danish reg. no: CVR-NR 31749077
+Member of FRI
+
+This report is based on the geological/geotechnical knowledge gathered and evaluated by
+Femern A/S until January 2014.
+
+
+
+
+Prepared      JRF, GLH, NLSM,     2014-01-31
+              CH, UTN
+Checked       PM                  2014-01-31
+
+Approved      JRF                 2014-01-31
+
+
+
+
+                                           2
+Table of Contents
+
+
+
+1       Introduction....................................................................................................... 9
+
+2       Executive Summary ........................................................................................ 12
+2.1     Activities ......................................................................................................... 12
+2.1.1   Seismic surveys .............................................................................................. 12
+2.1.2   Boring campaigns ........................................................................................... 12
+2.1.3   Geophysical borehole logging ........................................................................ 12
+2.1.4   Advanced laboratory testing ........................................................................... 13
+2.1.5   Large scale testing .......................................................................................... 13
+2.1.6   Seismicity ....................................................................................................... 13
+2.2     Investigation Results....................................................................................... 14
+2.2.1   The Quaternary ............................................................................................... 14
+2.2.2   The Palaeogene ............................................................................................... 15
+2.2.3   The Cretaceous ............................................................................................... 15
+2.2.4   Glacial tectonics.............................................................................................. 16
+2.2.5   Salt tectonics ................................................................................................... 16
+2.2.6   Geotechnical parameters ................................................................................. 16
+2.3     Positioning System ......................................................................................... 17
+
+3       Positioning System ......................................................................................... 18
+3.1     General ............................................................................................................ 18
+3.2     Equipment and Procedures ............................................................................. 18
+
+4       Offshore Geophysical Investigations .............................................................. 20
+4.1     General ............................................................................................................ 20
+4.2     Equipment and Procedures ............................................................................. 21
+
+5       Onshore Geophysical Investigations .............................................................. 22
+5.1     General ............................................................................................................ 22
+5.2     Equipment and Procedures ............................................................................. 22
+5.2.1   Onshore Seismic ............................................................................................. 22
+5.2.2   Continuous Vertical Electrical Sounding (CVES) ......................................... 22
+
+6       Borings and Cone Penetration Tests (CPTUs) ............................................... 24
+6.1     General ............................................................................................................ 24
+6.2     Offshore Type C Borings, Fehmarnbelt ......................................................... 24
+6.2.1   General ............................................................................................................ 24
+6.2.2   Equipment and Procedures ............................................................................. 25
+6.3     Onshore Type A and Type B Borings, Lolland and Fehmarn ........................ 25
+6.3.1   General ............................................................................................................ 25
+6.3.2   Equipment and Procedures ............................................................................. 25
+6.4     Offshore Type A and Type B Borings, Fehmarnbelt ..................................... 26
+6.4.1   General ............................................................................................................ 26
+6.4.2   Equipment and Procedures ............................................................................. 26
+
+
+
+
+                                                         3
+6.5      Sample Handling and Laboratory Classification Works ................................ 27
+6.5.1    General ............................................................................................................ 27
+6.5.2    Equipment and Procedures ............................................................................. 27
+6.6      Correlation Borings Lillebælt ......................................................................... 28
+6.7      Correlation Borings Fehmarnsund .................................................................. 28
+
+7        Geophysical Borehole Logging ...................................................................... 29
+7.1      General ............................................................................................................ 29
+7.2      Equipment and Procedures ............................................................................. 29
+
+8        Advanced Laboratory Testing ........................................................................ 31
+8.1      General ............................................................................................................ 31
+8.2      Equipment and Procedures ............................................................................. 32
+8.2.1    General ............................................................................................................ 32
+8.2.2    Oedometer Testing.......................................................................................... 32
+8.2.3    Triaxial Testing............................................................................................... 34
+8.2.4    Geological Dating of Samples ........................................................................ 35
+
+9        Large Scale Testing ........................................................................................ 36
+9.1      General ............................................................................................................ 36
+9.2      Equipment and Procedures ............................................................................. 37
+9.2.1    Trial Excavation Works and Surveys ............................................................. 37
+9.2.2    Instrumentation and Monitoring ..................................................................... 37
+9.2.3    CPTUs and Block Sampling ........................................................................... 38
+9.2.4    Plate Load Testing .......................................................................................... 38
+9.2.5    Pile Installation and Tension Load Testing .................................................... 39
+9.2.6    Ground Anchor Installation and Tension Load Testing ................................. 40
+
+10       Ground Conditions ......................................................................................... 42
+10.1     Geologic Setting ............................................................................................. 42
+10.1.1   Morphology and Seismic Stratigraphy ........................................................... 42
+10.2     Salt Pillow Structures ..................................................................................... 43
+10.3     Seismicity ....................................................................................................... 45
+10.4     Ground Water Conditions ............................................................................... 46
+10.4.1   Lolland ............................................................................................................ 46
+10.4.2   Fehmarn .......................................................................................................... 47
+10.5     The Series of Layers ....................................................................................... 48
+
+11       Postglacial and Lateglacial Deposits .............................................................. 49
+11.1     Geological Description ................................................................................... 49
+11.2     Geotechnical Properties .................................................................................. 50
+11.2.1   General ............................................................................................................ 50
+11.2.2   Classification Properties ................................................................................. 50
+11.2.3   CPTU .............................................................................................................. 51
+11.2.4   Stress and Stress History ................................................................................ 52
+11.2.5   Consolidation Properties................................................................................. 52
+11.2.6   Static Shear Strength....................................................................................... 53
+11.2.7   Geophysical Properties ................................................................................... 53
+
+
+
+
+                                                          4
+12       Glacial Deposits .............................................................................................. 54
+12.1     Geological Description ................................................................................... 54
+12.2     Geotechnical Properties .................................................................................. 55
+12.2.1   General ............................................................................................................ 55
+12.2.2   Classification Properties ................................................................................. 55
+12.2.3   CPTU .............................................................................................................. 58
+12.2.4   Stress and Stress History ................................................................................ 58
+12.2.5   Consolidation Properties................................................................................. 59
+12.2.6   Static Shear Strength....................................................................................... 60
+12.2.7   Geophysical Properties ................................................................................... 62
+12.2.8   Small Strain Stiffness and Damping ............................................................... 62
+12.2.9   Cyclic Undrained Shear Strength ................................................................... 63
+12.3     Recompacted Clay Till Material as Embankment Fill ................................... 63
+12.3.1   Introduction..................................................................................................... 63
+12.3.2   Compaction and Strength Properties of Recompacted Upper Till and
+         Lower Till Deposits ........................................................................................ 63
+12.3.3   Overall Existing Experience ........................................................................... 65
+
+13       Clays of Palaeogene Origin ............................................................................ 66
+13.1     Geological Description ................................................................................... 66
+13.2     Geotechnical Properties .................................................................................. 68
+13.2.1   General ............................................................................................................ 68
+13.2.2   Classification Properties ................................................................................. 69
+13.2.3   CPTU .............................................................................................................. 71
+13.2.4   Stress and Stress History ................................................................................ 74
+13.2.5   Consolidation Properties................................................................................. 76
+13.2.6   Static Shear Strength....................................................................................... 78
+13.2.7   Geophysical Properties ................................................................................... 80
+13.2.8   Small Strain Stiffness and Damping ............................................................... 82
+13.2.9   Cyclic Undrained Shear Strength ................................................................... 82
+13.3     Special Investigations and Evaluations .......................................................... 83
+13.4     Large Scale Properties .................................................................................... 84
+13.4.1   Instrumented Trial Excavation ....................................................................... 84
+13.4.2   Plate Load Tests .............................................................................................. 88
+13.4.3   Pile and Ground Anchor Tests ........................................................................ 90
+
+14       Cretaceous Chalk ............................................................................................ 98
+14.1     Geological Description ................................................................................... 98
+14.2     Geotechnical Properties .................................................................................. 98
+14.2.1   General ............................................................................................................ 98
+14.2.2   Classification Properties ................................................................................. 98
+14.2.3   CPTU .............................................................................................................. 99
+14.2.4   Stress and Stress History .............................................................................. 100
+14.2.5   Consolidation Properties............................................................................... 100
+14.2.6   Static Shear Strength..................................................................................... 100
+14.2.7   Small Strain Stiffness and Damping ............................................................. 102
+
+15       References..................................................................................................... 103
+
+
+
+
+                                                          5
+List of Enclosures
+  I.    Drawing no. 070-02-12: Road Alignment, Combined geotechnical plan and
+        longitudinal section
+        Drawing no. 070-02-13: Rail Alignment, Combined geotechnical plan and
+        longitudinal section
+
+  II.   List of all Geotechnical Data Reports with Data and Information, Category
+        Number and Comments
+
+
+
+
+                                        6
+List of Appendices (included in a separate binder)
+Appendix GDR 00.1-001-A
+Geological Interpretations of the 1996/2009/2010/2011/2012/2013 borings
+January 2014
+
+Appendix GDR 00.1-001-B
+Geotechnical Properties for Postglacial and Lateglacial Deposits
+January 2014
+
+Appendix GDR 00.1-001-C
+Geotechnical Properties for Glacial Deposits
+January 2014
+
+Appendix GDR 00.1-001-D
+Geotechnical Properties for Clays of Palaeogene Origin
+January 2014
+
+Appendix GDR 00.1-001-E
+Geotechnical Properties for Cretaceous Chalk
+January 2014
+
+Appendix GDR 00.1-001-F
+Geotechnical Properties for Clays of Palaeogene Origin at Lillebælt, Fehmarnsund and
+Puttgarden Harbour
+January 2014
+
+Appendix GDR 00.1-001-G
+Large Scale Properties, Palaeogene clay
+January 2014
+
+
+
+
+                                            7
+8
+1 Introduction
+This ground investigation report summarizes the geophysical, geological and geotech-
+nical investigations performed in 1995/96 and in the period from April 2008 through
+January 2014 for the future Fehmarnbelt Fixed Link. The design solution (bridge or im-
+mersed tunnel) for the fixed link had not been decided before the different investigations
+were initiated and the performed investigations were thus directed against both a bridge
+and an immersed tube tunnel solution.
+
+The investigations for the Fehmarnbelt Fixed Link in 2008 through January 2014
+included mainly:
+ Establishment of a positioning reference system by AXIONET mainly to be used
+    during the construction of the fixed link.
+ Geophysical offshore investigations performed by Rambøll Arup Joint Venture (RA)
+    comprising marine shallow seismic investigations, marine side scan investigations,
+    marine magnetic measurements and bathymetric measurements. The main survey was
+    performed in 2008. In 2009 an additional bathymetric survey was carried out covering
+    a wide area on both sides of the Rødbyhavn to Puttgarden ferry route; a supple-
+    mentary survey in a smaller area located west of the 2008-area using similar tools as
+    used for the 2008 survey was also carried out.
+ Geophysical onshore investigations performed in 2008 and supplemented in 2012 by
+    RA comprising onshore reflection seismic surveys and Continuous Vertical Electrical
+    Sounding (CVES) measurements.
+ Onshore and offshore geotechnical type A-borings for sampling and geotechnical
+    type B-borings for down-the-hole CPTUs performed by Fugro.
+ Down-hole geophysical borehole logging performed by RA.
+ Seabed CPTUs (type C-borings) performed by Fugro.
+ Onshore Fehmarn CPTU campaign performed by Fugro.
+ Onshore and offshore geotechnical type A-borings for investigation of the ground
+    conditions in the production site near Rødbyhavn and onshore geotechnical type B-
+    borings with CPTU and sampling for the alignment on Lolland and Fehmarn
+    performed by Aarsleff/GEO. Onshore CPTUs for the production site performed by
+    Ramboll Sweden. Offshore CPTUs for the large scale testing site performed by
+    Aarsleff/GEO.
+ Offshore CPTUs in the Large Scale Testing Site performed by Aarsleff/GEO
+ Advanced Laboratory Testing performed by GEO/Deltares/NGI/Fugro on samples
+    recovered during the Boring Campaigns.
+ Geological (micropalaeontologic) dating of selected samples performed by GEUS.
+ Large Scale Testing including mainly a phased offshore trial excavation with advan-
+    ced instrumentation, different kinds of plate load testing, pile installation and tension
+    load testing as well as onshore installation and load testing of ground anchors all in
+    clays of Palaeogene origin performed by Aarsleff/GEO.
+ Establishment of an overall geological model and detailed description of the ground
+    conditions, focusing on each of the encountered geological deposit. This part of the
+    work also includes an assessment of the groundwater conditions, of the dome
+    structures and of the seismicity in Fehmarnbelt as treated in separate Geotechnical
+    Data Reports, prepared by RA.
+
+
+
+
+                                             9
+It is the objective that the data and test results from the combined geophysical, geological
+and geotechnical investigations will enable an integrated approach to the interpretation of
+ground conditions and derivation of geotechnical properties covering the specified con-
+cepts for the fixed link between Germany and Denmark.
+
+The investigations undertaken from April 2008 to January 2014 have focused on an area
+approximately 2 km by 27 km situated east of the ferry route between Rødbyhavn in
+Denmark and Puttgarden in Germany.
+
+This report includes the following:
+ An executive summary is included in Chapter 2;
+ The investigations from 2008 through January 2014 are summarised in Chapters 3
+   through 9; and
+ The main findings of the investigations are summarized in Chapters 10 through 14.
+
+More detailed information about the main findings can be found in the Appendices GDR
+00.1-001-A through GDR 00.1-001-G. Enclosure II contains a list of all the GDRs that
+have been established and which are available in the Geo Information System, /22/.
+
+In this Ground Investigation Report and in the Geo Information System the term
+“deposit” is always used when one single geological layer is described, while the term
+“unit” is used when more than one deposit is included within the same name/description
+– unless specifically otherwise stated.
+
+The combined geotechnical plan and longitudinal section for the road and rail alignment
+respectively is presented in Enclosure I. Selected borings and CPTUs appear from these
+drawings with the boundaries in the soil columns being restructured in accordance with
+the geological interpretation of the borings as stated in Appendix GDR 00.1-001-A.
+
+The distribution of layers as included in the Geo Information System as digital surfaces
+represents the geological model for the area considered.
+
+A complete list of the GDRs produced within the Femern/RA Geotechnical Services
+Agreement and including the report for the geological/geotechnical investigations
+1995/96 is attached as Enclosure II. In this enclosure the Data and Information, Category
+number of each report as being “2” (i.e. limited liability) or “3” (i.e. no liability) has
+been indicated as well as comments regarding possible old and not updated information
+(such as coordinate system) included in the actual GDR.
+
+Measured, corrected, correlated and derived values of geotechnical properties are presen-
+ted in the present report. The derived value is defined as the value of a geotechnical para-
+meter obtained by theory, correlation or empiricism from test results.
+
+Derived values have been obtained in accordance with ref. /10/ and /11/.
+
+Typical values of the geotechnical properties appear from GDR 01.4-004 /59/.
+
+Femern's overall reporting structure appears from Figure 1-1.
+
+
+
+
+                                             10
+Figure 1-1   Overall reporting structure
+
+Unless otherwise stated, coordinates and elevations/levels are in the Femern Coordinate
+System (FCS) and the Femern vertical datum FCSVR10 respectively.
+
+The geotechnical background material and data are available within Femern's Geo Infor-
+mation System /22/.
+
+For abbreviations and definitions not separately defined in the present report, reference is
+made to Femern's Geo Nomenclature, /12/ and to Femern's Legend and definitions, /43/.
+
+
+
+
+                                             11
+2 Executive Summary
+2.1 Activities
+The investigations have included the following activities:
+
+2.1.1 Seismic surveys
+The deep seismic survey of 1995 delivered an overall picture of the stratigraphy and tec-
+tonic situation in the investigated area; this interpretation remains largely valid. A
+comprehensive shallower survey was performed in 2008, and a supplementary survey in
+an area immediately west of the 2008-area was performed in 2010. This confirmed and
+provided more detail on the conclusions arrived at in 1995. However, observations of
+disturbances in the layering and specific point-reflections from signals interpreted as
+cobbles in the Palaeogene layers south of the dome created the wrong interpretation that
+the upper series of layers south of the dome were dominated by floes of Palaeogene clay
+inter-layered with clay till. During the 2008/09 boring campaigns it soon became clear
+that the “boulders” observed on the seismograms were concretions in the Palaeogene clay
+and that the upper 20-40 m of this clay was folded, but not dislocated as floes.
+
+Two further offshore seismic surveys have been performed as part of the 2008-2010 in-
+vestigations: One was a bathymetric survey performed by RA and the other was a near-
+shore survey at both coastlines performed by GEUS.
+
+Different kinds of onshore seismic surveys have been performed in 2008 and 2012.
+
+2.1.2 Boring campaigns
+The interpretation of the seismic surveys provided the seismic ground model allowing
+selection of locations for borings in the Boring Campaigns of 2009 and 2010, including
+36 boring locations offshore in Fehmarnbelt and 12 boring locations onshore. The
+information obtained from the high quality deep borings has allowed a very significant
+increase in the understanding of the stratigraphic, tectonic and geotechnical conditions in
+the area. The different units identified on the seismic profiles have all been recognised as
+well defined geologic formations/units. In addition, geotechnical investigations have been
+performed in 2011, 2012 and 2013 for the production site near Rødbyhavn and along the
+alignment on Lolland and Fehmarn.
+
+2.1.3 Geophysical borehole logging
+Geophysical borehole logging has been performed in almost all the boreholes established
+in 2009 and 2010, but challenges with the stability of un-cased boreholes prevented the
+use of the optical televiewer, that can only be operated in open holes. The original aim to
+obtain acoustic “pictures” of the borehole wall to document the condition of the chalk and
+to illustrate strike and dip of the layers in the folded part of the Palaeogene clay layers has
+unfortunately not been fulfilled. Moreover, the search for characteristic peaks or patterns,
+especially in the Palaeogene strata, in the profiles for other log tools has not been
+successful. However, from the logging important information on details of the series of
+layers has been gained, helping to correlate the upper layers between the boreholes; the
+logging has also been an important tool to investigate the quality of the boring works.
+
+
+
+
+                                              12
+

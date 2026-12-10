@@ -1,0 +1,441 @@
+GDR 09.0-101
+January 2014
+
+
+Large Scale Testing – Trial
+Excavation and Monitoring
+Large Scale Testing – Trial excavation and monitoring
+
+
+
+January 2014
+GDR 09.0-101
+
+
+
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+
+Prepared by
+
+Rambøll Arup Joint Venture
+c/o
+Rambøll Danmark A/S
+Hannemanns Allé 53
+DK-2300 København S
+Danmark
+
+Phone +45 5161 0000
+Rambøll Arup JV
+Danish reg. no: CVR-NR 31749077
+Member of FRI
+
+
+
+
+This report is based on the geological/geotechnical knowledge, gathered by Femern A/S until
+January 2014.
+
+
+
+
+Prepared      PRJM/         2014-01-31
+              GLH/PB
+Checked       NLM           2014-01-31
+
+Approved      JRF           2014-01-31
+Table of contents
+
+1       Introduction .......................................................................................................5
+1.1     General .............................................................................................................. 5
+1.2     This Report........................................................................................................ 5
+
+2       Test Area ........................................................................................................... 7
+2.1     Location of Geotechnical Large Scale Test Area ............................................. 7
+2.2     Geology at the Test Area .................................................................................. 7
+2.3     Excavation and Backfilling ............................................................................... 8
+2.4     Ground Conditions at the Test Area ................................................................. 9
+2.4.1   Geotechnical Data ............................................................................................. 9
+2.4.2   CPTU Data ...................................................................................................... 10
+
+3       Trial Excavation Area Details .........................................................................15
+3.1     Installations ..................................................................................................... 15
+3.1.1   Extenso-Piezometers ....................................................................................... 15
+3.1.2   Surface Benchmarks ....................................................................................... 16
+3.2     Surveys ............................................................................................................17
+3.3     CPTU Testing ................................................................................................. 19
+3.4     Block Sampling ............................................................................................... 19
+3.5     Plate Load Testing .......................................................................................... 19
+3.6     Excavation Method ......................................................................................... 19
+3.7     Backfilling Method ......................................................................................... 20
+3.8     Timeline .......................................................................................................... 22
+
+4       Instrumentation Details ................................................................................... 24
+4.1     Extenso-Piezometer Layout ............................................................................ 24
+4.2     Problems Encountered with Instrumentation .................................................. 26
+
+5       Results .............................................................................................................28
+5.1     Surface Benchmark Surveys ........................................................................... 28
+5.1.1   Pedestals .......................................................................................................... 28
+5.1.2   Surface Benchmarks ....................................................................................... 29
+5.2     Extensometer Results ...................................................................................... 31
+5.2.1   P2, P4 and P8 (3 m depth)............................................................................... 32
+5.2.2   P3, P6 and P9 (9 m depth)............................................................................... 33
+5.2.3   P1, P5 and P7 (25 m depth)............................................................................. 34
+5.2.4   Phase 4 Settlement .......................................................................................... 36
+5.2.5   Extensometer Summary .................................................................................. 36
+5.3     Piezometer Results .......................................................................................... 37
+5.3.1   P2, P4 and P8 (3 m depth)............................................................................... 37
+5.3.2   P3, P6 and P9 (9 m depth)............................................................................... 38
+5.3.3   P1, P5 and P7 (25 m depth)............................................................................. 39
+5.3.4   Porewater Pressure Changes During Backfilling ............................................ 40
+5.3.5   Piezometer Summary ...................................................................................... 41
+5.4     Multibeam Survey Results, Sedimentation and Slope Stability ..................... 41
+5.5     Inclinometer Results ....................................................................................... 44
+
+6       Summary ......................................................................................................... 46
+
+
+
+                                                             3
+7         References .......................................................................................................47
+
+Appendix A – Extenso-piezometer data
+
+Appendix B – Multibeam survey data
+
+Appendix C – NGI report
+
+
+
+
+                                                             4
+1       Introduction
+1.1 General
+Femern A/S (FB) has commissioned Rambøll Arup JV (RA) under contract signed 28 April
+2008 to undertake geotechnical services for the Fehmarn Belt Fixed Link project.
+
+The proposed project is an approximately 19 km long coast to coast link between Rødbyhavn
+in Denmark and Puttgarden in Germany. The proposed crossing will be a four-lane motorway
+and twin-track railway with an immersed tube tunnel as the preferred technical solution. The
+geotechnical services commission is a framework agreement which extends over 4 years to
+2012 with a 2 year extension to 2014.
+
+1.2 This Report
+The purpose of this report is to present the extensometer and piezometer results from
+instrumentation installed within the trial excavation area of the offshore large scale test area
+near the coast of Fehmarn. Measured and corrected values of the extensometer and
+piezometer results are included, covering a time period from installation (September 2010) to
+decommissioning (September 2013) of the instruments. The location of the test area is shown
+in Figure 1.1.
+
+
+    N                                    DENMARK
+
+
+
+
+                                               SITE LOCATION
+
+
+
+
+              GERMANY
+
+
+Figure 1.1: Site location plan
+
+
+
+
+                                               5
+The report is based on observations made by RA staff and the reports presented by Per
+Aarsleff (PAA) the main contractor for the works and NGI who carried out measurements on
+behalf of FB.
+
+The report presents the following:
+
+      A summary of the ground conditions;
+      A timeline of the trial excavation, instrumentation installation and backfilling
+       sequence;
+      A summary of the survey data obtained from benchmarks and instrumentation within
+       the trial excavation;
+      A summary of the results from the extensometers and piezometers;
+      A summary of the multibeam survey results, sedimentation and slope stability; and
+      A review of the measured heave and porewater pressure dissipation.
+
+As will be touched on in this report and discussed in more detail in /6/, the heave occurring in
+the area of the trial excavation can be divided into three categories including initial shear
+induced heave as a result of constant volume distortion, primary heave as a result of
+porewater pressure dissipation and secondary heave as a result of soil creep. During the
+initial, uninstrumented part of the excavation, the shear induced heave and a small amount of
+primary heave will not have been recorded by the extensometer instrumentation. The
+magnitude of this missing heave data is investigated in /6/ and is assessed to be in the range
+of 20 - 40 mm surface heave.
+
+
+
+
+                                               6
+2       Test Area
+2.1 Location of Geotechnical Large Scale Test Area
+The location of the Geotechnical Large Scale Test Area is approximately 1 km north of the
+German shoreline just east of the harbour of Puttgarden. The trial excavation area is located
+immediately east of the bored and driven test pile area as shown in Figure 2.1 and Figure 2.2.
+The in-situ seabed level at the trial excavation area was at approximately -10 m FCSVR10
+before excavation. The trial excavation area was excavated to a depth of 10 m, with the
+elevation of the base of the excavation at approximately -20 m FCSVR10.
+
+The Fehmarnbelt Coordinate System (FCS) is based on ITRF2005 (International Terrestrial
+Reference Frame 2005) reference at the epoch 20 February 2010. Vertical FCSVR10 datum
+is defined via the Fehmarn Belt Geoid /3/.
+
+
+
+
+Figure 2.1: Site layout
+
+2.2 Geology at the Test Area
+The site layout is shown in Figure 2.1 along with the location of relevant geotechnical
+investigation points. A plan showing the trial excavation area in more detail is presented in
+Figure 2.2.
+
+The ground conditions in this area are described in reference /1/ and /2/ and are summarised
+as follows:
+
+       Postglacial marine sediments. The unit is still “active” as deposition, erosion and
+        re-deposition of the sand is still on-going. Marine sediments can be found in the
+
+
+
+
+                                               7
+       marine part of all the investigated area. The sand covered areas are often easy to
+       recognize from the bathymetric survey data where they appear with characteristic
+       sand waves and ripples.
+
+      Palaeogene Clay Unit includes high plasticity and very high plasticity clay from the
+       Røsnæs formation. In this location there are strong indications that the upper 55 m of
+       the unit has been heavily folded by ice pressure during the Quaternary period. These
+       folded parts of the unit are weakened compared to the intact clay which they overlie.
+
+
+
+
+Figure 2.2: Trial excavation and test pile layout
+
+2.3 Excavation and Backfilling
+Excavation was carried out at the test area in three phases to the following tolerances:
+
+      Base dimensions ±1 m in plan from design location
+      General base level ±0.2 m from design formation level of -20m FCSVR10
+      Side slope angle <2.5° from design angle
+      Base level ±2 cm in areas of horizontal and vertical plate load tests
+
+A description of the excavation phases is given below (refer to Section 4.1 for layout details):
+
+
+
+
+                                               8
+   1. The Phase 1 excavation started on 20 August and was completed on 6 September
+      2010. The completed excavation comprised a trench with base dimensions 8 m x 30 m
+      with 1:2 (vertical:horizontal) sloping sides for stability (1:1.5 below -17.5 m
+      FCSVR10), with the base at approximately -20 m FCSVR10.
+   2. The Phase 2 excavation commenced on 6 October and was completed on 13 October
+      2010. The Phase 2 excavation was an extension of the Phase 1 excavation to form a
+      30 m x 30 m square base. Side slopes were maintained at approximately 1:2 and the
+      base of the excavation remained at approximately -20 m FCSVR10.
+   3. The Phase 3 excavation started on 15 May 2011 and was completed on 26 May 2011.
+      During this phase the excavation was extended at one side to form a rectangular
+      excavation base 70 m x 30 m at approximately -20 m FCSVR10.
+   4. Around the same time as the Phase 3 excavation, sediment was removed from the
+      Phase 2 excavation. Around 0.5 m of sediment was removed from the Phase 2 area
+      starting on 9 May 2011 and ending on 6 June 2011, so that the base of the combined
+      Phase 2 and Phase 3 excavation was all at approximately -20 m FCSVR10.
+
+Incremental backfilling of the excavation using the method described in Section 3.7 was
+carried out in 2 phases, as described below:
+
+   1. The Phase 4 incremental backfilling started in the evening on 22 August 2011 and
+      finished on 27 August. The excavation was backfilled with 3 m depth of sand to
+      approximately -17 m FCSVR10 over the complete excavation (Phases 1, 2 and 3).
+      Note that the levels at the base of the excavation after backfilling were between -16 m
+      FCSVR10 and -18 m FCSVR10 with thickness of backfill varying between 2 m and 4
+      m of sand fill.
+   2. The Phase 5 incremental backfilling started in the afternoon on 9 June 2013 and
+      finished late on 16 June 2013. The excavation was backfilled with between 6 m and 8
+      m depth of material (7 m depth of sand on average). The finished level of the backfill
+      was between -9 m FCSVR10 and -11 m FCSVR10 in keeping with the fall in seabed
+      level across the area.
+
+A timeline description of the above excavation and backfilling stages is presented in Figure
+3.5 (Section 3). Multibeam survey contour plots are presented in Appendix B showing the
+variation in level in the trial excavation area before and after excavation and backfilling
+stages.
+
+2.4 Ground Conditions at the Test Area
+2.4.1 Geotechnical Data
+The ground conditions in the test area have been investigated by a series of boreholes and
+cone penetration tests. These are summarised below:
+   1. Before Phase 1 excavation
+      Seabed CPTUs by GEO (sub-contractor to PAA) carried out from in-situ seabed
+      (approx. -10 m FCSVR10):
+          o 10.C.451
+          o 10.C.452
+          o 10.C.453-1 (200 mm casing installed to 14 m below seabed - comparable to
+               down hole CPTU over this length)
+          o 10.C.453-2
+
+
+
+                                              9
+            o 10.C.453-3
+   2.   After Phase 3 excavation
+        Seabed CPTUs by GEO (sub-contractor to PAA) carried out from base of trial
+        excavation (in Phase 2 and Phase 3 areas as noted below, at approx. -20 m
+        FCSVR10):
+            o 11.C.461 (Phase 3)
+            o 11.C.462 (Phase 3)
+            o 11.C.463 (Phase 3)
+            o 11.C.463-1 (Phase 3)
+            o 11.C.464 (Phase 3)
+            o 11.C.465 (Phase 2 but carried out after the Phase 3 excavation was
+                 completed)
+   3.   After Phase 4 backfilling, immediately before Phase 5 backfilling
+        Seabed CPTUs by GEO (sub-contractor to PAA) carried out in the trial excavation
+        area (in both Phase 2 and Phase 3 excavation areas as noted below, at approx. -17 m
+        FCSVR10):
+            o 13.C.466A (Phase 2)
+            o 13.C.467 (Phase 2)
+            o 13.C.468B (Phase 3)
+   4.   Before Phase 1 excavation
+        Seabed CPTUs by Fugro carried out from in-situ seabed outside of trial excavation
+        area:
+            o 09.C.428
+            o 09.C.441
+   5.   Before Phase 1 excavation
+        Boreholes cored by Fugro carried out from in-situ seabed outside of trial excavation
+        area:
+            o 09.A.001
+            o 09.A.002
+            o 10.A.051
+            o 10.A.052
+   6.   Before Phase 1 excavation
+        Down hole CPTUs by Fugro carried out from in-situ seabed outside of trial
+        excavation area:
+            o 09.B.001
+            o 09.B.002
+            o 10.B.051
+            o 10.B.052
+
+2.4.2 CPTU Data
+
+Data from CPTUs 11.C.461-465 and CPTUs 13.C.466-468 are the most relevant to the
+extenso-piezometer array. These CPTUs were carried out using a GEOScope rig positioned
+on the seabed.
+
+CPTUs 11.C.461-465 were carried out in June 2011 inside the trial excavation area after the
+Phase 3 excavation to elevation -20 m FCSVR10 was completed in May 2011. The CPTU
+profiles from these locations correspond to the profiles recovered from the nearby CPTUs
+confirming the stratigraphy encountered to be Folded Røsnæs Clay. The seabed level at each
+CPTU location is summarised in Table 2.1 showing a close correlation between the measured
+
+
+
+                                              10
+seabed level and the level determined from multibeam survey 8 carried out immediately after
+the CPTU testing had been completed. Refer to Appendix B for contour plots showing the
+multibeam survey results.
+
+Table 2.1: Seabed level at CPTU locations 11.C.461-465
+ CPTU              CPTU commencing              Seabed level from MB
+                   level [m FCSVR10]           survey 8 [m FCSVR10]
+ 11.C.461                  -20.0                        -20.2
+ 11.C.462                  -20.2                        -20.2
+ 11.C.463                  -20.2                        -20.2
+ 11.C.463-1                -20.2                        -20.2
+ 11.C.464                  -20.1                        -20.1
+ 11.C.465                  -19.9                        -20.1
+
+CPTUs 13.C.466-468 were carried out in April 2013 inside the trial excavation area from an
+approximate elevation of -17 m FCSVR10 (Phase 4 backfilling was carried out in August
+2011). The CPTU profiles from these locations show approximately 3 m of sand backfill
+material, below which the profiles correspond to those recovered from the nearby CPTUs
+carried out directly into the Paleaogene Clay. The seabed level at each of these CPTU
+locations is summarised in Table 2.2. The seabed level at the time of the CPTU testing is
+comparable to the seabed level recorded during multibeam survey 12 carried out in
+November 2012, several months before the CPTU testing. However when the seabed CPTU
+rig was placed on the seabed it settled to a level closely resembling the seabed level recorded
+during multibeam survey 10, carried out several days after the backfilling stage to -17 m
+FCSVR10 was completed. The results summarised below suggest that a 0.3 - 2.2 m thick
+layer of soft sediment (difference between the seabed level recorded at the time of the CPTU
+test and the CPTU commencing level as noted in Table 2.2) has accumulated in the base of
+excavation in the period between backfilling in August 2011 and CPTU testing in April 2013
+(refer also to Section 5.4); the larger thicknesses of accumulation being associated with
+depressions in the surface of the Phase 4 backfilling operation.
+
+Table 2.2: Seabed level at CPTU locations 13.C.466-468
+ CPT             Seabed level          CPTU           Seabed level from       Seabed level
+               recorded at time      commencing         MB survey 10        from MB survey
+                 of CPTU test            level         [m FCSVR10]                12
+                [m FCSVR10]         [m FCSVR10]                              [m FCSVR10]
+ 13.C.466A           -15.91             -16.25               -16.04              -15.9
+ 13.C.467            -15.93             -17.07               -17.12              -16.2
+ 13.C.468B           -16.41             -18.60               -18.66              -17.0
+
+A plot of the test data from the CPTUs within the trial excavation area (11.C.461-465 &
+13.C.466-468) is shown in Figure 2.4 based on the CPTU cone resistance data obtained with
+an Nkt value of 25.5 as per reference /1/. CPTUs 11.C.461-465 extend from the base of the
+trial excavation (approx. -20 m FCSVR10) to -25 m FCSVR10, with the exception of
+11.C.465 which extends to -35 m FCSVR10. CPTUs 13.C.466-468 show several metres of
+sand backfill material above the base of the trial excavation and extend to approximately -25
+m FCSVR10.
+
+
+
+
+                                              11
+Figure 2.3: cu based on qnet data from the CPTUs within the trial excavation area
+(cu = qnet / Nkt , Nkt = 25.5)
+
+Below -22 m FCSVR10, the data obtained from the other nearby test locations is in general
+agreement with that found at 11.C.461-465 and 13.C.466-468, however above this elevation
+the CPTU cone resistance within the excavation showed a decrease compared to the nearby
+test data at similar elevation.
+
+The following profiles of CPTU qnet and cu with depth have been assessed for both sets of
+CPTU tests based on the data obtained with an Nkt value of 25.5 as per reference /1/. These
+profiles are shown overlaid with the CPTU data in Figure 2.4 and Figure 2.5 showing that the
+2013 CPTU data (13.C.466-468) has an increased depth of softened zone compared to the
+2011 CPTU data (11.C.461-465).
+
+Table 2.3: Soil strength profile based on CPTUs within the trial excavation area
+                                   Depth below base of
+                                   Phase 2 / Phase 3          qnet [MPa]       cu [kPa] *1
+                                   excavation [m]
+ 2011 CPTU data                    0.0 to 0.9               0.26 + 1.64z *2    10 + 64.5z *2
+ (cu profile 1)                    0.9 to 5.0               1.60 + 0.15z *2   62.7 + 5.9z *2
+ 2013 CPTU data                    0.0 to 1.4               0.30 + 1.08z *2   11.8 + 42.3z *2
+ (cu profile 2)                    1.4 to 5.0               1.60 + 0.15z *2   62.7 + 5.9z *2
+*1   The undrained shear strength is based on qnet/25.5.
+*2   z is the depth below base of the trial excavation
+
+In Figure 2.6 the cu data from the 2011 and 2013 CPTU tests carried out from within the trial
+excavation are compared with the cu data from all of the CPTUs from the wider area as noted
+in Section 2.4.1.
+
+
+
+
+                                                       12
+

@@ -1,0 +1,420 @@
+GDR 01.3-002
+July 2013
+
+
+
+
+Summary of Geologi-
+cal Conditions
+Summary of Geological Conditions
+
+
+July 2013
+GDR 01.3-002
+
+
+
+
+Femern A/S
+Vester Søgade 10
+1601 København V
+
+Tel.: +45 3341 6300
+Fax.: +45 3341 6301
+www.femern.com
+CVR no. 28 98 65 64
+
+
+Prepared by
+
+Rambøll Danmark/Arup JV
+co
+Rambøll
+Hannemanns Allé 53
+DK-2300 København S
+Danmark
+
+Phone +45 5161 1000
+Rambøll Arup JV
+Danish reg. no: CVR-NR 31749077
+Member of FRI
+
+
+
+
+Prepared      JRF          2013-07-30
+              GLH
+              NLSM
+Checked       CHZ          2013-07-30
+              PRJM
+Approved      JRF          2013-07-30
+Table of contents
+1          Introduction .......................................................................................................5
+1.1        General ..............................................................................................................5
+
+2          Background material .........................................................................................6
+
+3          The series of layers in the Geo model ...............................................................8
+
+4          Detailed description of the units and deposits ................................................12
+4.1        Lateglacial/Postglacial deposits ......................................................................12
+4.1.1      Lateglacial and Postglacial development of the Baltic ...................................12
+4.1.2      The Postglacial marine sand/gravel ................................................................15
+4.1.3      The Postglacial marine gyttja ..........................................................................15
+4.1.4      Older Postglacial and Lateglacial clay/silt deposits ........................................15
+4.1.5      Lateglacial sand/gravel deposits .....................................................................16
+4.1.6      The transitional layer ......................................................................................16
+4.2        The Glacial units and deposits ........................................................................16
+4.2.1      Upper Till unit and deposits ............................................................................17
+4.2.2      Meltwater sand/gravel unit and deposits .........................................................18
+4.2.3      Lower Till Unit and deposits ..........................................................................18
+4.3        Palaeogene Clay ..............................................................................................19
+4.3.1      Palaeogene stratigraphy in the Fehmarnbelt area ...........................................19
+4.3.2      Bio-stratigraphic investigations and correlations ............................................20
+4.3.3      Clay mineralogy ..............................................................................................22
+4.3.4      Areal distribution of the Palaeogene formations.............................................23
+4.4        The Chalk ........................................................................................................23
+
+5          Deformations ...................................................................................................25
+5.1        Glacio-tectonic deformation of the Palaeogene clay ......................................25
+5.1.1      Upthrusted floes ..............................................................................................25
+5.1.2      Folded clay ......................................................................................................26
+
+6          Observations on the strength of some of the units ..........................................29
+
+7          Distribution of the deposits/glacial units ........................................................31
+7.1        The Postglacial/Lateglacial deposits ...............................................................31
+7.2        The Glacial units .............................................................................................31
+7.3        The Palaeogene Clay unit ...............................................................................31
+7.4        The Chalk unit .................................................................................................31
+
+8          References .......................................................................................................32
+
+
+
+Appendix 1: Fehmarnbelt Fixed Link Pre Quaternary Biostratigraphy – a final status
+report. Emma Sheldon and Henrik Nøhr-Hansen GEUS 2010
+
+
+Enclosure 1: Drawing no 070-02-12_4 and 070-02-13_4
+
+
+
+
+                                                               3
+4
+1       Introduction
+1.1     General
+Femern A/S has commissioned Ramboll Arup JV under contract signed 28th of April 2008 to
+undertake geotechnical services for the Fehmarnbelt Fixed Link project.
+
+The proposed project is an approximately 19 km long coast to coast link between Rødbyhavn
+in Denmark and Puttgarden in Germany. The preferred technical solution is a four-lane
+motorway and twin-track railway in an immersed tube tunnel. The commission is a
+framework agreement which extends over 4 years to 2012 with a 2 year extension to 2014.
+
+The purpose for the actual report is to present an up to date description of the geology in the
+fixed link area based on all information available in May 2013 when both the seismic surveys
+of 2008 and 2010 and the boring campaigns of 2009,2010, 2012 and 2013 including the
+geophysical borehole logging has been performed and reported, the microfossil dating of
+selected Palaeogene clay samples have been finalized and reported as well as the Advanced
+laboratory testing – including clay mineral analyses.
+
+
+
+
+                                              5
+2        Background material
+The present General Data Report brings an update of the overall understanding of the geolog-
+ical situation in the area between Puttgarten and Rødbyhavn in as high a degree of detailing
+as the sum of collected and evaluated data permits. The location of the area is shown together
+with the longitudinal geologic sections on enclosure 1. The report has been based on:
+
+       General geological knowledge on the investigated area as published in the relevant
+        geological literature
+
+       The 1996 Geotechnical report (/12/) including all collected background material that
+        was available when this was prepared
+
+       Results from the 2008 and 2010 marine seismic survey as presented in /1/
+
+       Results from the 2008 onshore seismic survey (Puttgarden and Rødbyhavn areas) as
+        presented in /2/
+
+       Results from the 2013 onshore seismic survey (Rødbyhavn) as presented in (/19/)
+
+       Boring profiles for boring 09.A.601-607 + 10.A.607 and 610 performed on land on
+        Fehmern
+
+       Boring profiles for boring 09.A.001-019, 10.A.051-65 and 10.A.071-72 performed in
+        the off shore part of the investigated area
+
+       Boring profiles for boring 09.A.701-704, 12.B.651 12.B.715-718 and 12.B.780-782
+        performed on land on Lolland
+
+       CPTs 11.B.720-777) and geotechnical borings(11.A.073 - 082 and-11.A.705-714) on-
+        shore on Lolland for the Production site for tunnel elements as presented in (/17/)
+
+       Processed geophysical borehole log profiles for all A-borings as presented in /3/
+
+       Results of microfossil dating performed by GEUS of 167 samples of Palaeogene clay
+        and 7 of chalk (Appendix 1)
+
+       CPT profiles for the borings 09.B.601C, 09.B.601D, 09.B.602E, 09.B.603A,
+        09.B.603B, 09.B.603C, 09.B.603D/09.B.603E, 09.B.604A, 09.B.605A and 10.B.621-
+        650 performed on land on Fehmarn. Several of the 10.B.xxx tests have been per-
+        formed in more than one trial
+
+       CPT profiles for borings 09.B.001, 09.B.002, 09.B.003, 09.B.004, 09.B.007,
+        09.B.008, 09.B.013, 09.B.017, 09.B.018, 09.B.019, 10.B.051-065 and 10.B.071-072
+        performed offshore in Fehmarnbelt
+
+       CPT profiles for a total of 41 seabed CPTs, 09.C.401-441
+
+       CPT profiles for borings 09.B.701, 09.B.702 performed on land on Lolland
+
+
+
+                                               6
+The results from the laboratory tests in the Advanced Laboratory Testing in the present GDR
+as well as an in the Geo Information System, the term “deposit” is always used when one
+single geological body is described, while the term “unit” is used when more than one deposit
+is included within the same name/description - unless specifically otherwise stated (exam-
+ples: Palaeogene clay unit - Røsnæs clay deposit and Lower till unit - chalk till deposit).
+
+
+
+
+                                             7
+             3            The series of layers in the Geo model
+             The series of layers in the area consists of the units/deposits listed in this chapter and de-
+             scribed in more detail in chapter 4. It is important to be aware of that both in the 1995/96 re-
+             ports and in the geophysical part of the 2009/10 investigations/reports a special seismic stra-
+             tigraphy with well-defined seismic units has been developed and used for the seismic inter-
+             pretations. The seismograms have been an important tool for the selection of locations for
+             borings in the boring campaign, and most often it showed to be easy to recognize the seismic
+             units in the borings and "translate" them into geological formations/units/deposits. However,
+             in a few cases the series of layers in the borings was different from what was expected from
+             the seismic interpretations, and in those situations the boring results have been chosen as
+             most reliable. The relations between seismic units and geologic units/deposits are illustrated
+             in table 3-1, but except for in that table the seismic terms have not been used in this report.
+
+     N                                                                                                                 S
+ 0.00
+
+-10.00
+
+-20.00
+
+-30.00
+         0              2000       4000        6000       8000           10000   12000    14000      16000        18800
+                                                                 Distance (m)
+
+             Figure 3-1        Depth profile across Fehmarnbelt (from /1/)
+
+
+             Figure 3-1 shows a depth profile across Fehmarnbelt. It can be divided into three parts:
+
+             1.       A southern slope area, reaching from the Fehmarn shore and c. to the 24 m depth curve,
+                      located c. 3.2 kilometres from land. In this area clay of Palaeogene origin (locally the
+                      uppermost part might be re-deposited??) is found either directly below the sea bottom or
+                      only covered by relatively thin layers of postglacial marine sand.
+
+             2.       The basin. Even though still deep, this basin has originally been much deeper. It is in the
+                      deepest parts filled in with up to some 14-18 m of Postglacial/Lateglacial deposits.
+
+             3.       A northern slope area, reaching from the shore and c. to the 24 m depth curve, which is
+                      located c. 9 km from the Lolland shore. In this area hard clay till is met either directly be-
+                      low the sea bottom or only covered by relatively thin layers of postglacial marine sand.
+
+             The mapped geological deposits are (with the youngest mentioned first):
+
+                       Postglacial marine sand. This deposit is still “active” as deposition and re-deposition
+                        of the sand is still ongoing. Areas with a cover of marine sand can be found in the ma-
+                        rine part of all the investigated area as well as in reclaimed areas as the big former bay
+                        east of Rødbyhavn. The sand covered areas are often easy to recognize on the bathy-
+                        metric map where they appear with characteristic sand waves and ripples.
+
+
+
+
+                                                                     8
+   Postglacial marine gyttja. The deposit has only been found in the southern part of the
+    basin and in the former bay inside the present day Rødbyhavn coast. It includes in the
+    southernmost part some minor peat- and freshwater gyttja layers of supposed Late
+    Glacial (Allerød?) age.
+
+   Postglacial/Lateglacial marine and freshwater lake/sea deposits. Those are domi-
+    nated by clay and silt, but locally sand layers and bigger sand bodies appear in the de-
+    posits. In parts of the area the deposits are distinctively layered/laminated. They are
+    only present within the basin-area (below elevation c. -24).
+
+   Lateglacial meltwater and/or freshwater sand. This sand deposit has been found in
+    two separated areas located respectively in the southernmost and northernmost part of
+    the basin. It is supposed that they are parts of one big meltwater or freshwater deposit
+    originally present in the entire basin, but later eroded away in the central part of this.
+
+   Upper till deposit/unit is dominated by “normal”, low plasticity, silty to very silty,
+    sandy to very sandy, gravelly clay till. As described in more detail in chapter 4 there
+    are indications for that the deposit in reality maybe includes two different till deposits
+    and therefore should be described as a unit, but if this is the situation, the two tills are
+    very much alike in grain size composition and technical properties. A meltwater de-
+    posit dominated by silt and clay has been detected within the upper till unit in some
+    borings rather close to the shore in the Danish side of the belt. – It is important to be
+    aware of that till deposits always contain both stones and big boulders even if those are
+    not mentioned on the drilling logs.
+
+   Meltwater sand deposit situated between the two main till units. In the 1995/96 mod-
+    el it was supposed that only one major meltwater sand deposit was present in the gla-
+    cial layers below the area, and that this separated the two main till units. As it maybe
+    should be expected, detailed analysis of the boring profiles now indicate that there in
+    reality are at least two – and maybe three - different meltwater sand deposits repre-
+    sented: One situated between the two main till units and one located within the lower
+    part of the upper till unit. Remnants of a third meltwater sand deposit seem to be pre-
+    sent within the lower till unit. All of them should possibly be seen as erosion remnants
+    of deposits that originally covered a much bigger area.
+
+    Of more scientific than technical interest is it that a special sand deposit has been
+    found in a depth of 26.15-26.40 (elevation c. -47) in boring 10.A.055 and in a depth of
+    29.0-29.85 m (elevation c.-58) in boring 10.A.059. From the first mentioned boring
+    has been described a content of "organic matter", and from the second, "pockets of or-
+    ganic matter and a few shells". There is hardly any doubt that the sand has been depos-
+    ited in one (or two) interglacial or interstadial period(s) and that they are remnants of
+    one or two deposits that originally had a much more regional distribution.
+
+
+
+
+                                             9
+   Lower till unit is dominated by medium plasticity clay till. Within the unit, however,
+    there locally appears both a very different looking, high plasticity clay till and an al-
+    most white “chalk till”. In chapter 4 those deposits have been described in more detail,
+    and it is discussed whether they represent local variations within one till deposit or
+    they instead are to be seen as preserved remnants of older deposits, originally covering
+    all the area but since then almost eroded away. Furthermore, the Lower till unit in-
+    cludes both minor layers/floes of meltwater sand and occurrences of clay of Palaeo-
+    gene origin which with certainty have the character of glacially up-thrusted floes.
+
+   Palaeogene clay unit includes high plasticity and very high plasticity clay from a
+    number of different geological formations. There are strong indications for that the up-
+    per, thick part of the unit at least in parts of the area is heavily folded by ice pressure in
+    the Quaternary period, and the clay in the folded part of the unit seems to be weakened
+    compared to the intact clay. In the present GDR the folded and intact clay is collected
+    in one and the same unit, no matter that they possibly have different geotechnical
+    properties.
+
+   Cretaceous chalk deposit consists of characteristic, rather soft chalk of upper Creta-
+    ceous (Maastrichtien and late Campanien) origin.
+
+
+
+
+                                              10
+Table 3-1     Relation between seismic units and geological formations/units/deposits detected in the
+              borings. Names used for seismic units are written in italic in the figure
+(Seismic) unit             Seismic    subunit/ Deposit
+                           Geol. formation
+Post-/Lateglacial          SU1                 Postglacial marine sand with
+deposits                                     shells.
+(”Upper Quaternary         SU2a              Marine gyttja (includes locally
+unit”)                                       also fresh water peat and
+                                             gyttja).
+                           SU2b              Silty clay and silt, often
+                                             laminated.
+                           SU2c              Mostly silty clay. Local sand
+                                             layers.
+                           SU3               Sorted sand. Locally with silt
+                                             and clay layers. Located in the
+                                             southern part of the Basin.
+                           SU4               Sorted sand. Locally with silt
+                                             and clay layers. Located in the
+                                             northern part of the Basin.
+Glacial deposits           Upper till        Sandy to very sandy clay till.
+(”Lower Quaternary                           Maybe the unit in reality
+unit”)                                       includes two till deposits.
+                           Meltwater sand    Sorted sand. In some areas
+                                             with thick silt layers.
+                           Lower till        The lower till deposit is a me-
+                                             dium plasticity clay till, local-
+                                             ly with floes of Palaeogene
+                                             deposits. (The lower till unit
+                                             includes remnants from 3
+                                             different till deposits).
+Palaeogene unit            Søvind Marl       Most often very calcareous or
+(Both folded and intact)   Formation         calcareous light grey clay.
+                           Lillebælt Clay    Greenish, very high plasticity
+                           Formation         clay. Often non-calcareous.
+                           Røsnæs Clay       Often reddish or brownish,
+                           Formation         very high plasticity clay.
+                                             Normally calcareous.
+                           Ølst Formation    Dark or even black, high to
+                                             very high plasticity clay with
+                                             pyrite concretions. Numerous
+                                             ash layers.
+                           Holmehus          Multicolourededdish, blu-ish,
+                           Formation         greenish) very high pla-sticity,
+                                             non-calcareous clay.
+                           Æbelø Formation   Grey, non-calcareous, often
+                                             very silty clay or even silt.
+Cretaceous chalk           Maastrichtian and White chalk.
+                           Campanian
+                           deposits
+
+
+
+
+                                                11
+4        Detailed description of the units and deposits
+In this chapter is included more detailed information of the geologic character of the deposits
+in each of the units listed in chapter 3. In chapter 5 is given a brief description of the
+deformation that some of the deposits have undergone, and chapter 6 brings information on
+the strength of the deposits in some of the units, based on the CPT-profiles and the available
+laboratory test results. Finally in chapter 7 some overall information on the more regional
+distribution of the units and deposits is given. Details on the distribution of the more
+important units and deposits can also be studied from the digital surfaces in the Geo
+Information System (/11/).
+
+4.1      Lateglacial/Postglacial deposits
+Apart from the uppermost Postglacial/Recent marine sand, the early Postglacial and Lategla-
+cial deposits are only present in the deep basin situated in the south-central part of the align-
+ment (figure 3-1). The reason for this is that the water level in the Lateglacial and early Post-
+glacial period neither in the lake stages nor in the sea stages reached higher than a level that
+today is situated in c. elevation -24. This means that the areas above that level all the time
+was dry land in those periods, however with one or more local bogs in the part of the area
+situated in the southern part of and south of the Basin. Only during the Stone Age Sea-level
+Rise some 7800 years ago the sea entered these areas. The Postglacial marine gyttja deposit is
+in the offshore area almost entirely located within the basin, but it is also present in higher
+elevations than the real basin deposits, as it was at least for the main part deposited after the
+Stone Age sea-level Rise. The gyttja deposits below the marine sand in the former bay east of
+Rødbyhavn are examples of that.
+
+4.1.1    Lateglacial and Postglacial development of the Baltic
+To gain a better understanding of the character, distribution, depositional environment and age
+relationship between the younger seismic units mapped in the seismic surveys and the deposits
+found in the offshore borings, it is useful to take a short look on what is generally known about
+the Lateglacial and Postglacial development of the Baltic (/4/ /13/). The history has already at a
+rather detailed level been described in the 1996-report (/10/), chapter 5. Below is given a brief
+summary of the history, and focus has especially been directed to the relations between the dif-
+ferent stages of the Baltic and the Late-/Postglacial seismic/sedimentological deposits mapped
+during the Fehmarnbelt Surveys and Boring campaigns. The development of the Baltic during the
+Lateglacial and Postglacial period is illustrated in the below table 4-1.
+
+It is generally accepted that the last glaciers melted away from the Baltic area c. 15.000 years
+B.P. The big depression in the central-southern part of Fehmarnbelt shown on figure 3-1 must
+have existed at that time, and it is supposed that meltwater from the glaciers has flowed in a west-
+erly direction from the receding glaciers in this stage and passed through the depression. Howev-
+er, no continuous, typical meltwater-river deposit has been detected in the area, but it is supposed
+that at least parts of the Lateglacial sand deposits detected especially in the northern part but also
+in local areas in southern part of the basin should be interpreted as remnants of such a deposit.
+This is supposed originally to have been present all over the deep basin, but later it has partly
+been eroded away.
+
+Both in the Baltic Ice Lake stage, the Yoldia Sea stage and the Ancylus Lake stage clay and silt
+have by far been the dominating sediment types deposited. According to descriptions from older
+investigations (/6/), the deposits from the Baltic Ice Lake are characterized by a distinct
+
+
+
+
+                                                 12
+

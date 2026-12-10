@@ -1,0 +1,596 @@
+GDR 18.0-007
+March 2011
+
+Advanced Laboratory Testing
+
+
+Fehmarnsund and Lillebælt
+Fehmarnbelt Fixed Link
+Advanced Laboratory Testing
+Fehmarnsund and Lillebælt
+
+
+GEO project no 32599
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31
+Prepared for                                            Prepared by
+Femern A/S                                              Sara Bejstrup Jessen, M.Sc.
+Vester Søgade 10                                        and
+DK-1601 Copenhagen V                                    Per Bjerregaard Hansen, M.Sc.
+
+
+                                                        Checked by
+                                                        Mette Hesthaven, B.Sc
+
+
+                                                        Approved by
+                                                        Helle Foged Christensen, M.Sc.
+                                                        +45 4520 4201, hfc@geo.dk
+
+
+Contents
+
+1   Introduction ........................................................................................... 4
+     1.1 General ......................................................................................... 4
+     1.2 Objectives ..................................................................................... 4
+     1.3 Geological units.............................................................................. 5
+2   Soil description and classification data ....................................................... 6
+     2.1 X-ray radiography........................................................................... 6
+     2.2 Handling of samples........................................................................ 6
+     2.3 Soil description............................................................................... 7
+3   Classification tests .................................................................................. 7
+     3.1 X-ray diffraction analyses ................................................................ 7
+     3.2 Chemical testing of pore water ......................................................... 7
+     3.3 Geotechnical tests .......................................................................... 8
+4   Oedometer tests....................................................................................11
+     4.1 Compression ratio..........................................................................12
+     4.2 Preconsolidation stress ...................................................................13
+     4.3 Coefficient of earth pressure at rest..................................................15
+     4.4 Swell pressure ..............................................................................16
+     4.5 Coefficient of consolidation..............................................................17
+5   Triaxial tests .........................................................................................17
+     5.1 Undrained shear strength ...............................................................18
+6   References............................................................................................18
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                                          2/19
+Enclosures:
+
+
+GDR07-01       X-Ray diffraction analyses; summary of test results (on paper)
+GDR07-02       Chemical tests; summary of test results (on paper)
+GDR07-03       Classification tests; summary of test results (on paper)
+GDR07-04       Oedometer tests; summary of test results (on paper)
+GDR07-05       Triaxial tests; summary of test results (on paper)
+
+
+The enclosures are also included in excel-format on DVD.
+
+
+
+Appendices:
+
+
+GDR07-A        Test sheets (DVD)             Search criterion:
+                                             Boring No. / Core No. / Specimen depth
+               X-ray photos (DVD)            Search criterion:
+                                             Boring No. / Core No.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                         3/19
+1 Introduction
+1.1 General
+The overall scope of the advanced laboratory testing shall yield the basis of assessing the
+derived geotechnical parameters (measured, corrected, correlated) for the design and
+construction of the Fehmarnbelt Fixed Link, being either a bridge or a tunnel solution.
+
+
+This report is part of a series of 7 reports, concerning advanced laboratory testing.
+
+
+The details and results of the advanced laboratory work carried out for the Fehmarnbelt
+Fixed Link is documented in 7 Geotechnical Data Reports (GDR’s). These reports com-
+prise:
+        GDR 18.0-002, Advanced Laboratory Testing, Laboratory Procedures
+        GDR 18.0-003, Advanced Laboratory Testing, Postglacial and Lateglacial Deposits
+        GDR 18.0-004, Advanced Laboratory Testing, Glacial Deposits
+        GDR 18.0-005, Advanced Laboratory Testing, Clays of Palaeogene Origin
+        GDR 18.0-006, Advanced Laboratory Testing, Cretaceous Chalk
+        GDR 18.0-007, Advanced Laboratory Testing, Fehmarnsund and Lillebælt
+        GDR 18.0-008, Advanced Laboratory Testing, UCS-testing on cement stabilized
+         soil
+
+
+Each of the reports GDR 18.0-003 through GDR 18.0-008 details all laboratory tests car-
+ried out, including test results and radiographs.
+
+
+The present report deals with the results of the advanced laboratory tests for the soils
+from three borings at Fehmarnsund and Lillebælt.
+
+
+The advanced laboratory testing has been carried out at the following facilities, as stated
+in the individual test sheets, cf. ref. /2/:
+        GEO’s laboratory facilities at GEO’s main office, Maglebjergvej 1, DK-2800 Lyng-
+         by, Denmark;
+        Deltares’ laboratory facilities at Stieltjesweg, 2, 2628, Delft, Holland;
+        GEUS’s facilities at Øster Voldgade 10, DK-1350 Copenhagen, Denmark;
+        DTU’s facilities at Miljoevej, Building 113, DK-2800 Lyngby, Denmark.
+
+
+1.2 Objectives
+The scope of work has been determined by the Client’s representative, who has selected
+the samples for the advanced laboratory testing and specified the individual test assign-
+ments (e.g. stress paths and pore water composition).
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                         4/19
+The test results appearing from this report, in principle, have been arranged in the way
+that:
+         the individual test sheet and the summary sheets state the values that can be
+          extracted from this specific test;
+         the report text states GEO’s overall evaluation and the values of the geotechnical
+          parameter that can be derived from the test results as a whole.
+
+
+Focus in the evaluation of the advanced laboratory test results has been referred to:
+         unloading process, where the stress state in the soil is changed from the in-situ
+          stress to a stress state corresponding to a 12 m excavation;
+         loading process, where the stress state in the soil is changed from the in-situ
+          stress to a stress state corresponding to an additional vertical load of approxi-
+          mately 500 kPa at 10 m depth.
+
+
+The advanced laboratory testing referred to the soils from Fehmarnsund and Lillebælt
+comprises the main types of geotechnical tests as summarized in Table 1.1, together
+with the pertaining number of tests conducted.
+
+
+The test results have been summarized in tabular formats in Encl. GDR07-01 – GDR07-
+05.
+
+
+The detailed test results are presented in enclosures and appendices, according to the
+enclosure and appendix list. A list of symbols used in this report appears from ref. /9/.
+
+
+The test sheets have a reference to the test objective, being:
+         Production test,
+which indicates that the test has been carried out along the procedures described in ref.
+/2/. For tests with no reference to test objective, these tests have also been carried out
+along the procedures for production test, cf. ref. /2/.
+
+
+1.3 Geological units
+The geological conditions appear from ref. /1/. The advanced laboratory testing of sam-
+ples from the Fehmarnsund boring 10.A.901 and the Lillebælt borings 10.A.802 and
+10.A.803 includes clays of Palaeogene origin from the following geological units:
+         Glacial floes from the Lillebælt/Røsnæs Units from Fehmarnsund;
+         Solifluction soil from Lillebælt;
+         Uppermost Lillebælt Unit from Lillebælt;
+         Middle/Upper Lillebælt Unit from Lillebælt.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                         5/19
+Table 1.1: Main types of geotechnical tests
+Test type                                            Number of tests conducted
+                                   Fehmarnsund                          Lillebælt
+                                  Røsnæs/Lillebælt     Solifluction   Uppermost     Middle/Upper
+                                        Unit               soil       Lillebælt        Lillebælt
+                                       (floe)                            unit              unit
+Advanced classification testing
+X-ray diffraction analyses               -                  1             2                 1
+Chemical testing of pore water           -                  -             2                 -
+Geotechnical tests                      10                  1             6                 2
+Advanced geotechnical testing
+Oedometer tests                         10                  1             5                 2
+Triaxial tests (static)                  -                  -             1                 -
+
+
+
+
+2 Soil description and classification data
+The advanced laboratory testing on the soils from the Fehmarnsund and the Lillebælt
+borings includes 5 core samples from boring 10.A.901, 2 core samples from boring
+10.A.802 and 3 piston/push samples from boring 10.A.803.
+
+
+The core samples have been extracted using the Geobor S sampling system. The dimen-
+sion of the cores is approx. 100 mm diameter and approx. 1500 mm length. From these
+cores, 600 mm segments were delivered to GEO’s laboratories.
+
+
+The piston/push samples have been extracted and delivered to GEO’s laboratories in
+thin-walled ID72 mm tubes of generally 500 mm length.
+
+
+2.1 X-ray radiography
+The objective of the X-ray radiography was to confirm the suitability of the sample for
+the test assigned.
+
+
+On receipt of the sample tubes from the Lillebælt borings at GEO’s laboratories, X-ray
+photography of the sample tubes was carried out, prior to extrusion from sample tube.
+The procedures appear from ref. /2/.
+
+
+The X-ray photos have been collected on a DVD in Appendix GDR07-A.
+
+
+No X-ray radiography has been carried out on the core samples from the Fehmarnsund
+boring, due to time restraints.
+
+
+2.2 Handling of samples
+The procedures for handling of samples appear from ref. /2/.
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                              6/19
+2.3 Soil description
+The sample material has been described geologically with due regard to the overall geo-
+logical description according to ref. /1/. The subdivision of the clays of Palaeogene origin
+into the geological units as stated in paragraph 1.3 has been made according to ref. /1/.
+
+
+
+3 Classification tests
+3.1 X-ray diffraction analyses
+With the purpose of quantifying the mineralogical composition of clay material, X-ray
+diffraction analyses have been carried out using a Phillips 1730/10 X-ray diffractometer;
+cf. ref. /2/.
+
+
+An overview of the clay mineralogy from 4 core samples from the Lillebælt units is tabu-
+lated in Encl. GDR07-01. No X-ray diffraction analyses have been carried out from sam-
+ples from the Fehmarnsund units.
+
+
+The mineralogical composition has been determined for the bulk sample as well as for
+the clay minerals, separately. The X-ray diffraction determines the type of clay mineral,
+and is not necessarily related to the grain size. The bulk sample refers to the total mass
+of the sample.
+
+
+Figure 3.1 shows two graphs of the content of smectite versus the plasticity index. The
+graphs refer to the geological units, as stated in ref. /1/.
+
+
+                               80                                                                 80
+                                                                  Smectite [% of clay minerals]
+
+
+
+
+                               70                                                                 70
+ Smectite [% of bulk sample]
+
+
+
+
+                               60                                                                 60                                 Solifluction
+                               50                                                                                                    soil
+                                                                                                  50
+                               40                                                                 40                                 Uppermost
+                               30                                                                                                    Lillebælt unit
+                                                                                                  30
+                               20                                                                                                    Middle/Upper
+                                                                                                  20
+                               10                                                                                                    Lillebælt unit
+                                                                                                  10
+                                0
+                                                                                                  0
+                                    0   50    100     150   200
+                                                                                                       0   50    100     150   200
+                                             Ip [%]
+                                                                                                                Ip [%]
+
+Figure 3.1 Content of smectite versus plasticity index IP, and geological unit.
+
+
+3.2 Chemical testing of pore water
+The chemical testing includes the determination of pore water chemistry, cf. ref. /2/.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                                                                          7/19
+An overview of the pore water chemistry from 2 specimens from the Uppermost Lillebælt
+unit is tabulated in Encl. GDR07-02. No pore water chemistry analyses have been carried
+out on samples from the Fehmarnsund units.
+
+
+For the advanced geotechnical laboratory testing on material from the Fehmarnsund and
+the Lillebælt the composition of the water chemistry has been chosen according the des-
+ignation PC02 in Table 3.1.
+
+
+Table 3.1: Composition of water chemistry for advanced laboratory testing
+Designation           pH             Cl              SO4      Na              K        Mg       Ca
+                      [-]         [mg/l]        [mg/l]      [mg/l]        [mg/l]      [mg/l]   [mg/l]
+      PC02            7.4          13500             545     8030             82       235      405
+Fehmarnbelt           7.7          10020             1217    5224            205       700      258
+  sea water           7.7          10020             1450    6244            243       831      300
+
+
+For the Fehmarnbelt sea water, the given values are measured on two samples of sea
+water for comparison.
+
+
+3.3 Geotechnical tests
+An overview of the geotechnical classification tests carried out on cores/specimens used
+for the advanced geotechnical laboratory testing has been tabulated in Encl. GDR07-03.
+
+
+The results of classification tests, including specific gravity of solids, moisture content,
+density, void ratio, calcium carbonate content, and plasticity index, are shown versus
+vertical effective in-situ stress in Fig. 3.2 – 3.7. In Fig. 3.3 – 3.5 the subscript “init” re-
+fers to the moisture content, the density and the void ratio determined on specimens
+ahead of testing, i.e. representative for the sample material delivered to GEO.
+
+           2.83
+                                                                  Lillebælt/Røsnæs
+           2.82
+           2.81
+                                                                  Solifluction soil
+           2.80
+           2.79                                                   Uppermost
+  ds [-]
+
+
+
+
+           2.78                                                   Lillebælt unit
+           2.77                                                   Middle/Upper
+           2.76                                                   Lillebælt unit
+           2.75
+           2.74
+                  0         200                400          600
+                                  s'vo [kPa]
+
+Figure 3.2: Specific gravity of solids, ds, measured on cores versus vertical effective in-
+situ stress, σ’v0.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                                8/19
+                   50
+                                                            Lillebælt/Røsnæs
+                   45
+                   40
+                   35                                       Solifluction soil
+                   30
+    winit [%]
+
+
+
+
+                   25                                       Uppermost
+                                                            Lillebælt unit
+                   20
+                   15                                       Middle/Upper
+                   10                                       Lillebælt unit
+                    5
+                    0
+                         0   200                400   600
+
+                                   s'vo [kPa]
+
+Figure 3.3: Moisture content, w, measured on specimens versus vertical effective in-situ
+stress, σ’v0.
+
+
+                  1.92
+                  1.90                                      Lillebælt/Røsnæs
+                  1.88
+                  1.86                                      Solifluction soil
+  rinit [g/cm3]
+
+
+
+
+                  1.84
+                  1.82
+                  1.80                                      Uppermost
+                                                            Lillebælt unit
+                  1.78
+                  1.76                                      Middle/Upper
+                  1.74                                      Lillebælt unit
+                  1.72
+                         0   200                400   600
+
+                                   s'vo [kPa]
+
+
+Figure 3.4: Density, ρ, measured on specimens versus vertical effective in-situ stress,
+σ’v0.
+
+                   1.6
+                                                            Lillebælt/Røsnæs
+                   1.4
+                   1.2
+                                                            Solifluction soil
+                   1.0
+      einit [-]
+
+
+
+
+                   0.8
+                                                            Uppermost
+                   0.6                                      Lillebælt unit
+                   0.4
+                                                            Middle/Upper
+                   0.2                                      Lillebælt unit
+                   0.0
+                         0   200                400   600
+
+                                   s'vo [kPa]
+
+Figure 3.5: Void ratio, e, measured on specimens versus vertical effective in-situ stress,
+σ’v0.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                         9/19
+               45
+               40                                          Lillebælt/Røsnæs
+               35
+               30                                          Solifluction soil
+  CaCO3 [%]
+
+
+
+
+               25
+               20
+                                                           Uppermost
+               15
+                                                           Lillebælt unit
+               10
+                5                                          Middle/Upper
+                0                                          Lillebælt unit
+
+                    0    200                400     600
+
+                               s'vo [kPa]
+
+
+Figure 3.6: Calcium carbonate content, CaCO3, measured on cores versus vertical effec-
+tive in-situ stress, σ’v0.
+
+
+              180
+                                                           Lillebælt/Røsnæs
+              160
+              140
+                                                           Solifluction soil
+              120
+              100
+    IP [%]
+
+
+
+
+                                                           Uppermost
+               80                                          Lillebælt unit
+               60                                          Middle/Upper
+               40                                          Lillebælt unit
+
+               20
+                0
+                    0    200                400      600
+
+                               s'vo [kPa]
+
+Figure 3.7: Plasticity index IP, measured on cores versus vertical effective in-situ stress,
+σ’v0.
+
+
+The solifluction soil separates distinctly from the other Palaeogene units, yielding signify-
+cantly higher carbonate content.
+
+
+The Lillebælt units have lower density and correspondingly higher void ratio than the
+Fehmarnsund specimens.
+
+
+The plasticity chart in Fig. 3.8 shows that the clays of Palaeogene origin shall be referred
+to very high plasticity clay with IP > 80 %, wL > 80 % and a range above the A-line.
+There can be seen no unequivocal variation that characterizes the individual geological
+unit.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                         10/19
+            180
+
+            160
+                                                                      Lillebælt/Røsnæs
+            140
+
+            120
+                                                                      Solifluction soil
+            100
+   Ip [%]
+
+
+
+
+             80                                                       Uppermost
+                                                                      Lillebælt unit
+             60
+
+             40                                                       Middle/Upper
+                                                                      Lillebælt unit
+             20
+
+             0
+                  0   50       100         150     200          250
+
+                                  wL [%]
+
+
+Figure 3.8: Plasticity chart; plasticity index, IP, measured on cores versus liquid limit, wL.
+
+
+
+4 Oedometer tests
+The oedometer testing has been carried out with the scope to derive the deformation
+characteristics as detailed in the paragraphs 4.1 – 4.5. The testing procedures appear
+from ref. /2/.
+
+
+The oedometer testing has been carried out on specimens from the geological units as
+summarized in Table 4.1.
+
+
+Table 4.1: Main types of oedometer tests
+Test type                                        Number of tests conducted
+                                Fehmarnsund                              Lillebælt
+                              Røsnæs/Lillebælt      Solifluction      Uppermost           Middle/Upper
+                                     Unit                soil           Lillebælt           Lillebælt
+                                     (floe)                                unit               unit
+IL tests                               8                  1                  3                 1
+CRS tests                              -                  -                  -                 -
+CPR tests                              2                  -                  1                 1
+IL,K0 tests                            -                  -                  1                 -
+
+
+An overview of the oedometer test results has been tabulated in Encl. GDR07-04 (page
+1/1).
+
+
+The test sheets appear from Appendix GDR07-A.
+
+
+
+
+GEO project no 32599 Fehmarnbelt, Advanced laboratory testing: Fehmarnsund and Lillebælt
+Geotechnical Data Report, GDR 18.0-007, 2011-03-31                                                   11/19
+
