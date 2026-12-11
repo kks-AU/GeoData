@@ -15,7 +15,7 @@ class EffectiveStrength(unittest.TestCase):
   for r in p['rows']['effective_strength']:
    self.assertIsNone(r['depth_m']);self.assertIsNone(r['wl_percent']);self.assertIn('159.5',r['wl_reported']);self.assertEqual(r['calcite_percent'],12.1)
  def test_specimen_label_provenance(self):
-  r=next(r for r in self.rows if r['source_row']==14);self.assertEqual(r['wl_percent'],174);self.assertEqual(r['calcite_percent'],8.8);self.assertEqual(r['index_source_cells'],'V14;Z14')
+  r=next(r for r in self.rows if r['overview_row']==14);self.assertEqual(r['wl_percent'],174);self.assertEqual(r['calcite_percent'],8.8);self.assertEqual(r['index_source_cells'],'V14;Z14')
   with (ROOT/'matlab/hinge_profiles/data/effective_failure.csv').open() as f:rs=list(csv.DictReader(f))
   self.assertEqual(len(rs),21)
 
@@ -30,7 +30,7 @@ class EffectiveStrength(unittest.TestCase):
   added=[r for r in self.rows if r.get('failure_summary_origin')]
   self.assertEqual(len(added),4)
   for r in added:
-   self.assertEqual(r['sample_state'],'Reconstituted');self.assertEqual(r['source_sheet'],'Shear_2');self.assertEqual(r['depth_m'],8.35);self.assertEqual(r['test_type_normalized'],'CIU');self.assertTrue(r['stress_source_cells'])
+   self.assertEqual(r['sample_state'],'Reconstituted');self.assertEqual(r['reported_failure_state']['source_sheet'],'Shear_2');self.assertEqual(r['depth_m'],8.35);self.assertEqual(r['test_type_normalized'],'CIU');self.assertTrue(r['stress_source_cells'])
   curves=[r for p in self.d['points']+self.d['unlocated'] for r in p['rows'].get('triaxial_response',[]) if r.get('plot_excluded')]
   self.assertEqual(len(curves),1);self.assertEqual(curves[0]['depth_m'],3.5)
 

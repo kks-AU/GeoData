@@ -172,6 +172,8 @@ if __name__=='__main__':
  apply_strength_interpretation(d,resolve_site(args.site))
  from sample_metadata import apply_sample_metadata
  apply_sample_metadata(d,resolve_site(args.site))
+ from triaxial_failure import apply_triaxial_failure
+ apply_triaxial_failure(d,out)
  from overview_catalogue import apply_parameter_overview
  apply_parameter_overview(d)
  (out/'data.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'),allow_nan=False))
