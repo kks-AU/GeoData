@@ -168,6 +168,8 @@ if __name__=='__main__':
  import argparse
  from workspace_paths import resolve_site
  ap=argparse.ArgumentParser();ap.add_argument('--site',type=Path);args=ap.parse_args();out=Path(__file__).resolve().parent;d=json.loads((out/'data.json').read_text());apply_lab_responses(d,resolve_site(args.site),out)
+ from strength_interpretation import apply_strength_interpretation
+ apply_strength_interpretation(d,resolve_site(args.site))
  from overview_catalogue import apply_parameter_overview
  apply_parameter_overview(d)
  (out/'data.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'),allow_nan=False))

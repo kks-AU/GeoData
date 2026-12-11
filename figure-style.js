@@ -38,6 +38,7 @@ async function exportScientificFigure(){
  let caption=$('#selection-summary').textContent+' · '+$('#area-select').selectedOptions[0].textContent+' · '+profiles[mode].label;
  for(let line of figureWrap(caption,Math.floor((w-80)/7))){out.append(el('text',{x:40,y,'font-size':13},line));y+=19;}
  out.append(el('desc',{},profiles[mode].note||'Source records and methods are retained in the companion CSV and viewer.'));
+ y=strengthFitExport(out,w,y);
  if(profiles[mode].stress&&currentRows.length){
   y+=25;out.append(el('text',{x:40,y,'font-size':14,'font-weight':600},'Test numbers and specimen properties'));y+=28;
   const xs=[40,104,224,370,506,616],heads=['Plot no.','Original lab no.','Result / test','State','wL (%)','Calcite (%)'];heads.forEach((t,i)=>out.append(el('text',{x:xs[i],y,'font-size':12,'font-weight':600},t)));y+=22;
@@ -56,7 +57,7 @@ function expandScientificFigure(){
 }
 
 function figureTypeset(svg){
- const notation={'σ′v':['σ′','v'],'ε100':['ε','100'],e:['e',''],cv:['c','v'],k:['k',''],'εa':['ε','a'],'Δu':['Δu',''],su:['s','u'],St:['S','t'],cfv:['c','fv'],cfvr:['c','fvr'],wL:['w','L'],wP:['w','P'],IP:['I','P'],Qtn:['Q','tn'],Qt:['Q','t'],Fr:['F','r'],Bq:['B','q'],Ic:['I','c'],SBTn:['SBT','n'],KD:['K','D'],ED:['E','D'],ID:['I','D'],K0:['K','0'],G0:['G','0'],Vs:['V','s'],fs:['f','s'],qt:['q','t'],qc:['q','c'],u2:['u','2'],'σ′n':['σ′','n'],'σv0':['σ','v0'],'σ′v0':['σ′','v0'],'u₀':['u','0'],'p′':['p′',''],'s′':['s′',''],q:['q',''],t:['t',''],τ:['τ',''],γ:['γ',''],ρ:['ρ',''],'2θ':['2θ','']};
+ const notation={'φ′':['φ′',''],"c′":["c′",''],'R²':['R','²'],'σ′v':['σ′','v'],'ε100':['ε','100'],e:['e',''],cv:['c','v'],k:['k',''],'εa':['ε','a'],'Δu':['Δu',''],su:['s','u'],St:['S','t'],cfv:['c','fv'],cfvr:['c','fvr'],wL:['w','L'],wP:['w','P'],IP:['I','P'],Qtn:['Q','tn'],Qt:['Q','t'],Fr:['F','r'],Bq:['B','q'],Ic:['I','c'],SBTn:['SBT','n'],KD:['K','D'],ED:['E','D'],ID:['I','D'],K0:['K','0'],G0:['G','0'],Vs:['V','s'],fs:['f','s'],qt:['q','t'],qc:['q','c'],u2:['u','2'],'σ′n':['σ′','n'],'σv0':['σ','v0'],'σ′v0':['σ′','v0'],'u₀':['u','0'],'p′':['p′',''],'s′':['s′',''],q:['q',''],t:['t',''],τ:['τ',''],γ:['γ',''],ρ:['ρ',''],'2θ':['2θ','']};
  for(let text of svg.querySelectorAll('text')){if(text.childElementCount)continue;let value=text.textContent,pattern=new RegExp('(?<![\\p{L}\\p{N}_])('+Object.keys(notation).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}_])','gu'),matches=[...value.matchAll(pattern)];if(!matches.length)continue;text.replaceChildren();let start=0;
   for(let m of matches){if(m.index>start)text.append(document.createTextNode(value.slice(start,m.index)));let [base,sub]=notation[m[0]];text.append(el('tspan',{'font-family':'STIX Two Math','font-style':'normal'},base==='SBT'?base:mathItalic(base)),el('tspan',{'baseline-shift':'sub','font-size':'75%','font-family':'STIX Two Math','font-style':'normal'},sub));start=m.index+m[0].length;}
   if(start<value.length)text.append(document.createTextNode(value.slice(start)));
