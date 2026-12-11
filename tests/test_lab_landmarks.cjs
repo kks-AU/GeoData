@@ -11,3 +11,7 @@ const extensionRows=raw.map(v=>v.map((x,j)=>[3,4].includes(j)?-x:x));assert.equa
 const softening=[0,.5,1,2,3].map((e,i)=>[i+1,1,i,e,100-10*i,50,0,0]);assert.equal(L.loadingBranch(softening).omitted,0);
 let full=0,display=0;for(let p of data.points.concat(data.unlocated))for(let r of p.rows.triaxial_response||[]){if(r.plot_excluded)continue;const rows=JSON.parse(fs.readFileSync(r.curve_url)).rows,b=L.loadingBranch(rows);assert.deepEqual(b.rows,rows.slice(0,b.rows.length));assert.equal(b.rows.length+b.omitted,rows.length);full+=rows.length;display+=b.rows.length;}
 assert(display<full);console.log(`Initial-branch display retains ${display}/${full} numerical records; reversal tolerance, extension signs, preserved softening and unchanged source arrays verified.`);
+
+// A recorded unloading stage is excluded from its beginning, including its initial transient.
+const staged=raw.map((v,i)=>v.map((x,j)=>j===1?(i<5?1:2):x)),stageBranch=L.loadingBranch(staged);assert.equal(stageBranch.rows.length,5);assert.equal(stageBranch.rows.at(-1)[1],1);
+for(let p of data.points.concat(data.unlocated))for(let r of p.rows.triaxial_response||[]){if(!['av2022_T09','av2022_T10','av2022_T11','av2022_T12','av2022_T13'].includes(r.response_id))continue;let rows=JSON.parse(fs.readFileSync(r.curve_url)).rows,b=L.loadingBranch(rows);assert(b.omitted>0);assert.notEqual(b.rows.at(-1)[1],rows[b.rows.length][1]);}
