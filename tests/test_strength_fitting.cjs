@@ -22,3 +22,12 @@ const ctx=vm.createContext({mode:'pq',profiles:{pq:{stress:true},triaxial_pq:{re
 vm.runInContext(main.slice(start,end),ctx);assert.equal(ctx.filteredRows().numeric.length,1);ctx.mode='triaxial_pq';assert.equal(ctx.filteredRows().numeric.length,1);
 assert(html.includes('initStrengthFits();'));assert(html.includes('renderStrengthSummary();'));assert(html.includes('strengthFitLegend();'));
 console.log('Mohr–Coulomb regression, signed meridians, failure-plane resolution, source groups, exclusion and CIU filters verified.');
+
+// Plot-specific exclusion follows the loading type, including lateral extension with positive q.
+for(let r of groups['Intact extension']){assert(!fit.include(r,'tau_sigma'));assert(fit.include(r,'pq'));assert(fit.include(r,'st'));}
+assert(fit.include(groups['Intact compression'][0],'tau_sigma'));
+const collectContext=vm.createContext({mode:'tau_sigma',profiles:{tau_sigma:{stress:true},pq:{stress:true}},chosen:()=>data.points.concat(data.unlocated),StrengthFit:fit,finite:v=>v!=null&&Number.isFinite(+v),rawRecord:(p,m,r,v)=>({record:r,method:m,value:v,location:p.name})});
+vm.runInContext(main.slice(main.indexOf('function collectRows(){'),main.indexOf('function refreshFilters(){')),collectContext);
+let tauRows=collectContext.collectRows().rows;assert.equal(tauRows.length,34);assert(!tauRows.some(x=>/CIUE/i.test(x.record.test_type)));assert.equal(tauRows.filter(x=>!x.record.plot_excluded).length,33);
+collectContext.mode='pq';assert.equal(collectContext.collectRows().rows.filter(x=>/CIUE/i.test(x.record.test_type)).length,4);
+console.log('Undrained axial/lateral extension excluded only from tau–sigma data, fits and exports.');
