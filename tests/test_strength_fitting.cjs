@@ -8,10 +8,12 @@ for(let sign of [1,-1])for(let p of [100,200]){let q=fit.pq(f,p,sign),s=p+q/6;ne
 let d=fit.direct([20,40,80].map(x=>[x,5+x*Math.tan(angle)]));near(d.phi,30);near(d.c,5);
 assert.equal(fit.ols([[1,2]]),null);assert.equal(fit.ols([[1,2],[1,3]]),null);assert.equal(fit.resolve(records[0],null),null);assert.equal(fit.triaxial([{s_failure_kPa:1,t_failure_kPa:3},{s_failure_kPa:2,t_failure_kPa:6}]).phi,null);
 assert.equal(fit.type({test_type:'CIUc'}),'CIU');assert.equal(fit.type({test_type:'CIUC'}),'CIU');assert.equal(fit.type({test_type:'CIUE - lateral ext'}),'CIUE - lateral ext');
-assert.equal(fit.group({test_type:'CIUE - lateral ext',sample_state:'Intact'}),'Intact extension');assert.equal(fit.group({test_type:'CIUC',sample_state:'Recon'}),'Reconstituted compression');
+assert.equal(fit.group({test_type:'CIUE - lateral ext',sample_state:'Intact'}),'Intact extension');assert.equal(fit.group({test_type:'CIUC',sample_state:'Recon',test_id:'NC-200'}),'Reconstituted NC compression');
 const data=JSON.parse(fs.readFileSync('data.json')),rows=data.points.concat(data.unlocated).flatMap(p=>p.rows.effective_strength||[]).filter(r=>!r.plot_excluded),groups=Object.groupBy(rows,fit.group);
-assert.equal(groups['Intact compression'].length,13);assert.equal(groups['Intact extension'].length,4);assert.equal(groups['Reconstituted compression'].length,7);
-near(fit.triaxial(groups['Intact compression']).phi,26.257986327934255);near(fit.triaxial(groups['Reconstituted compression']).c,30.598773818618387);
+assert.equal(groups['Intact compression'].length,13);assert.equal(groups['Intact extension'].length,4);assert.equal(groups['Reconstituted NC compression'].length,1);assert.equal(groups['Reconstituted OC compression'].length,6);
+near(fit.triaxial(groups['Intact compression']).phi,26.257986327934255);const nc=fit.triaxial(groups['Reconstituted NC compression'],true);near(nc.c,0);assert.equal(nc.r2,null);assert.equal(nc.n,1);near(fit.pq(nc,0),0);assert(!fit.origin('Reconstituted OC compression'));assert(fit.origin('Reconstituted NC compression'));
+const rs=data.points.concat(data.unlocated).flatMap(p=>p.rows.shear_strength||[]).filter(r=>r.test_family==='RS'),pooled=fit.direct(rs.map(r=>[r.sigma_normal_failure_kPa,r.tau_failure_kPa]),true);assert.equal(new Set(rs.map(fit.group)).size,1);assert.equal(pooled.n,9);near(pooled.c,0);near(pooled.slope,rs.reduce((s,r)=>s+r.sigma_normal_failure_kPa*r.tau_failure_kPa,0)/rs.reduce((s,r)=>s+r.sigma_normal_failure_kPa**2,0));
+near(fit.ols([[1,2],[2,4]],true).intercept,0);near(fit.ols([[1,2],[2,4]],true).slope,2);assert.equal(fit.ols([[0,1]],true),null);
 // Exercise actual integrated filters: the excluded 3.5 m test must disappear in both failure and numerical response views.
 const html=fs.readFileSync('index.html','utf8'),main=html.split('<script>').at(-1).split('</script>')[0];
 let start=main.indexOf('function filteredRows(){'),end=main.indexOf('function isLabMarker(',start),elements={'#plot-source':{value:''},'#lab-type':{value:'CIU'},'#lab-state':{value:''},'#plot-depth-min':{value:''},'#plot-depth-max':{value:''}};

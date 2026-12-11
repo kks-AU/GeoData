@@ -27,5 +27,26 @@ def apply_strength_interpretation(data,site):
    selected_row=rs[1][col];code=r['response_id'];no={'camilla_B1RMLD':22,'camilla_B21':23,'camilla_B22RMLD':24,'camilla_B3RMLD':25}[code]
    p_reported=next((line[j+1] for line in rs for j,v in enumerate(line[:-1]) if v=="p'f"),None)
    rec={'plot_test_no':f'T{no:02d}','location_id':p['name'],'depth_m':None,'depth_reported':'Unlocated laboratory specimen','sample':r['test_id'],'test_id':r['test_id'],'test_type':'CIUC','test_type_normalized':'CIU','sample_state':'Reconstituted','source_sample_state':r.get('source_sample_state'),'specimen_state_note':r.get('specimen_state_note'),'laboratory':r['laboratory'],'sigma_v_failure_kPa':av,'sigma_h_failure_kPa':rv,'p_failure_kPa':(av+2*rv)/3,'q_failure_kPa':av-rv,'s_failure_kPa':(av+rv)/2,'t_failure_kPa':(av-rv)/2,'p_failure_reported_kPa':p_reported,'wl_percent':None,'wl_reported':None,'calcite_percent':None,'source':r['source'],'source_sheet':'Shear_2','source_row':5,'stress_source_cells':f'{openpyxl.utils.get_column_letter(col+1)}5;{openpyxl.utils.get_column_letter(col+1)}6','selected_failure_row_reported':selected_row,'failure_summary_origin':'Camilla Shear_2 selected failure','notes':'Curated effective axial/radial stresses at the source-selected failure point, not the maximum over later loading cycles. Stress invariants recomputed with exact 1/3 and 1/2; reported p′ is retained separately.'}
+   # Consolidation histories: effective radial stress is K on step 1 and N on later steps.
+   w=openpyxl.load_workbook(path,data_only=True,read_only=True);stages=[]
+   for sheet in w:
+    if not sheet.title.startswith('Consolidation Step'):continue
+    col_idx=10 if sheet.title=='Consolidation Step 1' else 13
+    last=None
+    for i,line in enumerate(sheet.iter_rows(max_col=14,values_only=True),1):
+     if i>=23 and isinstance(line[0],(int,float)) and isinstance(line[col_idx],(int,float)):last=(i,line[col_idx])
+    if last:stages.append({'sheet':sheet.title,'cell':f'{openpyxl.utils.get_column_letter(col_idx+1)}{last[0]}','sigma_r_eff_kPa':last[1]})
+   w.close()
+   if stages:
+    peak=max(x['sigma_r_eff_kPa'] for x in stages);final=stages[-1]['sigma_r_eff_kPa']
+    history={'consolidation_history':'OC' if peak>final*1.1 else 'NC','laboratory_OCR_from_stage_ends':peak/final,'max_stage_end_sigma_r_eff_kPa':peak,'preshear_stage_end_sigma_r_eff_kPa':final,'consolidation_history_source':stages,'consolidation_history_note':'Interpreted from effective radial stress at consolidation stage ends; transient loading peaks are not used.'}
+    rec.update(history);r.update(history)
    p['rows'].setdefault('effective_strength',[]).append(rec)
- data['strength_interpretation']={'excluded_specimen':'T14 · TSH.B1-C · 7AA · 3.5 m','exclusion_reason':'Owner interpretation: likely clay till. Original records and numerical curve asset retained.','test_type_equivalence':'CIUc / CIUC = CIU. Source wording retained; normalized type used for filters.','additional_failure_summaries':'Four reconstituted Camilla 2019 specimens from Shear_2 selected-failure summary cells, T22–T25. No new location or depth inferred.','fitting':'Ordinary least squares with free intercept, separately by state and loading direction. Triaxial fit uses |t| against s′. Direct DSS / ring shear fits use τ against σ′n; ring-shear specimens fitted separately.'}
+ for p in data['points']+data.get('unlocated',[]):
+  for dataset in ['effective_strength','triaxial_response']:
+   for r in p['rows'].get(dataset,[]):
+    code=str(r.get('test_id',''))
+    if re.match(r'^(NC|OC)',code) and 'recon' in r.get('sample_state','').lower():
+     r['consolidation_history']='NC' if code.startswith('NC') else 'OC'
+     r['consolidation_history_note']='Reported specimen identifier in overview v4: '+code
+ data['strength_interpretation']={'excluded_specimen':'T14 · TSH.B1-C · 7AA · 3.5 m','exclusion_reason':'Owner interpretation: likely clay till. Original records and numerical curve asset retained.','test_type_equivalence':'CIUc / CIUC = CIU. Source wording retained; normalized type used for filters.','additional_failure_summaries':'Four reconstituted Camilla 2019 specimens from Shear_2 selected-failure summary cells, T22–T25. No new location or depth inferred.','fitting':'Ordinary least squares separately by state, loading direction and NC/OC history. Reconstituted NC and pooled remoulded/reconstituted residual ring shear fits are constrained through the origin; other fits have a free intercept. Triaxial fit uses |t| against s′. Direct DSS / ring shear fits use τ against σ′n; all enabled remoulded and reconstituted ring-shear specimens pooled with zero intercept.'}

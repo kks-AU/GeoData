@@ -33,3 +33,11 @@ class EffectiveStrength(unittest.TestCase):
    self.assertEqual(r['sample_state'],'Reconstituted');self.assertEqual(r['source_sheet'],'Shear_2');self.assertIsNone(r['depth_m']);self.assertEqual(r['test_type_normalized'],'CIU');self.assertTrue(r['stress_source_cells'])
   curves=[r for p in self.d['points']+self.d['unlocated'] for r in p['rows'].get('triaxial_response',[]) if r.get('plot_excluded')]
   self.assertEqual(len(curves),1);self.assertEqual(curves[0]['depth_m'],3.5)
+
+ def test_reconstituted_nc_oc_histories(self):
+  recon=[r for r in self.rows if 'recon' in r['sample_state'].lower()]
+  self.assertEqual([r['plot_test_no'] for r in recon if r['consolidation_history']=='NC'],['T11'])
+  self.assertEqual(sum(r['consolidation_history']=='OC' for r in recon),6)
+  for r in recon:
+   if r.get('failure_summary_origin'):
+    self.assertGreater(r['laboratory_OCR_from_stage_ends'],1.9);self.assertTrue(r['consolidation_history_source'])
