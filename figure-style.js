@@ -41,8 +41,8 @@ async function exportScientificFigure(){
  y=strengthFitExport(out,w,y);
  if(profiles[mode].stress&&currentRows.length){
   y+=25;out.append(el('text',{x:40,y,'font-size':14,'font-weight':600},'Test numbers and specimen properties'));y+=28;
-  const xs=[40,104,224,370,506,616],heads=['Plot no.','Original lab no.','Result / test','State','wL (%)','Calcite (%)'];heads.forEach((t,i)=>out.append(el('text',{x:xs[i],y,'font-size':12,'font-weight':600},t)));y+=22;
-  for(let r of [...currentRows].sort((a,b)=>a.record.plot_test_no.localeCompare(b.record.plot_test_no))){let v=r.record,vals=[v.plot_test_no,v.test_id||'—',v.result_type||v.test_type||'—',v.sample_state==='Recon'?'Reconstituted':v.sample_state,v.wl_reported??'—',v.calcite_percent??'—'],lines=vals.map((v,i)=>figureWrap(v,[8,15,19,17,10,12][i])),height=Math.max(...lines.map(a=>a.length))*16+10;vals.forEach((_,i)=>lines[i].forEach((t,j)=>out.append(el('text',{x:xs[i],y:y+j*16,'font-size':11},t))));out.append(el('line',{x1:40,x2:w-40,y1:y+height-12,y2:y+height-12,stroke:'#dedede','stroke-width':.6}));y+=height;}
+  const xs=[40,104,224,370,506,616],heads=['Plot no.','Sample / lab no.','Borehole / depth','State / test','wL (%)','Calcite (%)'];heads.forEach((t,i)=>out.append(el('text',{x:xs[i],y,'font-size':12,'font-weight':600},t)));y+=22;
+  for(let r of [...currentRows].sort((a,b)=>a.record.plot_test_no.localeCompare(b.record.plot_test_no))){let v=r.record,vals=[v.plot_test_no,'Sample '+(v.overview_sample_id||v.sample||'—')+' / '+(v.overview_lab_id||v.test_id||'—'),(v.overview_borehole||r.location)+' · '+(v.depth_reported??'—')+' m',StrengthFit.state(v)+(v.consolidation_history?' '+v.consolidation_history:'')+' · '+StrengthFit.type(v),v.wl_reported??'—',v.calcite_percent??'—'],lines=vals.map((v,i)=>figureWrap(v,[8,15,19,17,10,12][i])),height=Math.max(...lines.map(a=>a.length))*16+10;vals.forEach((_,i)=>lines[i].forEach((t,j)=>out.append(el('text',{x:xs[i],y:y+j*16,'font-size':11},t))));out.append(el('line',{x1:40,x2:w-40,y1:y+height-12,y2:y+height-12,stroke:'#dedede','stroke-width':.6}));y+=height;}
  }
  let total=y+25;paper.setAttribute('height',total);out.setAttribute('viewBox',`0 0 ${w} ${total}`);out.setAttribute('width',w);out.setAttribute('height',total);figureTypeset(out);await embedScientificMathFont(out);download('Hinge_'+mode+'_selected.svg',new XMLSerializer().serializeToString(out),'image/svg+xml');
 }
@@ -53,6 +53,7 @@ function expandScientificFigure(){
  for(let n of plot.querySelectorAll('[clip-path]'))n.setAttribute('clip-path',n.getAttribute('clip-path').replace('url(#','url(#expanded-'));
  host.append(plot,$('#unified-legend').cloneNode(true));let legend=host.querySelector('#unified-legend');legend.removeAttribute('id');
  if(!$('#effective-key').hidden){let key=$('#effective-key').cloneNode(true);key.removeAttribute('id');for(let n of key.querySelectorAll('[id]'))n.removeAttribute('id');host.append(key);}
+ if(!$('#response-landmarks').hidden){let points=$('#response-landmarks').cloneNode(true);for(let n of points.querySelectorAll('[id]'))n.removeAttribute('id');points.removeAttribute('id');for(let n of points.querySelectorAll('button'))n.remove();host.append(points);}
  dialog.showModal();
 }
 

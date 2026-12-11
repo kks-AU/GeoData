@@ -11,3 +11,5 @@ assert.notEqual(ctx.strainColour(-5,-5,10),ctx.strainColour(10,-5,10));assert.eq
 console.log('Triaxial invariants, signed strain/pressure, compression coordinates and CSV provenance verified.');
 
 for(const state of ['Remoulded','Recon','Reconstituted']){assert.equal(ctx.responseStateLabel({sample_state:state}),'Reconstituted');assert.equal(ctx.responseMethod({sample_state:state}),'lab_response_recon');}
+
+assert.equal(ctx.responseSpecimenLabel({plot_test_no:'T22',test_id:'B1_Rmld'}),'T22 · B1_Rmld');const linked=ctx.responseExportRecord({location:'BH',record:{plot_test_no:'T22',test_id:'B1_Rmld',sample:'17A',sample_state:'Reconstituted',failure_summary_source:'failure.xlsx',failure_summary_row:5,p_failure_kPa:60,q_failure_kPa:90}},v);assert.equal(linked.plot_test_no,'T22');assert.equal(linked.parent_sample,'17A');assert.equal(linked.failure_q_kPa,90);assert.equal(linked.failure_summary_row,5);

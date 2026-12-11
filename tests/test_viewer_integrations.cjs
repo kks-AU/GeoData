@@ -4,7 +4,7 @@ const records=data.points.concat(data.unlocated).flatMap(p=>p.rows.triaxial_resp
 assert(records.length>0,'Expected numerical triaxial records');
 for(const r of records)assert(fs.existsSync(r.curve_url),'Missing numerical curve asset: '+r.curve_url);
 for(const [name,text]of [['template',template],['generated viewer',html]]){
- assert(text.includes('<script src="lab-response.js"></script>'),name+' must load the laboratory viewer when numerical curve records exist');
+ assert(/<script src="lab-response\.js(?:\?[^"]*)?"><\/script>/.test(text),name+' must load the laboratory viewer when numerical curve records exist');
  assert(text.includes('initLabResponses();'),name+' must register laboratory profiles and controls');
 }
 const main=html.split('<script>').at(-1).split('</script>')[0];

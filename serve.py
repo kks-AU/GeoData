@@ -12,7 +12,7 @@ ALLOWED={f['path'] for p in DATA['points']+DATA.get('unlocated',[]) for f in p['
 SEM_ASSETS={'/'+s['path'] for s in DATA.get('mineralogy',{}).get('sem',[])} | {'/'+p for p in DATA.get('mineralogy',{}).get('bundled_files',[])}
 PARTNER_ASSETS={'/assets/partners/'+p['file'] for p in json.loads((ROOT/'assets/partners/manifest.json').read_text())}
 LAB_RESPONSE_ASSETS={'/'+str(p.relative_to(ROOT)) for p in (ROOT/'assets/lab-response').glob('*.json')}
-SECTION_ASSETS={'/strength-fitting.js','/lab-response.js','/section-model.js','/section-geometry.js','/figure-zoom.js'}
+SECTION_ASSETS={'/lab-landmarks.js','/strength-fitting.js','/lab-response.js','/section-model.js','/section-geometry.js','/figure-zoom.js'}
 class Handler(SimpleHTTPRequestHandler):
  def translate_path(self,path):
   path=unquote(urlsplit(path).path)

@@ -26,7 +26,9 @@ class LaboratoryResponses(unittest.TestCase):
    r=next(r for r in self.curves if r['response_id']==code);self.assertLess(r['q_min'],-100);self.assertLess(r['strain_min'],-2);self.assertGreater(r['n_points'],1000)
   for p in self.locations:
    for r in p['rows'].get('triaxial_response',[]):
-    if r['sample_state']=='Reconstituted':self.assertIsNone(p['x']);self.assertIsNone(r['depth_m'])
+    if r['sample_state']=='Reconstituted':
+     if r['response_id'].startswith('camilla_'):self.assertIsNotNone(p['x']);self.assertEqual(r['depth_m'],8.35);self.assertEqual(r['sample'],'17A')
+     else:self.assertIsNone(p['x']);self.assertIsNone(r['depth_m'])
  def test_small_hydraulic_values_in_site_overview(self):
   rs=[r for r in self.d['parameter_overview']['rows'] if r.get('dataset')=='oedometer_hydraulic'];self.assertEqual(len(rs),2)
   for r in rs:

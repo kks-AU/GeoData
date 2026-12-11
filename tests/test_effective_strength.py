@@ -30,7 +30,7 @@ class EffectiveStrength(unittest.TestCase):
   added=[r for r in self.rows if r.get('failure_summary_origin')]
   self.assertEqual(len(added),4)
   for r in added:
-   self.assertEqual(r['sample_state'],'Reconstituted');self.assertEqual(r['source_sheet'],'Shear_2');self.assertIsNone(r['depth_m']);self.assertEqual(r['test_type_normalized'],'CIU');self.assertTrue(r['stress_source_cells'])
+   self.assertEqual(r['sample_state'],'Reconstituted');self.assertEqual(r['source_sheet'],'Shear_2');self.assertEqual(r['depth_m'],8.35);self.assertEqual(r['test_type_normalized'],'CIU');self.assertTrue(r['stress_source_cells'])
   curves=[r for p in self.d['points']+self.d['unlocated'] for r in p['rows'].get('triaxial_response',[]) if r.get('plot_excluded')]
   self.assertEqual(len(curves),1);self.assertEqual(curves[0]['depth_m'],3.5)
 
