@@ -21,12 +21,12 @@ class LaboratoryResponses(unittest.TestCase):
    for v in [rows[0],rows[len(rows)//2],rows[-1]]:self.assertAlmostEqual(v[7],v[6]-rows[0][6],delta=1e-6)
   self.assertEqual(total,self.d['lab_response_coverage']['curve_points'])
  def test_signed_extension_and_specimen_states(self):
-  states={r['sample_state'] for r in self.curves};self.assertEqual(states,{'Intact','Recon','Remoulded'})
+  states={r['sample_state'] for r in self.curves};self.assertEqual(states,{'Intact','Reconstituted'})
   for code in ['ma_AE2','ma_AE3','ma_AE5']:
    r=next(r for r in self.curves if r['response_id']==code);self.assertLess(r['q_min'],-100);self.assertLess(r['strain_min'],-2);self.assertGreater(r['n_points'],1000)
   for p in self.locations:
    for r in p['rows'].get('triaxial_response',[]):
-    if r['sample_state']=='Remoulded':self.assertIsNone(p['x']);self.assertIsNone(r['depth_m'])
+    if r['sample_state']=='Reconstituted':self.assertIsNone(p['x']);self.assertIsNone(r['depth_m'])
  def test_small_hydraulic_values_in_site_overview(self):
   rs=[r for r in self.d['parameter_overview']['rows'] if r.get('dataset')=='oedometer_hydraulic'];self.assertEqual(len(rs),2)
   for r in rs:
