@@ -31,3 +31,10 @@ class SpecimenMetadata(unittest.TestCase):
   for r in curves:
    f=failures[r['plot_test_no']];self.assertEqual(r['overview_row'],f['overview_row']);self.assertEqual(r['sample'],f['sample']);self.assertEqual(r['failure_summary_source'],f['source']);self.assertEqual(r['failure_summary_row'],f['source_row'])
    for field in ['p_failure_kPa','q_failure_kPa','s_failure_kPa','t_failure_kPa']:self.assertEqual(r[field],f[field])
+
+ def test_camilla_failure_strain_uses_the_selected_source_point(self):
+  expected={'T22':(10.03,'Y4'),'T23':(6.43,'Y2'),'T24':(9.8,'B9616'),'T25':(7.09,'W2')}
+  for p in self.locations:
+   for r in p['rows'].get('effective_strength',[]):
+    if r['plot_test_no'] in expected:
+     strain,cell=expected[r['plot_test_no']];self.assertEqual(r['failure_axial_strain_percent'],strain);self.assertEqual(r['failure_axial_strain_cell'],cell);self.assertEqual(r['failure_axial_strain_sheet'],'Shear_2');self.assertEqual(r['failure_axial_strain_source'],r['source'])

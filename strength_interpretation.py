@@ -27,8 +27,17 @@ def apply_strength_interpretation(data,site):
    selected_row=rs[1][col];code=r['response_id'];no={'camilla_B1RMLD':22,'camilla_B21':23,'camilla_B22RMLD':24,'camilla_B3RMLD':25}[code]
    p_reported=next((line[j+1] for line in rs for j,v in enumerate(line[:-1]) if v=="p'f"),None)
    rec={'plot_test_no':f'T{no:02d}','location_id':p['name'],'depth_m':None,'depth_reported':'Unlocated laboratory specimen','sample':r['test_id'],'test_id':r['test_id'],'test_type':'CIUC','test_type_normalized':'CIU','sample_state':'Reconstituted','source_sample_state':r.get('source_sample_state'),'specimen_state_note':r.get('specimen_state_note'),'laboratory':r['laboratory'],'sigma_v_failure_kPa':av,'sigma_h_failure_kPa':rv,'p_failure_kPa':(av+2*rv)/3,'q_failure_kPa':av-rv,'s_failure_kPa':(av+rv)/2,'t_failure_kPa':(av-rv)/2,'p_failure_reported_kPa':p_reported,'wl_percent':None,'wl_reported':None,'calcite_percent':None,'source':r['source'],'source_sheet':'Shear_2','source_row':5,'stress_source_cells':f'{openpyxl.utils.get_column_letter(col+1)}5;{openpyxl.utils.get_column_letter(col+1)}6','selected_failure_row_reported':selected_row,'failure_summary_origin':'Camilla Shear_2 selected failure','notes':'Curated effective axial/radial stresses at the source-selected failure point, not the maximum over later loading cycles. Stress invariants recomputed with exact 1/3 and 1/2; reported p′ is retained separately.'}
+   # Reported failure strain is an independently labelled cell in each Shear_2 summary.
+   strain=next(((i+1,j+1,line[j+1]) for i,line in enumerate(rs) for j,v in enumerate(line[:-1]) if str(v).replace(' ','').replace('_','')=='εf'),None)
+   if strain and isinstance(strain[2],(int,float)) and math.isfinite(strain[2]):
+    rec.update(failure_axial_strain_percent=strain[2],failure_axial_strain_source=r['source'],failure_axial_strain_sheet='Shear_2',failure_axial_strain_cell=f'{openpyxl.utils.get_column_letter(strain[1]+1)}{strain[0]}')
    # Consolidation histories: effective radial stress is K on step 1 and N on later steps.
    w=openpyxl.load_workbook(path,data_only=True,read_only=True);stages=[]
+   if rec.get('failure_axial_strain_percent') is None:
+    for i,line in enumerate(w['Shear_2'].iter_rows(max_col=2,values_only=True),1):
+     if line[0]==selected_row and isinstance(line[1],(int,float)):
+      rec.update(failure_axial_strain_percent=line[1],failure_axial_strain_source=r['source'],failure_axial_strain_sheet='Shear_2',failure_axial_strain_cell=f'B{i}')
+      break
    for sheet in w:
     if not sheet.title.startswith('Consolidation Step'):continue
     col_idx=10 if sheet.title=='Consolidation Step 1' else 13

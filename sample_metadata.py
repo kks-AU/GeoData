@@ -45,12 +45,17 @@ def apply_sample_metadata(data,site):
     if dataset=='triaxial_response' and i in failure_by_overview:
      failure=failure_by_overview[i];rec['plot_test_no']=failure['plot_test_no']
      for field in ['p_failure_kPa','q_failure_kPa','s_failure_kPa','t_failure_kPa']:rec[field]=failure[field]
-     rec.update(failure_summary_source=failure['source'],failure_summary_sheet=failure['source_sheet'],failure_summary_row=failure['source_row'])
+     rec.update(failure_summary_source=failure['source'],failure_summary_sheet=failure['source_sheet'],failure_summary_row=failure['source_row'],failure_selection_rule='Source-selected Camilla Shear_2 failure-summary cells, referencing the author-selected numerical row; no new maximum chosen.' if failure.get('failure_summary_origin') else 'Reported overview v4 failure stresses (AC/AD); no common maximum-q or stress-ratio criterion imposed by viewer.')
     rec.update(overview_source=path.name,overview_sheet='Lab test data',overview_row=i,
       overview_borehole=str(r[0]),overview_sample_id=str(r[1]) if r[1] is not None else '',overview_lab_id=str(r[2]) if r[2] is not None else '',
       overview_test_zone=r[3],soil_description=r[4],sample_description=r[5],sample_colour=r[6],specimen_dimensions=r[10],apparatus=r[11],cell_type=r[12],water_type=r[13],
-      failure_axial_strain_percent=numeric(r[35]),w0_percent=numeric(r[18]),wp_percent=numeric(r[20]),PI_percent=numeric(r[22]),gamma_kN_m3=numeric(r[23]),initial_void_ratio=numeric(r[17]),specific_gravity_reported=r[24],
+      w0_percent=numeric(r[18]),wp_percent=numeric(r[20]),PI_percent=numeric(r[22]),gamma_kN_m3=numeric(r[23]),initial_void_ratio=numeric(r[17]),specific_gravity_reported=r[24],
       metadata_source_cells=f'A{i}:H{i};K{i}:Z{i};AJ{i};BI{i}')
+    failure=failure_by_overview.get(i,rec)
+    if is_camilla and failure.get('failure_axial_strain_source'):
+     for field in ['failure_axial_strain_percent','failure_axial_strain_source','failure_axial_strain_sheet','failure_axial_strain_cell']:rec[field]=failure.get(field)
+    else:
+     rec.update(failure_axial_strain_percent=numeric(r[35]),failure_axial_strain_source=path.name,failure_axial_strain_sheet='Lab test data',failure_axial_strain_cell=f'AJ{i}')
     # The table displays the parent sample and lab specimen as separate identifiers.
     rec['sample']=rec['overview_sample_id']
     rec['wl_percent']=numeric(r[21]);rec['wl_reported']=str(r[21]) if r[21] is not None else None
