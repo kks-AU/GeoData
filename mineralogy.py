@@ -18,6 +18,26 @@ def calculate_replicate(eg,h550,weighted=True):
   a=[a[0],4*a[1],2*max(a[2]-scale*area(h550,12.40,.25),0),2*scale*area(h550,18.78,.25)]
  total=sum(a);return {k:100*v/total if total else None for (k,_,_),v in zip(TARGETS,a)}
 
+def bjoerslev(points):
+ # Independent check of the signed trapezoidal areas in XRD_analysis.m.
+ net=[]
+ for lo,hi in [(4.10,6.65),(8.35,9.40),(11.70,13.25),(17.15,18.30),(18.30,19.25)]:
+  scan=[(x,y) for x,y,*_ in points if lo<=x<=hi]
+  n=max(3,math.floor(len(scan)*.1+.5))
+  def anchor(edge):
+   return statistics.mean(x for x,y in edge),statistics.median(y for x,y in edge)
+  l,a=anchor(scan[:n]);r,b=anchor(scan[-n:])
+  residual=[(x,y-a-(x-l)*(b-a)/(r-l)) for x,y in scan]
+  net.append(sum((v+w)*(t-s)/2 for (s,v),(t,w) in zip(residual,residual[1:])))
+ s,i,k,u,v=[max(0,x) for x in net]
+ total=s+2.5*i+.9*k
+ out=dict(zip(['Net17','Net10','Net7','Net5','Net47'],net))
+ out.update(Smectite=100*s/total,Illite=250*i/total,KplusC=90*k/total)
+ if 2*u+v:
+  out['RawChlorite']=out['Illite']*v/(2*u+v)
+  out['RawKaolinite']=out['KplusC']-out['RawChlorite']
+ return out
+
 def apply_mineralogy(data,site,repo):
  root=site/'Lab testing/XRD';folder=root/'2022 DTU';files=set();samples=[]
  for key,depth,borehole,lo,hi in SAMPLES:
@@ -44,17 +64,21 @@ def apply_mineralogy(data,site,repo):
   samples.append({'id':key,'depth_from_m':lo,'depth_to_m':hi,'reported_borehole':borehole,'location_note':'Suffix C is explicit in the source filename.' if key=='C-8.35' else 'Borehole suffix is not specified in these filenames; no A/B/C QGIS location inferred.','scans':scans})
  interpretations=[];bundled=[]
  bundle_dir=repo/'matlab/mineralogy';bundle_dir.mkdir(parents=True,exist_ok=True)
- for suffix,key,title,script in [('', 'weighted','EG + 550°C · weighted','XRD_analysis.m'),('_EGonly','eg_only','EG only · unweighted','XRD_analysis_no_scaling.m')]:
+ files.add(str((root/'Bjørslev regneark/XRD eksempel.xls').relative_to(site)))
+ for suffix,key,title,script in [('', 'bjoerslev','Bjørslev · EG peak areas','XRD_analysis.m'),('_Biscaye','weighted','EG + 550°C · weighted','XRD_analysis_Biscaye.m'),('_EGonly','eg_only','EG only · unweighted','XRD_analysis_no_scaling.m')]:
   tables={}
   for kind in ['means','std','replicates']:
    path=root/f'clay_results_{kind}{suffix}.csv';files.add(str(path.relative_to(site)))
    (bundle_dir/path.name).write_bytes(path.read_bytes());bundled.append(str((bundle_dir/path.name).relative_to(repo)))
-   with path.open() as stream:tables[kind]=[{k:(float(v) if k not in ['Row','Sample'] else v) for k,v in r.items()} for r in csv.DictReader(stream)]
+   with path.open() as stream:tables[kind]=[{k:(None if v=="NaN" else float(v) if k not in ['Row','Sample'] else v) for k,v in r.items()} for r in csv.DictReader(stream)]
   # Verify the exported interpretation against the exact supplied script equations.
   for sample in samples:
    for replicate in ['A','B']:
     eg=next(s for s in sample['scans'] if s['treatment']=='eg' and s['replicate']==replicate)['peaks'];h550=next(s for s in sample['scans'] if s['treatment']=='h550' and s['replicate']==replicate)['peaks']
-    expected=calculate_replicate(eg,h550,key=='weighted');record=next(r for r in tables['replicates'] if r['Sample']==sample['id'] and r['Rep']==('A','B').index(replicate)+1)
+    if key=='bjoerslev':
+     expected=bjoerslev(next(s['points'] for s in sample['scans'] if s['treatment']=='eg' and s['replicate']==replicate))
+    else:expected=calculate_replicate(eg,h550,key=='weighted')
+    record=next(r for r in tables['replicates'] if r['Sample']==sample['id'] and r['Rep']==('A','B').index(replicate)+1)
     for mineral,value in expected.items():assert abs(record[mineral]-value)<1e-8,(sample['id'],key,replicate,mineral)
   (bundle_dir/script).write_bytes((root/script).read_bytes());bundled.append(str((bundle_dir/script).relative_to(repo)))
   files.add(str((root/script).relative_to(site)));interpretations.append({'id':key,'label':title,'script':str((root/script).relative_to(site)),'script_link':str((bundle_dir/script).relative_to(repo)),**tables})
@@ -70,4 +94,4 @@ def apply_mineralogy(data,site,repo):
   source=semroot/rel;image=Image.open(source);name=source.stem;asset=out/(name+'.png');image.save(asset,optimize=True)
   files.add(str(source.relative_to(site)))
   sem.append({'id':name,'technique':technique,'borehole':'TSH B3-C','map_location':'TSH.B3-C','depth_m':depth,'material':'Søvind Marl','scale_bar_um':scale,'magnification':mag,'path':str(asset.relative_to(repo)),'width':image.width,'height':image.height,'source':str(source.relative_to(site)),'location_source':str(overview.relative_to(site)),'location_source_table':1,'location_source_row':row,'overview_borehole_text':overview_record[0],'overview_image_ids':overview_record[3],'location_note':'Cryo group labelled “all” in the overview.' if technique=='Cryo SEM' else 'Image ID is within the overview’s listed dry SEM range.'})
- data['mineralogy']={'sem':sem,'xrd_samples':samples,'interpretations':interpretations,'peak_targets':[{'mineral':m,'two_theta':c,'half_window_deg':w} for m,c,w in TARGETS],'files':sorted(files),'bundled_files':bundled,'notes':{'intensity':'Default relative intensity is 100 I / Imax for each scan within the displayed 2θ range. No smoothing. Optional background correction uses max(I−source fitted background,0), then renormalizes in that range. Vertical offsets are display-only; raw counts are retained in CSV.','peaks':'Labels mark dominant EG peak-list entries within the exact MATLAB target windows. They are candidate assignments, not automatic phase confirmation. K=kaolinite, I=illite; smectite labels refer to the EG-expanded reflection. Missing picked peaks are not invented.','quantification':'Script outputs normalize selected clay-reflection areas to 100%; these are semiquantitative clay-assemblage estimates, not bulk-soil mass percentages. Zero selected-window contribution does not prove mineral absence.','sem':'Lossless full-resolution PNG conversions retain the complete source images, instrument strips and scale bars. Sample locations come from SEM overview DTU 2023, table 1.'}}
+ data['mineralogy']={'sem':sem,'xrd_samples':samples,'interpretations':interpretations,'peak_targets':[{'mineral':m,'two_theta':c,'half_window_deg':w} for m,c,w in TARGETS],'files':sorted(files),'bundled_files':bundled,'notes':{'intensity':'Default relative intensity is 100 I / Imax for each scan within the displayed 2θ range. No smoothing. Optional background correction uses max(I−source fitted background,0), then renormalizes in that range. Vertical offsets are display-only; raw counts are retained in CSV.','peaks':'Labels mark dominant EG peak-list entries within the exact MATLAB target windows. They are candidate assignments, not automatic phase confirmation. K+C=kaolinite plus chlorite, I=illite. Labels show peak-list picks only. Bjørslev uses scan integrations independently of these picks. smectite labels refer to the EG-expanded reflection. Missing picked peaks are not invented.','quantification':'Script outputs normalize selected clay-reflection areas to 100%; these are semiquantitative clay-assemblage estimates, not bulk-soil mass percentages. Zero selected-window contribution does not prove mineral absence.','sem':'Lossless full-resolution PNG conversions retain the complete source images, instrument strips and scale bars. Sample locations come from SEM overview DTU 2023, table 1.'}}

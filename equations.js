@@ -62,6 +62,8 @@ function equationCatalogue(){
   mineral_chlorite:eq(v('A','Chl'),r(v('s'),v('A','4.75 Å, 550'))),
   mineral_fraction:eq(v('f','j'),r(n(100),f(r(v('w','j'),v('A','j')),r('<munderover>'+o('∑')+r(v('k'),o('='),n(1))+n(4)+'</munderover>',v('w','k'),v('A','k'))))),
   mineral_weights:eq(br(r(v('w','Sme'),o(','),v('w','Ill'),o(','),v('w','Kao'),o(','),v('w','Chl'))),br(r(n(1),o(','),n(4),o(','),n(2),o(','),n(2)))),
+  bj_total:eq(v('T'),r(v('A','17'),plus,n(2.5),v('A','10'),plus,n(0.9),v('A','7'))),
+  bj_split:eq(v('C'),r(v('I'),f(v('A','4.7'),r(n(2),v('A','5'),plus,v('A','4.7'))))),
   mineral_unweighted:eq(v('w','j'),n(1))
  };
  return C;
@@ -119,7 +121,9 @@ function methodEquationsHTML(which,methods){
  return content;
 }
 function xrdNormalizationHTML(options){return equationRows([options.background?'xrd_background':'xrd_raw','xrd_relative','xrd_angle'])+'<p class="meta">'+equationProse('I is measured intensity; J is the intensity used for normalization. ',{I:EQ.v('I'),J:EQ.v('J')})+(options.background?'The source fitted background is subtracted; negative residuals are clipped to zero. ':'No background subtraction is applied. ')+`Each scan with a positive displayed-range maximum is normalized independently within ${options.from}–${options.to}°. Invalid or zero-maximum scans have no plotted relative intensities. Conditions share the same 0–100% intensity axis; no vertical offset or smoothing is applied.</p>`;}
-function mineralEquationsHTML(method){let keys=method==='weighted'?['mineral_scale','mineral_kaolinite','mineral_chlorite','mineral_weights','mineral_fraction']:['mineral_unweighted','mineral_fraction'];return equationRows(keys)+'<p class="meta">'+equationProse((method==='weighted'?'A denotes selected reflection area; s scales the 550°C scan to EG using the illite 001 area. If the 550°C illite area is zero, the source script uses s = 1. Smectite and illite use the EG 17 Å and 10 Å areas. ':'A denotes selected EG reflection area, without 550°C subtraction or extra weighting. ')+'f is the selected-clay percentage. Indices Sme, Ill, Kao and Chl denote smectite, illite, kaolinite and chlorite. Percentages require a positive weighted area sum. These working assignments retain the uncertainty described below.',{A:EQ.v('A')})+'</p>';}
+function mineralEquationsHTML(method){
+ if(method==='bjoerslev')return equationRows(['bj_total','bj_split'])+'<p>Each A is an integrated EG area at the indicated spacing in Å. Divide the three terms of T by T and multiply by 100 for smectite, illite (I) and combined kaolinite plus chlorite. Subtract chlorite (C) from the combined percentage for kaolinite. A zero split denominator leaves both unresolved.</p>';
+ let keys=method==='weighted'?['mineral_scale','mineral_kaolinite','mineral_chlorite','mineral_weights','mineral_fraction']:['mineral_unweighted','mineral_fraction'];return equationRows(keys)+'<p class="meta">'+equationProse((method==='weighted'?'A denotes selected reflection area; s scales the 550°C scan to EG using the illite 001 area. If the 550°C illite area is zero, the source script uses s = 1. Smectite and illite use the EG 17 Å and 10 Å areas. ':'A denotes selected EG reflection area, without 550°C subtraction or extra weighting. ')+'f is the selected-clay percentage. Indices Sme, Ill, Kao and Chl denote smectite, illite, kaolinite and chlorite. Percentages require a positive weighted area sum. These working assignments retain the uncertainty described below.',{A:EQ.v('A')})+'</p>';}
 
 let scientificMathFontPromise;
 function scientificMathFontData(){

@@ -1,7 +1,7 @@
 import json,csv,math,statistics,unittest
 from pathlib import Path
 from PIL import Image,ImageChops
-from mineralogy import load_sheet,calculate_replicate
+from mineralogy import load_sheet,calculate_replicate,bjoerslev
 from workspace_paths import resolve_site
 ROOT=Path(__file__).resolve().parents[1]
 class MineralogyData(unittest.TestCase):
@@ -23,17 +23,17 @@ class MineralogyData(unittest.TestCase):
      source=rows[p[4]-1];self.assertEqual(p[:4],[source[1],source[2],source[4],source[3]])
     count+=len(s['points'])
   self.assertEqual(count,18824)
- def test_both_matlab_methods_match_peak_lists_and_csv(self):
+ def test_matlab_methods_match_scans_and_csv(self):
   for method in self.data['interpretations']:
    for sample in self.data['xrd_samples']:
     for i,rep in enumerate(['A','B'],1):
      eg=next(s for s in sample['scans'] if s['replicate']==rep and s['treatment']=='eg')['peaks'];heated=next(s for s in sample['scans'] if s['replicate']==rep and s['treatment']=='h550')['peaks']
-     calc=calculate_replicate(eg,heated,method['id']=='weighted');reported=next(r for r in method['replicates'] if r['Sample']==sample['id'] and r['Rep']==i)
+     calc=bjoerslev(next(s['points'] for s in sample['scans'] if s['replicate']==rep and s['treatment']=='eg')) if method['id']=='bjoerslev' else calculate_replicate(eg,heated,method['id']=='weighted');reported=next(r for r in method['replicates'] if r['Sample']==sample['id'] and r['Rep']==i)
      for m,value in calc.items():self.assertAlmostEqual(value,reported[m],places=8)
     mean=next(r for r in method['means'] if r['Row']==sample['id']);sd=next(r for r in method['std'] if r['Row']==sample['id'])
-    for m in ['Smectite','Illite','Kaolinite','Chlorite']:
+    for m in set(mean)-{'Row'}:
      values=[r[m] for r in method['replicates'] if r['Sample']==sample['id']];self.assertAlmostEqual(mean[m],statistics.mean(values),places=8);self.assertAlmostEqual(sd[m],statistics.stdev(values),places=8)
-    self.assertAlmostEqual(sum(mean[m] for m in ['Smectite','Illite','Kaolinite','Chlorite']),100,places=8)
+    self.assertAlmostEqual(sum(mean[m] for m in set(mean)-{'Row'}),100,places=8)
  def test_peak_assignments_do_not_invent_missing_illite(self):
   sample=next(s for s in self.data['xrd_samples'] if s['id']=='BH3-5.17')
   for s in sample['scans']:

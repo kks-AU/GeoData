@@ -1,183 +1,101 @@
-%% XRD clay quantification from Bruker peak lists (COLUMN INDICES, R2020b safe)
-% Quantification reflections (Cu Kα):
-%  Smectite 001 ~17 Å  ->  2θ ≈ 5.15°  (EG)
-%  Illite   001 ~10 Å  ->  2θ ≈ 8.90°  (EG)
-%  Kaolinite001 ~7.15 Å->  2θ ≈ 12.40° (EG − scaled H550 residual)
-%  Chlorite 003 ~4.75 Å->  2θ ≈ 18.78° (scaled H550 residual)
-%
-% Biscaye weighting: Sme=1, Ill=4, Kao=2, Chl=2
-% Outputs: replicate-level %, mean ± std, stacked bar chart
+%% Hinge DTU 2022 | Bjørslev, XRD eksempel.xls, Data table 3
+% Run from this folder or set GEODATA_HINGE_ROOT for the GeoData copy.
+root=fileparts(mfilename('fullpath'));
+source=root;
+if ~isfolder(fullfile(source,'2022 DTU'))
+ source=fullfile(getenv('GEODATA_HINGE_ROOT'),'Lab testing','XRD');
+end
+book=fullfile(source,'Bjørslev regneark','XRD eksempel.xls');
+inputs=readmatrix(book,'Sheet','Data','Range','BK7:BO17','UseExcel',false);
+expected=readmatrix(book,'Sheet','Data','Range','GG7:GJ17','UseExcel',false);
+assert(isequal(size(expected),[11 4]) && all(abs(ole_quantify(inputs)-expected)<1e-9,'all'));
+ids=["B3-4.16";"BH3-5.17";"BH3-6.35";"C-8.35"];
+depth=["4.16-4.20","5.17-5.20","6.35-6.40","8.35-8.45"];
+files=dir(fullfile(source,'2022 DTU','*ethylenglycol*scan data.xlsx'));
+% Windows are reconstruction choices in degrees 2theta. Avoid the intense
+% low-angle feature below 4 degrees. No smoothing or display normalization.
+wins=[4.10 6.65;8.35 9.40;11.70 13.25;17.15 18.30;18.30 19.25];
+bands=[4.6 5.7;8.5 9.15;12 13;17.4 18;18.55 19.05];
+areas=zeros(8,5); snr=areas; signed=areas;
+Sample=repelem(ids,2); Rep=repmat([1;2],4,1);
+fig=figure('Visible','off','Color','white','Position',[50 50 1500 1300]);
+tiledlayout(8,5,'TileSpacing','compact'); labels=["17","10","7","5","4.7"];
+for i=1:8
+ letter=char(64+Rep(i));
+ names=string({files.name});
+ hit=contains(names,depth(ceil(i/2))) & ~startsWith(names,'~$') & ...
+     (contains(names," "+letter+"_") | contains(names," "+letter+" -"));
+ assert(nnz(hit)==1,'Ambiguous or missing EG scan for %s %s',Sample(i),letter);
+ file=files(hit);
+ scan=readmatrix(fullfile(file.folder,file.name),'Range','B2:C372','UseExcel',false);
+ assert(size(scan,1)==371 && all(isfinite(scan),'all') && all(diff(scan(:,1))>0));
+ for j=1:5
+  z=xrd_peak(scan(:,[1 1 2]),wins(j,:),50,bands(j,:));
+  areas(i,j)=z.area; signed(i,j)=z.signedArea; snr(i,j)=z.heightNoiseRatio;
+  nexttile;plot(z.x,z.y,'k-',z.x,z.bg,'r--');grid on;
+  title(Sample(i)+" "+letter+" / "+labels(j)+" Å"); 
+ end
+end
+[p,kc,ok]=ole_quantify(areas);
+assert(all(isfinite(kc)) && all(abs(sum(p(:,1:2),2)+kc-100)<1e-9));
+% A screen for weak signals, not a calibrated detection limit.
+qualified=ok & all(snr(:,3:5)>3 & areas(:,3:5)>0,2);
+groups=[p(:,1:2) kc];
+columns={'Smectite','Illite','KplusC'};
+reps=[table(Sample,Rep) array2table(groups,'VariableNames',columns)];
+qc=array2table([signed snr p(:,3:4) double(qualified)],'VariableNames', ...
+ {'Net17','Net10','Net7','Net5','Net47','SNR17','SNR10','SNR7','SNR5','SNR47','RawChlorite','RawKaolinite','SplitQualified'});
+reps=[reps qc];
+pair=reshape(groups,2,4,3);
+means=array2table(squeeze(mean(pair,1)),'VariableNames',columns,'RowNames',cellstr(ids));
+deviations=array2table(squeeze(std(pair,0,1)),'VariableNames',columns,'RowNames',cellstr(ids));
+writetable(reps,fullfile(root,'clay_results_replicates.csv'));
+writetable(means,fullfile(root,'clay_results_means.csv'),'WriteRowNames',true);
+writetable(deviations,fullfile(root,'clay_results_std.csv'),'WriteRowNames',true);
+exportgraphics(fig,fullfile(root,'Bjoerslev_integration.png'),'Resolution',135);close(fig);
+fig=figure('Visible','off','Color','white');
+bar(means{:,:},'stacked');xticks(1:4);xticklabels(ids);ylim([0 100]);
+ylabel('Selected clay minerals (%)');legend('Smectite','Illite','Kaolinite + chlorite','Location','southoutside','Orientation','horizontal');
+title('Hinge | Bjørslev EG | A/B means');
+exportgraphics(fig,fullfile(root,'Bjoerslev_means.png'),'Resolution',160);close(fig);
+disp(means);disp(deviations);disp(qc);
 
-clear; clc;
-
-%% ====== USER SETTINGS ======
-
-% Folder containing Excel peak lists
-% Example macOS path:
-% addpath('/Users/yourname/Documents/2022 DTU');
-addpath('2022 DTU');   % <-- change to your real folder
-
-% ---- COLUMN NUMBERS (1-based) ----
-% Set these to match YOUR Bruker export layout
-col_tth    = 2;   % column index for 2θ position (e.g. "Pos___2__")
-col_area   = 12;   % column index for integrated area (e.g. "Area_cts__2__")
-col_height = 16;   % column index for peak height     (optional QC)
-
-% Biscaye weights
-k_sme = 1; k_ill = 4; k_kao = 2; k_chl = 2;
-
-% Target reflections (2θ, degrees) and windows
-tth_sme = 5.15;   win_sme = 0.30;    % Smectite 001 (EG)
-tth_ill = 8.90;   win_ill = 0.25;    % Illite   001 (EG)  + scaling ref
-tth_kao = 12.40;  win_kao = 0.25;    % Kaolinite 001 (EG & H550)
-tth_chl = 18.78;  win_chl = 0.25;    % Chlorite  003 (EG & H550)
-
-% -------- Define samples (replicates A & B) --------
-% Use exact filenames as on disk (addpath above should make them visible)
-samples(1).name = 'B3-4.16';
-samples(1).EG   = { ...
-  'Hinge TSH B3_4.16-4.20 A_ethylenglycol - peak list.xlsx', ...
-  'Hinge TSH B3_4.16-4.20 B_ethylenglycol - peak list.xlsx'};
-samples(1).H550 = { ...
-  'Hinge TSH B3_4.16-4.20 A_550 degrees - peak list.xlsx', ...
-  'Hinge TSH B3_4.16-4.20 B_550 degrees - peak list.xlsx'};
-
-samples(2).name = 'C-8.35';
-samples(2).EG   = { ...
-  'T5H B3-C A - 8.35-8.45 -ethylenglycol - peak list.xlsx', ...
-  'T5H B3-C B - 8.35-8.45 -ethylenglycol - peak list.xlsx'};
-samples(2).H550 = { ...
-  'T5H B3-C A - 8.35-8.45 -550 degrees - peak list.xlsx', ...
-  'T5H B3-C B - 8.35-8.45 -550 degrees - peak list.xlsx'};
-
-samples(3).name = 'BH3-5.17';
-samples(3).EG   = { ...
-  'TSH BH3 5.17-5.20 A_ethylenglycol_peak list.xlsx', ...
-  'TSH BH3 5.17-5.20 B_ethylenglycol_peak list.xlsx'};
-samples(3).H550 = { ...
-  'TSH BH3 5.17-5.20 A_550 degrees_peak list.xlsx', ...
-  'TSH BH3 5.17-5.20 B_550 degrees_peak list.xlsx'};
-
-samples(4).name = 'BH3-6.35';
-samples(4).EG   = { ...
-  'TSH BH3 6.35-6.40 A_ethylenglycol_peak list.xlsx', ...
-  'TSH BH3 6.35-6.40 B_ethylenglycol_peak list.xlsx'};
-samples(4).H550 = { ...
-  'TSH BH3 6.35-6.40 A_550 degrees_peak list.xlsx', ...
-  'TSH BH3 6.35-6.40 B_550 degrees_peak list.xlsx'};
-
-%% ====== PROCESSING (replicates -> mean ± std) ======
-
-all_results = table();     % replicate-level %
-mean_results = [];         % per-sample mean
-std_results  = [];         % per-sample std
-
-for i = 1:numel(samples)
-    rep_vals = [];  % rows = replicates, cols = [Sme Ill Kao Chl]
-    for r = 1:numel(samples(i).EG)
-        % Load peak lists (column number indexing; header names irrelevant)
-        EG   = readtable(samples(i).EG{r},   'VariableNamingRule','preserve');
-        H550 = readtable(samples(i).H550{r}, 'VariableNamingRule','preserve');
-
-        % Sanity check: make sure table has enough columns
-        minCols = max([col_tth, col_area, col_height]);
-        if width(EG) < minCols || width(H550) < minCols
-            error('Table in %s or %s has fewer than %d columns. Check col indices.', ...
-                samples(i).EG{r}, samples(i).H550{r}, minCols);
-        end
-
-        % ===== 1) Cross-scan scaling using illite 001 (10 Å) =====
-        ill_EG   = getAreaBy2Theta_idx(EG,   col_tth, col_area, tth_ill, win_ill);
-        ill_H550 = getAreaBy2Theta_idx(H550, col_tth, col_area, tth_ill, win_ill);
-        scale = 1; if ill_H550 > 0, scale = ill_EG / ill_H550; end
-
-        % ===== 2) Areas from target reflections =====
-        % Smectite (EG 17 Å)
-        sme_area = getAreaBy2Theta_idx(EG,   col_tth, col_area, tth_sme, win_sme);
-
-        % Illite (EG 10 Å) — use the same area we used for scaling
-        ill_area = ill_EG;
-
-        % Kaolinite 001 at 7 Å = EG − (scaled H550) to remove chlorite at ~7.1 Å
-        kao_EG   = getAreaBy2Theta_idx(EG,   col_tth, col_area, tth_kao, win_kao);
-        kao_H550 = getAreaBy2Theta_idx(H550, col_tth, col_area, tth_kao, win_kao);
-        kao_area = max(kao_EG - scale * kao_H550, 0);
-
-        % Chlorite 003 at 4.75 Å = scaled H550 residual
-        chl_H550_raw = getAreaBy2Theta_idx(H550, col_tth, col_area, tth_chl, win_chl);
-        chl_area     = scale * chl_H550_raw;
-
-        % ===== 3) Biscaye weighting -> percentages =====
-        [Sme, Ill, Kao, Chl] = biscuit2pct(sme_area, ill_area, kao_area, chl_area, ...
-                                           k_sme,    k_ill,    k_kao,    k_chl);
-
-        rep_vals = [rep_vals; Sme, Ill, Kao, Chl];
-
-        % Store replicate-level
-        all_results = [all_results; table( ...
-            string(samples(i).name), r, Sme, Ill, Kao, Chl, ...
-            'VariableNames', {'Sample','Rep','Smectite','Illite','Kaolinite','Chlorite'})];
-    end
-
-    % Per-sample mean and std across replicates
-    mean_results = [mean_results; mean(rep_vals, 1, 'omitnan')];
-    std_results  = [std_results;  std(rep_vals, 0, 1, 'omitnan')];
+function [p,kc,ok]=ole_quantify(a)
+% Data!BK:BO EG integrated areas [17 10 7 5 4.7] A, one specimen per row.
+% Raw Data!GG:GJ percentages [smectite illite chlorite kaolinite].
+validateattributes(a,{'double'},{'2d','ncols',5,'finite','nonnegative','nonempty'});
+w=a(:,1:3).*[1 2.5 .9];
+g=100*w./sum(w,2); % zero sum -> undefined
+kc=g(:,3);
+half=a(:,5)/2;
+c=g(:,2).*half./(half+a(:,4)); % GI uses GH (illite), not EC (K+C)
+p=[g(:,1:2),c,kc-c];
+ok=all(isfinite(p) & p>=0,2);
 end
 
-% Wrap up as tables (row names = sample names)
-mean_tbl = array2table(mean_results, 'VariableNames',{'Smectite','Illite','Kaolinite','Chlorite'}, ...
-                       'RowNames', {samples.name});
-std_tbl  = array2table(std_results,  'VariableNames',{'Smectite','Illite','Kaolinite','Chlorite'}, ...
-                       'RowNames', {samples.name});
-
-%% ====== PLOTS & EXPORTS ======
-
-% Stacked bar of per-sample averages
-figure('Color','w'); 
-bar(mean_tbl{:,:}, 'stacked', 'LineWidth', 1.2);
-colormap([0.3 0.6 0.9; 0.9 0.6 0.0; 0.2 0.8 0.4; 0.6 0.3 0.7]); % Sme, Ill, Kao, Chl
-set(gca,'XTickLabel',{samples.name},'FontSize',12,'FontWeight','bold');
-ylabel('Clay mineral content (%)','FontSize',12);
-xlabel('Sample','FontSize',12);
-ylim([0 100]); grid on;
-legend({'Smectite','Illite','Kaolinite','Chlorite'},'Location','eastoutside');
-title('Clay mineral assemblages (EG + 550°C; fixed reflections; Biscaye weights)','FontSize',14);
-
-% Exports
-writetable(all_results, 'clay_results_replicates.csv');
-writetable(mean_tbl,    'clay_results_means.csv', 'WriteRowNames',true);
-writetable(std_tbl,     'clay_results_std.csv',   'WriteRowNames',true);
-
-disp('Saved: clay_results_replicates.csv, clay_results_means.csv, clay_results_std.csv');
-
-%% ====== LOCAL FUNCTIONS (must be at end for R2020b) ======
-
-function A = getAreaBy2Theta_idx(tbl, col_tth, col_area, center_tth, half_window)
-% Returns the maximum INTEGRATED AREA within a 2θ window using COLUMN INDICES.
-% tbl: table; col_tth: column index for 2θ; col_area: column index for area
-    tth  = tbl{:, col_tth};
-    area = tbl{:, col_area};
-    mask = abs(tth - center_tth) <= half_window;
-    if any(mask)
-        A = max(area(mask));   % take dominant peak in window
-    else
-        A = 0;
-    end
+function z=xrd_peak(data,limits,q,heightWindow)
+assert(limits(1)>=data(1,1) && limits(2)<=data(end,1),'Integration window exceeds scan coverage');
+use=data(:,1)>=limits(1)&data(:,1)<=limits(2);
+z.x=data(use,1);z.y=data(use,3);
+assert(numel(z.x)>5,'Insufficient points in window');
+n=max(3,round(numel(z.x)*.10));
+yl=prctile(z.y(1:n),q);yr=prctile(z.y(end-n+1:end),q);
+xl=mean(z.x(1:n));xr=mean(z.x(end-n+1:end));
+z.bg=yl+(yr-yl)*(z.x-xl)/(xr-xl);net=z.y-z.bg;
+z.signedArea=trapz(z.x,net);
+z.area=max(z.signedArea,0);
+z.rectifiedArea=trapz(z.x,max(net,0)); % diagnostic only; old biased estimator
+target=find(z.x>=heightWindow(1)&z.x<=heightWindow(2));
+assert(~isempty(target),'No samples in diagnostic reflection band');
+[height,j]=max(net(target));idx=target(j);
+z.height=max(height,0);z.peakX=z.x(idx);z.peakBG=z.bg(idx);
+z.noise=std([net(1:n);net(end-n+1:end)]);
+z.heightNoiseRatio=z.height/max(z.noise,eps);
+z.resolved=z.height>3*z.noise; % descriptive screen, not calibrated detection limit
+z.edgePointCount=n;
+z.edgeResidual=[net(1:n);net(end-n+1:end)];
 end
 
-function [Sme, Ill, Kao, Chl] = biscuit2pct(sme_area, ill_area, kao_area, chl_area, k_s, k_i, k_k, k_c)
-% Biscaye weighting -> normalize to % of total clay
-    w_s = sme_area * k_s;
-    w_i = ill_area * k_i;
-    w_k = kao_area * k_k;
-    w_c = chl_area * k_c;
-    total = w_s + w_i + w_k + w_c;
-    if total <= 0
-        Sme = NaN; Ill = NaN; Kao = NaN; Chl = NaN;
-        return;
-    end
-    Sme = 100 * w_s / total;
-    Ill = 100 * w_i / total;
-    Kao = 100 * w_k / total;
-    Chl = 100 * w_c / total;
-end
+
+
+
