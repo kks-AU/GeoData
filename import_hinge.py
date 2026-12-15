@@ -204,6 +204,12 @@ def main():
  apply_mineralogy(base,site,OUT)
  from lab_response import apply_lab_responses
  apply_lab_responses(base,site,OUT)
+ from strength_interpretation import apply_strength_interpretation
+ apply_strength_interpretation(base,site)
+ from sample_metadata import apply_sample_metadata
+ apply_sample_metadata(base,site)
+ from triaxial_failure import apply_triaxial_failure
+ apply_triaxial_failure(base,OUT)
  from overview_catalogue import apply_parameter_overview
  apply_parameter_overview(base)
  base["literature"]=json.loads((OUT/"literature.json").read_text())

@@ -1,0 +1,2 @@
+# Viewer cache keys use the SHA-256 of the served JavaScript bytes.
+*.js text eol=lf

@@ -1,5 +1,7 @@
 /* Hinge topic routes share the existing plot selection and source-record viewer. */
-let topicReady=false,activeTopic='site';
+let topicReady=false,activeTopic='site',cptChartVersion='original';
+function updatedCPTChart(){return mode==='cpt_chart'&&cptChartVersion==='updated';}
+function syncCPTChartProfile(){if(!profiles.cpt_chart)return;profiles.cpt_chart.yAxis=updatedCPTChart()?'Normalized resistance Qtn (–)':'Normalized resistance Qt (–)';profiles.cpt_chart.note=updatedCPTChart()?'Robertson (2016), Figure 4: iterative stress-normalized Qtn versus Fr. Solid lines show updated boundaries; dashed lines show Robertson (1990). Shared location and depth filters apply. Panels use adopted geological layers. Readings outside Fr=0.1–10%, Qtn=1–1000 are counted below each panel. DOI: 10.1139/cgj-2016-0044.':'Robertson (1990), original nine-zone Qt–Fr chart, reproduced in Craig’s Soil Mechanics, Figure 6.9. Qt uses stress exponent n=1. Shared location and depth filters apply; panels use adopted geological layers.';}
 const topicNames={site:'Site overview',geology:'Engineering Geology',composition:'Soil composition',state:'State and Index properties',engineering:'Engineering properties',parameters:'Parameter overview',literature:'Literature'};
 const topicLastMode={composition:'calcite',state:'water',engineering:'strength'};
 function addTopicProfiles(){
@@ -57,7 +59,8 @@ function topicCollectRows(){
   if(mode==='sensitivity')for(let source of p.rows.vane||[]){let r=fieldVaneSensitivity(source);if(r)emit(p,'vane_sensitivity',r,r.sensitivity_calculated,'sensitivity_calculated',true);}
   if(mode==='chemistry')for(let r of p.rows.chemistry||[])for(let ion of ['Mg','Na','K','Ca'])emit(p,'chem_'+ion,r,r[ion+'_mg_L'],ion+'_mg_L');
   if(mode==='casagrande')for(let r of [...(p.rows.classification||[]),...(p.rows.lab_properties||[])])if(finite(r.wl_percent)&&finite(r.wp_percent)){let pi=r.wl_percent-r.wp_percent;if(pi>=0)emit(p,'plasticity',r,r.wl_percent,'wl_percent',true,{ordinate:pi});}
-  if(mode==='cpt_chart')for(let r of p.rows.cpt||[])if(finite(r.Qt_CPT)&&r.Qt_CPT>0&&finite(r.Fr_CPT)&&r.Fr_CPT>0&&r.geological_layer)emit(p,'cpt',r,r.Fr_CPT,'Fr_CPT',true,{ordinate:r.Qt_CPT,layer:r.geological_layer});
+  if(updatedCPTChart())for(let r of p.rows.cpt||[])if(finite(r.Qtn_CPT)&&r.Qtn_CPT>0&&finite(r.Fr_CPT)&&r.Fr_CPT>0&&r.geological_layer)emit(p,'cpt',r,r.Fr_CPT,'Fr_CPT',true,{ordinate:r.Qtn_CPT,layer:r.geological_layer});
+  if(mode==='cpt_chart'&&!updatedCPTChart())for(let r of p.rows.cpt||[])if(finite(r.Qt_CPT)&&r.Qt_CPT>0&&finite(r.Fr_CPT)&&r.Fr_CPT>0&&r.geological_layer)emit(p,'cpt',r,r.Fr_CPT,'Fr_CPT',true,{ordinate:r.Qt_CPT,layer:r.geological_layer});
  }
  return result;
 }
@@ -72,21 +75,22 @@ function drawTopicScatter(svg,rows){
  for(let r of rows){let n=markerSymbol('circle',X(r.value),Y(r.ordinate),5.5,'white',locationColor(r.location));n.setAttribute('data-location',r.location);n.append(el('title',{},`${r.location} · ${r.depth_m} m · wL=${r.value}%, IP=${r.ordinate}%\n${r.record.source}:${r.record.source_row}`));svg.append(n);}return rows.length;
 }
 function drawCPTChart(svg,rows){
+ const updated=updatedCPTChart(),resistance=updated?'Qtn':'Qt';
  svg.setAttribute('viewBox','0 0 1040 790');svg.style.minWidth='900px';
  figureCanvas(svg);const layers=['Clay till / Fill','Eocene / Søvind Marl'];let displayed=0;
  layers.forEach((layer,i)=>{
   let x=75+i*500,y=85,w=360,h=450;figurePanel(svg,x,35,i);svg.append(el('text',{x:x+w/2,y:35,'text-anchor':'middle','font-size':18,'font-weight':400},layer));
   // Crop only the source chart frame, retaining the original nine-zone boundaries.
-  let image=el('svg',{x,y,width:w,height:h,viewBox:D.page_data.chart_image.frame.join(' '),preserveAspectRatio:'none'});image.append(el('image',{href:D.page_data.chart_data_uri,width:D.page_data.chart_image.width,height:D.page_data.chart_image.height}));svg.append(image);
+  let image=el('svg',{x,y,width:w,height:h,viewBox:updated?'94 10 444 470':D.page_data.chart_image.frame.join(' '),preserveAspectRatio:'none'});image.append(el('image',{href:updated?'assets/robertson-2016-sbtn-figure4.png':D.page_data.chart_data_uri,width:updated?865:D.page_data.chart_image.width,height:updated?575:D.page_data.chart_image.height}));svg.append(image);
   const X=f=>x+(Math.log10(f)+1)/2*w,Y=q=>y+h-Math.log10(q)/3*h;
   for(let f of [.1,1,10])svg.append(el('text',{x:X(f),y:y+h+28,'text-anchor':'middle','font-size':16},String(f)));
   for(let q of [1,10,100,1000])svg.append(el('text',{x:x-10,y:Y(q)+5,'text-anchor':'end','font-size':16},String(q)));
   let relevant=rows.filter(r=>r.layer===layer),visible=relevant.filter(r=>r.value>=.1&&r.value<=10&&r.ordinate>=1&&r.ordinate<=1000);displayed+=visible.length;
-  let group=el('g',{'data-geological-layer':layer});for(let r of visible){let n=el('circle',{cx:X(r.value),cy:Y(r.ordinate),r:1.9,fill:locationColor(r.location),'fill-opacity':.38,'data-location':r.location});n.append(el('title',{},`${r.location} · ${r.depth_m} m · Fr=${r.value.toPrecision(4)}%, Qt=${r.ordinate.toPrecision(4)}\n${r.record.geological_boundary_basis}`));group.append(n);}svg.append(group);
-  svg.append(el('text',{x:x+w/2,y:y+h+60,'text-anchor':'middle','font-size':17},'Fr (%)'),el('text',{x:x-45,y:y+h/2,transform:`rotate(-90 ${x-45} ${y+h/2})`,'text-anchor':'middle','font-size':17},'Qt (–)'),el('text',{x:x+w/2,y:635,'text-anchor':'middle','font-size':14},`${visible.length} plotted / ${relevant.length} valid readings`));
+  let group=el('g',{'data-geological-layer':layer});for(let r of visible){let n=el('circle',{cx:X(r.value),cy:Y(r.ordinate),r:1.9,fill:locationColor(r.location),'fill-opacity':.38,'data-location':r.location});n.append(el('title',{},`${r.location} · ${r.depth_m} m · Fr=${r.value.toPrecision(4)}%, ${resistance}=${r.ordinate.toPrecision(4)}\n${r.record.geological_boundary_basis}`));group.append(n);}svg.append(group);
+  svg.append(el('text',{x:x+w/2,y:y+h+60,'text-anchor':'middle','font-size':17},'Fr (%)'),el('text',{x:x-45,y:y+h/2,transform:`rotate(-90 ${x-45} ${y+h/2})`,'text-anchor':'middle','font-size':17},resistance+' (–)'),el('text',{x:x+w/2,y:635,'text-anchor':'middle','font-size':14},`${visible.length} plotted / ${relevant.length} valid (${relevant.length-visible.length} outside frame)`));
  });
- const zones=['1 Sensitive, fine grained','2 Organic soils–peats','3 Clays–silty clay to clay','4 Silt mixtures','5 Sand mixtures','6 Sands','7 Gravelly sand to sand','8 Very stiff sand to clayey sand','9 Very stiff fine grained'];zones.forEach((s,i)=>svg.append(el('text',{x:55+(i%3)*335,y:690+Math.floor(i/3)*26,'font-size':13},s)));
- svg.append(el('text',{x:55,y:780,'font-size':13},'Craig’s Soil Mechanics, 9th ed., Fig. 6.9 (after Robertson, 1990). Qt uses n=1; depth profiles remain linear.'));return displayed;
+ const zones=updated?['CCS Clay-like · contractive · sensitive','CC Clay-like · contractive','CD Clay-like · dilative','TC Transitional · contractive','TD Transitional · dilative','SC Sand-like · contractive','SD Sand-like · dilative']:['1 Sensitive, fine grained','2 Organic soils–peats','3 Clays–silty clay to clay','4 Silt mixtures','5 Sand mixtures','6 Sands','7 Gravelly sand to sand','8 Very stiff sand to clayey sand','9 Very stiff fine grained'];zones.forEach((s,i)=>svg.append(el('text',{x:55+(i%3)*335,y:690+Math.floor(i/3)*26,'font-size':13},s)));
+ svg.append(el('text',{x:55,y:780,'font-size':13},updated?'Robertson (2016), Fig. 4 · doi:10.1139/cgj-2016-0044 · iterative Qtn normalization.':'Craig’s Soil Mechanics, 9th ed., Fig. 6.9 (after Robertson, 1990). Qt uses n=1; depth profiles remain linear.'));return displayed;
 }
 
 function renderChemistryTable(){

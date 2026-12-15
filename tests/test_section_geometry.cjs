@@ -27,5 +27,6 @@ for(const m of template.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(
 const overview=template.slice(template.indexOf('function makeMap('),template.indexOf('// Cross-section state'));
 assert(!overview.includes("'data-section':'projection'"));
 assert(!overview.includes("stroke:'#eea900'"));
-assert.equal(fs.readFileSync('index.html','utf8'),template.replace('__DATA__',JSON.stringify(data).replaceAll('</','<\\/')));
+const generated=fs.readFileSync('index.html','utf8'),match=generated.match(/<script id="site-data" type="application\/json">([\s\S]*?)<\/script>/);
+assert.deepEqual(JSON.parse(match[1]),data);assert.equal(generated.replace(match[1],'__DATA__'),template);
 console.log('Section geometry, page syntax, overview cleanup and generated-page checks passed.');
